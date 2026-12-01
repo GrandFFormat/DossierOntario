@@ -1,8 +1,111 @@
 {
   "source": "https://www.ola.org/en/legislative-business/status-business/petitions-responses-subject-index",
-  "lus": "2026-11-23T22:56:06.425Z",
-  "nombre": 248,
+  "lus": "2026-12-01T00:23:14.814Z",
+  "nombre": 256,
   "petitions": [
+    {
+      "numero": 256,
+      "sujet": "Heat mitigation strategy in schools",
+      "presentations": [
+        {
+          "membre": "Robin Lennox",
+          "depot": "2026-11-30",
+          "reponse": null
+        }
+      ]
+    },
+    {
+      "numero": 255,
+      "sujet": "Infant feeding support strategy",
+      "presentations": [
+        {
+          "membre": "Robin Lennox",
+          "depot": "2026-11-30",
+          "reponse": null
+        }
+      ]
+    },
+    {
+      "numero": 254,
+      "sujet": "Yoga and meditation practices in schools",
+      "presentations": [
+        {
+          "membre": "Anthony Leardi",
+          "depot": "2026-11-26",
+          "reponse": null
+        }
+      ]
+    },
+    {
+      "numero": 253,
+      "sujet": "Commissioner for democratic rights",
+      "presentations": [
+        {
+          "membre": "Jessica Bell",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
+        {
+          "membre": "Catherine Fife",
+          "depot": "2026-11-26",
+          "reponse": null
+        }
+      ]
+    },
+    {
+      "numero": 252,
+      "sujet": "Ontario book publishing tax credit",
+      "presentations": [
+        {
+          "membre": "Sandy Shaw",
+          "depot": "2026-11-26",
+          "reponse": null
+        }
+      ]
+    },
+    {
+      "numero": 251,
+      "sujet": "Fund for purchasing books from independent publishers",
+      "presentations": [
+        {
+          "membre": "Terence Kernaghan",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
+        {
+          "membre": "Sandy Shaw",
+          "depot": "2026-11-26",
+          "reponse": null
+        }
+      ]
+    },
+    {
+      "numero": 250,
+      "sujet": "Optometrists' scope of practice",
+      "presentations": [
+        {
+          "membre": "Anthony Leardi",
+          "depot": "2026-11-24",
+          "reponse": null
+        }
+      ]
+    },
+    {
+      "numero": 249,
+      "sujet": "Thunder Bay corrections facilities and community infrastructure",
+      "presentations": [
+        {
+          "membre": "Sol Mamakwa",
+          "depot": "2026-11-24",
+          "reponse": null
+        },
+        {
+          "membre": "Lise Vaugeois",
+          "depot": "2026-11-24",
+          "reponse": null
+        }
+      ]
+    },
     {
       "numero": 248,
       "sujet": "Transportation enforcement safety measures",
@@ -18,6 +121,11 @@
       "numero": 247,
       "sujet": "Supports and protections for hospital nurses",
       "presentations": [
+        {
+          "membre": "France Gélinas",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
         {
           "membre": "France Gélinas",
           "depot": "2026-11-23",
@@ -113,6 +221,11 @@
       "presentations": [
         {
           "membre": "John Vanthof",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
+          "membre": "John Vanthof",
           "depot": "2026-11-19",
           "reponse": null
         },
@@ -135,6 +248,11 @@
         {
           "membre": "Deepak Anand",
           "depot": "2026-11-17",
+          "reponse": null
+        },
+        {
+          "membre": "Anthony Leardi",
+          "depot": "2026-11-25",
           "reponse": null
         },
         {
@@ -163,6 +281,11 @@
       "numero": 237,
       "sujet": "Electricity sector governance, planning, and procurement",
       "presentations": [
+        {
+          "membre": "Billy Pang",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
         {
           "membre": "George Darouze",
           "depot": "2026-11-05",
@@ -245,6 +368,11 @@
       "sujet": "WSIB workforce reductions",
       "presentations": [
         {
+          "membre": "France Gélinas",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
           "membre": "Lise Vaugeois",
           "depot": "2026-11-18",
           "reponse": null
@@ -252,6 +380,11 @@
         {
           "membre": "Catherine Fife",
           "depot": "2026-11-18",
+          "reponse": null
+        },
+        {
+          "membre": "Lisa Gretzky",
+          "depot": "2026-11-26",
           "reponse": null
         },
         {
@@ -311,11 +444,16 @@
     },
     {
       "numero": 227,
-      "sujet": "Discovery Recovery Assistance for Ontarians",
+      "sujet": "Disaster Recovery Assistance for Ontarians",
       "presentations": [
         {
           "membre": "Chandra Pasma",
           "depot": "2026-10-28",
+          "reponse": null
+        },
+        {
+          "membre": "Chandra Pasma",
+          "depot": "2026-11-24",
           "reponse": null
         }
       ]
@@ -373,6 +511,11 @@
       "numero": 222,
       "sujet": "Grocery price competition and removal of HST on food",
       "presentations": [
+        {
+          "membre": "Peggy Sattler",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
         {
           "membre": "Tom Rakocevic",
           "depot": "2026-11-03",
@@ -800,7 +943,7 @@
         {
           "membre": "France Gélinas",
           "depot": "2026-05-12",
-          "reponse": null
+          "reponse": "2026-11-30"
         }
       ]
     },
@@ -811,7 +954,7 @@
         {
           "membre": "Jamie West",
           "depot": "2026-05-12",
-          "reponse": null
+          "reponse": "2026-11-30"
         }
       ]
     },
@@ -822,7 +965,7 @@
         {
           "membre": "Jennifer K. French",
           "depot": "2026-05-11",
-          "reponse": null
+          "reponse": "2026-11-26"
         }
       ]
     },
@@ -833,7 +976,7 @@
         {
           "membre": "Lise Vaugeois",
           "depot": "2026-05-11",
-          "reponse": null
+          "reponse": "2026-11-26"
         }
       ]
     },
@@ -844,7 +987,7 @@
         {
           "membre": "Aislinn Clancy",
           "depot": "2026-05-11",
-          "reponse": null
+          "reponse": "2026-11-26"
         }
       ]
     },
@@ -855,7 +998,7 @@
         {
           "membre": "Stephanie Bowman",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-25"
         }
       ]
     },
@@ -866,37 +1009,37 @@
         {
           "membre": "Catherine Fife",
           "depot": "2026-10-28",
-          "reponse": null
+          "reponse": "2026-11-25"
         },
         {
           "membre": "Catherine Fife",
           "depot": "2026-05-14",
-          "reponse": null
+          "reponse": "2026-11-25"
         },
         {
           "membre": "Catherine Fife",
           "depot": "2026-05-25",
-          "reponse": null
+          "reponse": "2026-11-25"
         },
         {
           "membre": "Catherine Fife",
           "depot": "2026-05-27",
-          "reponse": null
+          "reponse": "2026-11-25"
         },
         {
           "membre": "Terence Kernaghan",
           "depot": "2026-05-27",
-          "reponse": null
+          "reponse": "2026-11-25"
         },
         {
           "membre": "Terence Kernaghan",
           "depot": "2026-06-02",
-          "reponse": null
+          "reponse": "2026-11-25"
         },
         {
           "membre": "Catherine Fife",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-25"
         }
       ]
     },
@@ -907,112 +1050,112 @@
         {
           "membre": "Kristyn Wong-Tam",
           "depot": "2026-05-06",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Chandra Pasma",
           "depot": "2026-05-06",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Jessica Bell",
           "depot": "2026-05-06",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Mike Schreiner",
           "depot": "2026-05-06",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Ted Hsu",
           "depot": "2026-05-25",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "France Gélinas",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Aislinn Clancy",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Adil Shamji",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Lise Vaugeois",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Rob Cerjanec",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Lucille Collard",
           "depot": "2026-05-13",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Karen McCrimmon",
           "depot": "2026-05-13",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Mary-Margaret McMahon",
           "depot": "2026-05-13",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Tyler Watt",
           "depot": "2026-05-13",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "John Fraser",
           "depot": "2026-05-26",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Jennifer (Jennie) Stevens",
           "depot": "2026-05-28",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Sandy Shaw",
           "depot": "2026-05-28",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Alexa Gilmour",
           "depot": "2026-05-28",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Stephen Blais",
           "depot": "2026-06-01",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Lee Fairclough",
           "depot": "2026-06-01",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Peggy Sattler",
           "depot": "2026-05-11",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Jamie West",
           "depot": "2026-05-12",
-          "reponse": null
+          "reponse": "2026-11-24"
         }
       ]
     },
@@ -1241,8 +1384,18 @@
       "sujet": "Highway 69",
       "presentations": [
         {
+          "membre": "France Gélinas",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
           "membre": "Sandy Shaw",
           "depot": "2026-10-28",
+          "reponse": null
+        },
+        {
+          "membre": "Paul Vickers",
+          "depot": "2026-11-25",
           "reponse": null
         },
         {
@@ -1366,6 +1519,11 @@
       "numero": 164,
       "sujet": "Affordable housing",
       "presentations": [
+        {
+          "membre": "Kristyn Wong-Tam",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
         {
           "membre": "Peggy Sattler",
           "depot": "2026-11-05",
@@ -1688,6 +1846,26 @@
           "reponse": null
         },
         {
+          "membre": "Jamie West",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
+          "membre": "Kristyn Wong-Tam",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
+          "membre": "Jessica Bell",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
+          "membre": "Tom Rakocevic",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
           "membre": "France Gélinas",
           "depot": "2026-04-14",
           "reponse": "2026-10-29"
@@ -1715,6 +1893,11 @@
         {
           "membre": "Peggy Sattler",
           "depot": "2026-11-23",
+          "reponse": null
+        },
+        {
+          "membre": "Lisa Gretzky",
+          "depot": "2026-11-26",
           "reponse": null
         },
         {
@@ -1925,6 +2108,11 @@
         {
           "membre": "Ted Hsu",
           "depot": "2026-11-02",
+          "reponse": null
+        },
+        {
+          "membre": "Tom Rakocevic",
+          "depot": "2026-11-24",
           "reponse": null
         },
         {
@@ -2243,7 +2431,7 @@
         {
           "membre": "Guy Bourgouin",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-25"
         },
         {
           "membre": "Guy Bourgouin",
@@ -2280,7 +2468,7 @@
         {
           "membre": "Jamie West",
           "depot": "2026-05-12",
-          "reponse": null
+          "reponse": "2026-11-30"
         }
       ]
     },
@@ -2369,6 +2557,11 @@
       "sujet": "Consent awareness week",
       "presentations": [
         {
+          "membre": "Peggy Sattler",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
+        {
           "membre": "Chandra Pasma",
           "depot": "2025-11-25",
           "reponse": "2026-04-21"
@@ -2419,6 +2612,11 @@
         {
           "membre": "Bobbi Ann Brady",
           "depot": "2026-11-23",
+          "reponse": null
+        },
+        {
+          "membre": "Mike Schreiner",
+          "depot": "2026-11-26",
           "reponse": null
         },
         {
@@ -2519,7 +2717,7 @@
         {
           "membre": "Alexa Gilmour",
           "depot": "2026-05-11",
-          "reponse": null
+          "reponse": "2026-11-26"
         }
       ]
     },
@@ -2762,7 +2960,7 @@
         {
           "membre": "Catherine McKenney",
           "depot": "2026-05-07",
-          "reponse": null
+          "reponse": "2026-11-25"
         }
       ]
     },
@@ -2920,6 +3118,46 @@
       "numero": 95,
       "sujet": "Hospital staffing",
       "presentations": [
+        {
+          "membre": "Karen McCrimmon",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
+          "membre": "John Fraser",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
+          "membre": "France Gélinas",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
+          "membre": "Lisa Gretzky",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
+          "membre": "Ted Hsu",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
+          "membre": "Catherine McKenney",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
+          "membre": "Chandra Pasma",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
+        {
+          "membre": "Kristyn Wong-Tam",
+          "depot": "2026-11-25",
+          "reponse": null
+        },
         {
           "membre": "Jennifer K. French",
           "depot": "2026-04-14",
@@ -3146,6 +3384,31 @@
           "reponse": null
         },
         {
+          "membre": "France Gélinas",
+          "depot": "2026-11-24",
+          "reponse": null
+        },
+        {
+          "membre": "Tom Rakocevic",
+          "depot": "2026-11-24",
+          "reponse": null
+        },
+        {
+          "membre": "Jennifer K. French",
+          "depot": "2026-11-24",
+          "reponse": null
+        },
+        {
+          "membre": "Jamie West",
+          "depot": "2026-11-24",
+          "reponse": null
+        },
+        {
+          "membre": "Guy Bourgouin",
+          "depot": "2026-11-24",
+          "reponse": null
+        },
+        {
           "membre": "Catherine Fife",
           "depot": "2026-11-17",
           "reponse": null
@@ -3250,12 +3513,12 @@
         {
           "membre": "France Gélinas",
           "depot": "2026-06-01",
-          "reponse": null
+          "reponse": "2026-11-30"
         },
         {
           "membre": "France Gélinas",
           "depot": "2026-05-12",
-          "reponse": null
+          "reponse": "2026-11-30"
         }
       ]
     },
@@ -3277,7 +3540,7 @@
         {
           "membre": "Jennifer K. French",
           "depot": "2026-05-26",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Chandra Pasma",
@@ -3317,12 +3580,12 @@
         {
           "membre": "Chandra Pasma",
           "depot": "2026-05-06",
-          "reponse": null
+          "reponse": "2026-11-24"
         },
         {
           "membre": "Catherine McKenney",
           "depot": "2026-05-13",
-          "reponse": null
+          "reponse": "2026-11-24"
         }
       ]
     },
@@ -3343,12 +3606,12 @@
         {
           "membre": "France Gélinas",
           "depot": "2026-05-11",
-          "reponse": null
+          "reponse": "2026-11-26"
         },
         {
           "membre": "France Gélinas",
           "depot": "2026-06-01",
-          "reponse": null
+          "reponse": "2026-11-26"
         }
       ]
     },
@@ -4017,6 +4280,11 @@
           "membre": "Chandra Pasma",
           "depot": "2025-05-27",
           "reponse": "2025-11-25"
+        },
+        {
+          "membre": "Chandra Pasma",
+          "depot": "2026-11-24",
+          "reponse": null
         }
       ]
     },
@@ -4046,6 +4314,11 @@
       "numero": 54,
       "sujet": "Minister's Zoning Order in Haldimand County",
       "presentations": [
+        {
+          "membre": "Bobbi Ann Brady",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
         {
           "membre": "Bobbi Ann Brady",
           "depot": "2025-05-26",
@@ -4412,6 +4685,11 @@
           "reponse": null
         },
         {
+          "membre": "Catherine Fife",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
+        {
           "membre": "Kristyn Wong-Tam",
           "depot": "2025-05-12",
           "reponse": "2025-11-05"
@@ -4479,7 +4757,7 @@
         {
           "membre": "Chandra Pasma",
           "depot": "2026-05-05",
-          "reponse": null
+          "reponse": "2026-11-30"
         },
         {
           "membre": "Kristyn Wong-Tam",
@@ -4494,7 +4772,7 @@
         {
           "membre": "Catherine McKenney",
           "depot": "2026-05-11",
-          "reponse": null
+          "reponse": "2026-11-30"
         }
       ]
     },
@@ -4784,6 +5062,11 @@
           "membre": "Stephanie Smyth",
           "depot": "2026-06-01",
           "reponse": "2026-10-29"
+        },
+        {
+          "membre": "Lisa Gretzky",
+          "depot": "2026-11-26",
+          "reponse": null
         },
         {
           "membre": "Chandra Pasma",
@@ -5304,6 +5587,16 @@
           "reponse": null
         },
         {
+          "membre": "Lise Vaugeois",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
+          "membre": "Karen McCrimmon",
+          "depot": "2026-11-30",
+          "reponse": null
+        },
+        {
           "membre": "Ted Hsu",
           "depot": "2026-04-14",
           "reponse": "2026-10-29"
@@ -5336,6 +5629,21 @@
         {
           "membre": "Terence Kernaghan",
           "depot": "2026-11-23",
+          "reponse": null
+        },
+        {
+          "membre": "Mike Schreiner",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
+        {
+          "membre": "Lisa Gretzky",
+          "depot": "2026-11-26",
+          "reponse": null
+        },
+        {
+          "membre": "Robin Lennox",
+          "depot": "2026-11-26",
           "reponse": null
         },
         {
