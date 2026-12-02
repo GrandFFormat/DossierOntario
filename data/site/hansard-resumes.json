@@ -1383,6 +1383,244 @@
       "faitLe": "2026-11-27T20:18:04.208Z",
       "tronque": false,
       "modele": "claude-sonnet-5-5"
+    },
+    "2026-12-01": {
+      "jour": "2026-12-01",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-01/hansard",
+      "en": [
+        "Second reading debate began on Bill 158 (Strengthening Sovereignty and Affordability Act, 2026). The Energy Minister said it speeds mine permits, sets rules for data centres and speeds transmission. The AI Minister said data centres would pay the full cost of their power.",
+        "Opposition members asked about air and water risks from data centres, cost risks if AI demand falls short, and cancelled renewable contracts. Ministers answered with the data centre playbook, a dynamic surcharge and a higher data centre rate.",
+        "Question Period: the Opposition Leader asked about a reversed uniform-cost rule for workers and about hospital wait times. The Labour and Health Ministers cited trade war costs and 16,000 net new nurses.",
+        "Members asked repeatedly about online gambling ads. The Tourism Minister said the government is reviewing the rules but will not send players to offshore sites. Other questions covered private school inspections, out-of-country cancer treatment, data centre spills, Mimico GO accessibility and flood aid in St. Catharines.",
+        "The Auditor General's 2026 annual report was tabled. A Liberal member asked about a record $44 million in government advertising. The Treasury Board President said ads inform the public about tariffs and jobs.",
+        "Bill 162 (Restoring Access to Proven Lifesaving Treatments Abroad Act, 2026) was introduced at first reading by Adil Shamji. It would amend the Health Insurance Act for drug treatments given outside Canada.",
+        "Debate continued on the government's public safety motion and the NDP amendment. Government members urged federal bail and border changes. A vote to end debate was deferred. Bill 155 (Protect Ontario's Northern and Rural Communities Act, 2026) second reading debate also continued, with schedule 7 trespass fines questioned."
+      ],
+      "fr": [
+        "Le débat de deuxième lecture a commencé sur le projet de loi 158 (Loi de 2026 visant à améliorer la souveraineté et l’abordabilité). Le ministre de l’Énergie a parlé de permis miniers plus rapides, de règles pour les centres de données et de lignes de transport plus rapides. Le ministre de l’IA a dit que les centres paieraient tout le coût de leur électricité.",
+        "Des député·e·s de l’opposition ont posé des questions sur les risques pour l’air et l’eau, sur les coûts si la demande en IA fléchit et sur les contrats renouvelables annulés. Les ministres ont cité le guide sur les centres de données, une surcharge dynamique et un tarif plus élevé.",
+        "Période de questions : la cheffe de l’opposition a posé des questions sur l’abandon de la règle des uniformes payés par l’employeur et sur les attentes aux urgences. Les ministres du Travail et de la Santé ont parlé de la guerre commerciale et de 16 000 infirmières de plus.",
+        "Des député·e·s ont questionné à plusieurs reprises la publicité sur les paris en ligne. Le ministre du Tourisme a dit que les règles sont à l’étude, mais qu’on ne renverra pas les joueurs vers des sites étrangers. D’autres questions ont porté sur les écoles privées, les soins du cancer à l’étranger, les fuites des centres de données, la gare Mimico et les inondations à St. Catharines.",
+        "Le rapport annuel 2026 de la vérificatrice générale a été déposé. Une députée libérale a parlé d’un record de 44 millions de dollars en publicité gouvernementale. La présidente du Conseil du Trésor a dit que ces annonces informent le public sur les tarifs et les emplois.",
+        "Adil Shamji a présenté en première lecture le projet de loi 162 (Loi de 2026 sur le rétablissement de l’accès aux traitements vitaux éprouvés disponibles à l’étranger). Il modifierait la Loi sur l’assurance-santé pour les médicaments administrés hors du Canada.",
+        "Le débat s’est poursuivi sur la motion gouvernementale sur la sécurité publique et l’amendement du NPD. Des député·e·s du gouvernement ont demandé des changements fédéraux sur la mise en liberté sous caution et la frontière. Le vote pour clore le débat est reporté. Le débat sur le projet de loi 155 (Loi de 2026 pour protéger les collectivités nordiques et rurales de l’Ontario) a aussi continué, avec des questions sur les amendes d’intrusion de l’annexe 7."
+      ],
+      "joueurs": [
+        {
+          "nom": "Stephen Lecce",
+          "role": "Minister of Energy and Mines",
+          "sujet": "Bill 158 and public safety motion",
+          "sujetFr": "Projet de loi 158 et motion sur la sécurité publique"
+        },
+        {
+          "nom": "Vijay Thanigasalam",
+          "role": "Associate Minister of Artificial Intelligence Adoption",
+          "sujet": "AI strategy and data centres",
+          "sujetFr": "Stratégie d’IA et centres de données"
+        },
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition",
+          "sujet": "Workers' costs and hospital waits",
+          "sujetFr": "Coûts pour les travailleurs et attentes à l’hôpital"
+        },
+        {
+          "nom": "Zee Hamid",
+          "role": "Minister of Tourism",
+          "sujet": "Online gambling advertising",
+          "sujetFr": "Publicité de paris en ligne"
+        },
+        {
+          "nom": "Sylvia Jones",
+          "role": "Minister of Health",
+          "sujet": "Hospitals and out-of-country care",
+          "sujetFr": "Hôpitaux et soins à l’étranger"
+        },
+        {
+          "nom": "Adil Shamji",
+          "role": "Don Valley East",
+          "sujet": "Bill 162, cancer treatment abroad",
+          "sujetFr": "Projet de loi 162, traitements du cancer à l’étranger"
+        },
+        {
+          "nom": "Paul Calandra",
+          "role": "Minister of Education",
+          "sujet": "Private school inspections",
+          "sujetFr": "Inspection des écoles privées"
+        },
+        {
+          "nom": "Kinga Surma",
+          "role": "President of the Treasury Board",
+          "sujet": "Government advertising",
+          "sujetFr": "Publicité gouvernementale"
+        },
+        {
+          "nom": "Doug Downey",
+          "role": "Attorney General",
+          "sujet": "Courts and public safety motion",
+          "sujetFr": "Tribunaux et motion sur la sécurité publique"
+        },
+        {
+          "nom": "John Vanthof",
+          "role": "Timiskaming–Cochrane",
+          "sujet": "Bill 155 trespass fines",
+          "sujetFr": "Projet de loi 155, amendes d’intrusion"
+        },
+        {
+          "nom": "Lee Fairclough",
+          "role": "Etobicoke–Lakeshore",
+          "sujet": "Gambling ads and Mimico GO",
+          "sujetFr": "Publicité de paris et gare Mimico"
+        },
+        {
+          "nom": "Bill Rosenberg",
+          "role": "Algoma–Manitoulin",
+          "sujet": "Farmland and Bill 155",
+          "sujetFr": "Terres agricoles et projet de loi 155"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "158",
+          "etape": "second reading"
+        },
+        {
+          "numero": "162",
+          "etape": "first reading"
+        },
+        {
+          "numero": "155",
+          "etape": "second reading"
+        }
+      ],
+      "faitLe": "2026-12-02T09:25:09.461Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
+    },
+    "2026-11-30": {
+      "jour": "2026-11-30",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-30/hansard",
+      "en": [
+        "Bill 143 (Plan to Protect Ontario Act (Budget Measures), 2026 (No. 2)) passed third reading, 75 to 43, after a motion to end debate also carried 75 to 43. Opposition members spoke on OSAP, online gambling, health care and housing.",
+        "In debate on Bill 143, John Fraser and Mike Schreiner said the fall economic statement did not fund police, courts, health care or housing enough. Schreiner proposed a wealth tax. Government members asked about tariffs and primary care.",
+        "Bill 155 (Protect Ontario's Northern and Rural Communities Act, 2026) continued at second reading. Government members cited less paperwork, Rural Ontario Week, the Northlander and higher noise fines.",
+        "Opposition members on Bill 155 said it leaves out northern highway safety, health care and homelessness. Concerns were raised about schedule 7 on public lands and First Nations consultation.",
+        "Question Period covered OSAP delays for private college students, Brampton hospital wait times, online gambling advertising, hospital funding, nurses, home invasions and food bank use.",
+        "The Premier and Solicitor General Michael Kerzner said Ontario asked Ottawa to change the Criminal Code on self-defence at home. The opposition asked about jail releases and police funding.",
+        "Bills 158, 159, 160 and 161 were introduced at first reading. Members also paid tribute to former MPPs Elie Martel, Stephen Lewis, Irene Mathyssen and David Cooke."
+      ],
+      "fr": [
+        "Le projet de loi 143 (Loi de 2026 sur le plan pour protéger l'Ontario (mesures budgétaires) (no 2)) a été adopté en troisième lecture par 75 voix contre 43. La motion de clôture du débat a aussi été adoptée par 75 voix contre 43.",
+        "Dans le débat sur le projet de loi 143, John Fraser et Mike Schreiner ont dit que l'énoncé économique finance trop peu la police, les tribunaux, la santé et le logement. Schreiner a proposé un impôt sur la richesse.",
+        "Le débat en deuxième lecture du projet de loi 155 (Loi de 2026 pour protéger les collectivités nordiques et rurales de l'Ontario) s'est poursuivi. Le gouvernement a cité moins de paperasse, la Semaine de l'Ontario rural, le Northlander et des amendes plus élevées pour le bruit.",
+        "L'opposition a dit que le projet de loi 155 omet la sécurité des routes du Nord, la santé et l'itinérance. Des inquiétudes ont été soulevées sur l'annexe 7 sur les terres publiques et la consultation des Premières Nations.",
+        "La période de questions a porté sur le RAFEO et les collèges privés, les délais à l'hôpital de Brampton, la publicité sur les jeux en ligne, le financement des hôpitaux, le personnel infirmier, les invasions de domicile et les banques alimentaires.",
+        "Le premier ministre et le solliciteur général Michael Kerzner ont dit avoir demandé à Ottawa de modifier le Code criminel sur la légitime défense à domicile. L'opposition a posé des questions sur les libérations de détenus et le financement de la police.",
+        "Les projets de loi 158, 159, 160 et 161 ont été présentés en première lecture. Des député·e·s ont aussi rendu hommage aux anciens députés Elie Martel, Stephen Lewis, Irene Mathyssen et David Cooke."
+      ],
+      "joueurs": [
+        {
+          "nom": "John Fraser",
+          "role": "Ottawa South",
+          "sujet": "Bill 143 debate, OSAP, gambling",
+          "sujetFr": "Débat sur le projet de loi 143, RAFEO, jeux"
+        },
+        {
+          "nom": "Mike Schreiner",
+          "role": "Guelph",
+          "sujet": "Wealth tax, housing, conservation",
+          "sujetFr": "Impôt sur la richesse, logement, conservation"
+        },
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition (Ontario NDP)",
+          "sujet": "OSAP and Brampton hospital",
+          "sujetFr": "RAFEO et hôpital de Brampton"
+        },
+        {
+          "nom": "Nolan Quinn",
+          "role": "Minister of Colleges and Universities",
+          "sujet": "OSAP pause and fraud review",
+          "sujetFr": "Pause du RAFEO et enquête sur la fraude"
+        },
+        {
+          "nom": "Sylvia Jones",
+          "role": "Minister of Health",
+          "sujet": "Hospital funding and nurses",
+          "sujetFr": "Financement des hôpitaux et personnel infirmier"
+        },
+        {
+          "nom": "Doug Ford",
+          "role": "Premier",
+          "sujet": "Bail reform and home safety",
+          "sujetFr": "Réforme du cautionnement et sécurité à domicile"
+        },
+        {
+          "nom": "Michael Kerzner",
+          "role": "Solicitor General",
+          "sujet": "Home invasions, Criminal Code letter",
+          "sujetFr": "Invasions de domicile, lettre sur le Code criminel"
+        },
+        {
+          "nom": "Zee Hamid",
+          "role": "Minister of Tourism, Culture and Gaming",
+          "sujet": "Online gambling advertising",
+          "sujetFr": "Publicité sur les jeux en ligne"
+        },
+        {
+          "nom": "Lee Fairclough",
+          "role": "Etobicoke–Lakeshore",
+          "sujet": "Gambling ads, Bill 155",
+          "sujetFr": "Publicité de jeux, projet de loi 155"
+        },
+        {
+          "nom": "Mike Harris",
+          "role": "Minister of Natural Resources",
+          "sujet": "Bill 155 red tape reduction",
+          "sujetFr": "Projet de loi 155, réduction de la paperasse"
+        },
+        {
+          "nom": "Sol Mamakwa",
+          "role": "Kiiwetinoong",
+          "sujet": "Schedule 7, Cheyenne's Law",
+          "sujetFr": "Annexe 7, loi Cheyenne"
+        },
+        {
+          "nom": "Adil Shamji",
+          "role": "Don Valley East",
+          "sujet": "Hospital cuts, rural health",
+          "sujetFr": "Compressions hospitalières, santé rurale"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "143",
+          "etape": "third reading"
+        },
+        {
+          "numero": "155",
+          "etape": "second reading"
+        },
+        {
+          "numero": "158",
+          "etape": "first reading"
+        },
+        {
+          "numero": "159",
+          "etape": "first reading"
+        },
+        {
+          "numero": "160",
+          "etape": "first reading"
+        },
+        {
+          "numero": "161",
+          "etape": "first reading"
+        }
+      ],
+      "faitLe": "2026-12-02T09:25:24.600Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
     }
   }
 }
