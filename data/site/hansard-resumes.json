@@ -1621,6 +1621,135 @@
       "faitLe": "2026-12-02T09:25:24.600Z",
       "tronque": false,
       "modele": "claude-sonnet-5-5"
+    },
+    "2026-12-02": {
+      "jour": "2026-12-02",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-02/hansard",
+      "en": [
+        "Second reading debate on Bill 158 (Strengthening Sovereignty and Affordability Act, 2026) continued. NDP members said the data centre rules lack detail, asked for a pause on new approvals, and raised mining tailings and trust. A government member asked about foreign-owned data centres.",
+        "Bill 21 (Protect Our Food Act, 2025) lost at second reading, 44 to 70. Question Period earlier had Bobbi Ann Brady urging the government to back it. The minister cited existing farmland protections.",
+        "Closure passed 71 to 42 on the drug use and public safety motion. The main motion then carried 72 to 41.",
+        "Question Period covered hospital job cuts in Hamilton, child care construction deadlines, online gambling advertising, and the Auditor General's report on ads, accessibility, the environment and transit.",
+        "Bill 105 (Protecting Ontario's Workers and Economic Resilience Act, 2026) reached third reading after the committee report. Government members described worker pay, health and safety, and labour mobility measures.",
+        "NDP members said the bill dropped the employer-paid uniform and WSIB coverage sections. The Labour Minister cited costs to restaurants and retirement homes.",
+        "New bills received first reading: 163 on tribunal backlogs, 164 on school defibrillators, 165 on plug-in solar, 166 on one-window death reporting. Members marked 40 years of the French Language Services Act."
+      ],
+      "fr": [
+        "Le débat de deuxième lecture du projet de loi 158 (Loi de 2026 visant à améliorer la souveraineté et l’abordabilité) s’est poursuivi. Des député·e·s du NPD ont réclamé plus de détails sur les centres de données et une pause des approbations. Ils ont aussi parlé des résidus miniers et de la confiance.",
+        "Le projet de loi 21 (Loi de 2025 visant à protéger nos aliments) a été rejeté en deuxième lecture par 44 voix contre 70. Bobbi Ann Brady avait demandé de l’appuyer. Le ministre a cité les protections actuelles des terres agricoles.",
+        "La motion de clôture sur la consommation de drogues et la sécurité publique a été adoptée par 71 voix contre 42. La motion principale a ensuite été adoptée par 72 voix contre 41.",
+        "La période de questions a porté sur les mises à pied dans les hôpitaux de Hamilton, les échéances de construction de places en garderie, la publicité du jeu en ligne et le rapport de la vérificatrice générale.",
+        "Le projet de loi 105 (Loi de 2026 pour protéger les travailleurs et la résilience économique de l’Ontario) est passé en troisième lecture. Des député·e·s du gouvernement ont présenté des mesures sur la paie, la sécurité au travail et la mobilité de la main-d’œuvre.",
+        "Le NPD a dit que le projet de loi ne contient plus les articles sur les uniformes payés par l’employeur et la couverture de la CSPAAT. Le ministre du Travail a cité les coûts pour les restaurants et les maisons de retraite.",
+        "Quatre projets de loi ont passé la première lecture : 163 sur les retards des tribunaux, 164 sur les défibrillateurs dans les écoles, 165 sur le solaire enfichable et 166 sur la déclaration unique des décès. On a souligné les 40 ans de la Loi sur les services en français."
+      ],
+      "joueurs": [
+        {
+          "nom": "Jennifer French",
+          "role": "Oshawa",
+          "sujet": "Data centres and Bill 158",
+          "sujetFr": "Centres de données et projet de loi 158"
+        },
+        {
+          "nom": "Jamie West",
+          "role": "Sudbury",
+          "sujet": "Mining tailings, trust",
+          "sujetFr": "Résidus miniers, confiance"
+        },
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition",
+          "sujet": "Hospital jobs, child care",
+          "sujetFr": "Emplois hospitaliers, garderies"
+        },
+        {
+          "nom": "Sylvia Jones",
+          "role": "Minister of Health",
+          "sujet": "Hamilton hospital changes",
+          "sujetFr": "Changements aux hôpitaux de Hamilton"
+        },
+        {
+          "nom": "Paul Calandra",
+          "role": "Minister of Education",
+          "sujet": "Child care deadline",
+          "sujetFr": "Échéance des garderies"
+        },
+        {
+          "nom": "Zee Hamid",
+          "role": "Minister of Tourism, Culture and Gaming",
+          "sujet": "Online gambling advertising",
+          "sujetFr": "Publicité du jeu en ligne"
+        },
+        {
+          "nom": "Lee Fairclough",
+          "role": "Etobicoke–Lakeshore",
+          "sujet": "Problem gambling",
+          "sujetFr": "Jeu problématique"
+        },
+        {
+          "nom": "Bobbi Ann Brady",
+          "role": "Haldimand–Norfolk",
+          "sujet": "Bill 21 farmland",
+          "sujetFr": "Projet de loi 21 terres agricoles"
+        },
+        {
+          "nom": "Andrea Khanjin",
+          "role": "Minister of Red Tape Reduction",
+          "sujet": "Bill 105 third reading",
+          "sujetFr": "Troisième lecture du projet de loi 105"
+        },
+        {
+          "nom": "Trevor Jones",
+          "role": "Minister of Labour, Immigration, Training and Skills Development",
+          "sujet": "Worker safety, WSIB, uniforms",
+          "sujetFr": "Sécurité, CSPAAT, uniformes"
+        },
+        {
+          "nom": "Lise Vaugeois",
+          "role": "Thunder Bay–Superior North",
+          "sujet": "WSIB and Bill 105",
+          "sujetFr": "CSPAAT et projet de loi 105"
+        },
+        {
+          "nom": "Wayne Gates",
+          "role": "Niagara Falls",
+          "sujet": "Injured workers, deeming",
+          "sujetFr": "Travailleurs blessés, déduction fictive"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "158",
+          "etape": "second reading"
+        },
+        {
+          "numero": "21",
+          "etape": "second reading"
+        },
+        {
+          "numero": "105",
+          "etape": "third reading"
+        },
+        {
+          "numero": "163",
+          "etape": "first reading"
+        },
+        {
+          "numero": "164",
+          "etape": "first reading"
+        },
+        {
+          "numero": "165",
+          "etape": "first reading"
+        },
+        {
+          "numero": "166",
+          "etape": "first reading"
+        }
+      ],
+      "faitLe": "2026-12-03T13:50:26.330Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
     }
   }
 }
