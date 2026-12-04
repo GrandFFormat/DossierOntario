@@ -1750,6 +1750,127 @@
       "faitLe": "2026-12-03T13:50:26.330Z",
       "tronque": false,
       "modele": "claude-sonnet-5-5"
+    },
+    "2026-12-03": {
+      "jour": "2026-12-03",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-03/hansard",
+      "en": [
+        "Third reading debate on Bill 105 (Protecting Ontario’s Workers and Economic Resilience Act, 2026) went on most of the day. Opposition members objected that WSIB coverage for retirement and group home workers and the uniform-cost rule were removed in committee.",
+        "Government members said Bill 105 cuts red tape and adds worker measures. They named the talent agency rules, hard hat reimbursement, an exposure registry and residency priority for Ontario-connected medical graduates. The Labour Minister cited tariffs and costs to seniors.",
+        "Government House leader Steve Clark moved that the question now be put on Bill 105. The motion carried on voice, and the recorded vote was deferred.",
+        "The House adopted the committee report on Bill 140 (Building Ontario Faster Act, 2026) by 63 to 25. The NDP opposed it, saying the Chair reversed a ruling on a Metrolinx billboard amendment. The bill is ordered for third reading.",
+        "Question Period covered the Premier’s cellphone records and FOI changes, Metrolinx meetings, online gambling ads, special education and Max Simao, OSAP and private colleges, Hamilton hospital job cuts, defibrillator rules and Ontario’s debt.",
+        "Bills 167 (bed-based substance use treatment oversight) and 168 (postal code auto insurance discrimination) were introduced at first reading. A request to pass a health insurance bill without debate was refused.",
+        "Bill 151 (Celebrating Various African Communities Act, 2026) passed second reading with all-party support. It proclaims heritage months for seven African communities and goes to the Standing Committee on Heritage, Infrastructure and Cultural Policy."
+      ],
+      "fr": [
+        "Le débat de troisième lecture sur le projet de loi 105 (Loi de 2026 pour protéger les travailleurs et la résilience économique de l’Ontario) a duré presque toute la journée. L’opposition a dénoncé le retrait en comité de la couverture de la CSPAAT pour les travailleurs des résidences et des foyers de groupe et de la règle sur les uniformes.",
+        "Des député·e·s du gouvernement ont dit que le projet de loi 105 réduit la paperasse et ajoute des mesures pour les travailleurs. Ils ont cité les règles pour les agences artistiques, le remboursement des casques, un registre d’exposition et la priorité en résidence pour les diplômés en médecine liés à l’Ontario. Le ministre du Travail a invoqué les tarifs et les coûts pour les aînés.",
+        "Le leader parlementaire du gouvernement, Steve Clark, a proposé de mettre aux voix la question sur le projet de loi 105. La motion a été adoptée de vive voix et le vote par appel nominal a été reporté.",
+        "La Chambre a adopté le rapport du comité sur le projet de loi 140 (Loi de 2026 visant à bâtir l’Ontario plus rapidement) par 63 voix contre 25. Le NPD s’y est opposé en disant que la présidence a renversé une décision sur un amendement concernant les panneaux publicitaires de Metrolinx. Le projet de loi passe à la troisième lecture.",
+        "La période de questions a porté sur les registres du cellulaire du premier ministre et les changements à l’accès à l’information, les rencontres avec Metrolinx, la publicité sur les jeux en ligne, l’éducation de l’enfance en difficulté et Max Simao, le RAFEO et les collèges privés, les mises à pied dans les hôpitaux de Hamilton, les défibrillateurs et la dette de l’Ontario.",
+        "Les projets de loi 167 (surveillance des traitements en établissement liés à l’utilisation de substances) et 168 (discrimination en assurance-automobile selon le code postal) ont été présentés en première lecture. Une demande d’adopter sans débat un projet de loi sur l’assurance-santé a été refusée.",
+        "Le projet de loi 151 (Loi de 2026 célébrant diverses communautés africaines) a franchi la deuxième lecture avec l’appui de tous les partis. Il proclame des mois du patrimoine pour sept communautés africaines et est renvoyé au Comité permanent du patrimoine, de l’infrastructure et de la politique culturelle."
+      ],
+      "joueurs": [
+        {
+          "nom": "John Fraser",
+          "role": "Ottawa South",
+          "sujet": "Bill 105, WSIB for residential care workers",
+          "sujetFr": "Projet de loi 105, CSPAAT pour travailleurs en résidence"
+        },
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition",
+          "sujet": "Premier's phone records, Metrolinx",
+          "sujetFr": "Cellulaire du premier ministre, Metrolinx"
+        },
+        {
+          "nom": "Doug Ford",
+          "role": "Premier",
+          "sujet": "Answers on records, transit, seniors",
+          "sujetFr": "Réponses sur les registres, le transport, les aînés"
+        },
+        {
+          "nom": "Trevor Jones",
+          "role": "Minister of Labour",
+          "sujet": "Defended Bill 105 changes",
+          "sujetFr": "Défense des changements au projet de loi 105"
+        },
+        {
+          "nom": "Lee Fairclough",
+          "role": "Etobicoke–Lakeshore",
+          "sujet": "Online gambling advertising",
+          "sujetFr": "Publicité sur les jeux en ligne"
+        },
+        {
+          "nom": "Zee Hamid",
+          "role": "Minister of Tourism, Culture and Gaming",
+          "sujet": "Gambling review, Niagara tourism",
+          "sujetFr": "Examen des jeux, tourisme au Niagara"
+        },
+        {
+          "nom": "Catherine Fife",
+          "role": "Waterloo",
+          "sujet": "Bill 105, WSIB cuts, uniforms",
+          "sujetFr": "Projet de loi 105, compressions CSPAAT, uniformes"
+        },
+        {
+          "nom": "Joseph Racinsky",
+          "role": "Wellington–Halton Hills",
+          "sujet": "Supported Bill 105",
+          "sujetFr": "Appui au projet de loi 105"
+        },
+        {
+          "nom": "Peter Tabuns",
+          "role": "Toronto–Danforth",
+          "sujet": "Bill 140 report, committee ruling",
+          "sujetFr": "Rapport sur le projet de loi 140, décision du comité"
+        },
+        {
+          "nom": "Mohamed Firin",
+          "role": "York South–Weston",
+          "sujet": "Bill 151 African heritage months",
+          "sujetFr": "Projet de loi 151, mois du patrimoine africain"
+        },
+        {
+          "nom": "Paul Calandra",
+          "role": "Minister of Education",
+          "sujet": "Special education review",
+          "sujetFr": "Examen de l'éducation de l'enfance en difficulté"
+        },
+        {
+          "nom": "Steve Clark",
+          "role": "Government House Leader",
+          "sujet": "Closure motion on Bill 105",
+          "sujetFr": "Motion de clôture sur le projet de loi 105"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "105",
+          "etape": "third reading"
+        },
+        {
+          "numero": "140",
+          "etape": "report"
+        },
+        {
+          "numero": "151",
+          "etape": "second reading"
+        },
+        {
+          "numero": "167",
+          "etape": "first reading"
+        },
+        {
+          "numero": "168",
+          "etape": "first reading"
+        }
+      ],
+      "faitLe": "2026-12-04T19:54:21.819Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
     }
   }
 }
