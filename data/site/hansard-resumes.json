@@ -1871,6 +1871,119 @@
       "faitLe": "2026-12-04T19:54:21.819Z",
       "tronque": false,
       "modele": "claude-sonnet-5-5"
+    },
+    "2026-12-07": {
+      "jour": "2026-12-07",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-07/hansard",
+      "en": [
+        "Question Period: NDP Leader Marit Stiles asked about the Yonge North subway route and about ambulance wait times. Ministers Prabmeet Singh Sarkaria and Sylvia Jones cited transit building and a near 70% drop in offload times.",
+        "Liberal and NDP members asked about online gambling ads. Minister Zee Hamid said ads have gone too far, rules are under review and an announcement is coming in the new year.",
+        "Members asked about court delays and lost prisoners. Attorney General Doug Downey and Solicitor General Michael Kerzner pointed to new judges, crowns and jail spaces, and to federal Criminal Code changes.",
+        "Chris Glover asked about the OSAP pause for private career colleges. Minister Nolan Quinn said the pause follows serious allegations, an OPP referral and forensic audits.",
+        "Jamie West asked about miners with occupational disease. Labour Minister Trevor Jones cited the exposure registry and Bill 105. The NDP gave notice of dissatisfaction, to be debated tomorrow.",
+        "Bill 105 (Protecting Ontario’s Workers and Economic Resilience Act, 2026) passed third reading 72 to 41, after a motion to end debate also carried 72 to 41.",
+        "Bill 169 (Access to Hospital and Health Care Facility Parking Act, 2026) passed first reading. Third reading debate on Bill 140 (Building Ontario Faster Act, 2026) continued. Government members praised red tape cuts. The opposition objected to landfill, Environmental Bill of Rights and Metrolinx billboard changes."
+      ],
+      "fr": [
+        "Période de questions : la chef de l’opposition Marit Stiles a interrogé le gouvernement sur le tracé du prolongement du métro Yonge Nord et sur les délais d’ambulance. Les ministres Prabmeet Singh Sarkaria et Sylvia Jones ont parlé de construction du transport en commun et d’une baisse de près de 70 % des temps de transfert.",
+        "Des député·e·s libéraux et néo-démocrates ont posé des questions sur la publicité de jeux en ligne. Le ministre Zee Hamid a dit que les publicités vont trop loin, que les règles sont à l’étude et qu’une annonce viendra l’an prochain.",
+        "Des député·e·s ont posé des questions sur les retards des tribunaux et les détenus évadés. Le procureur général Doug Downey et le solliciteur général Michael Kerzner ont évoqué de nouveaux juges, procureurs et places en prison ainsi que le Code criminel fédéral.",
+        "Chris Glover a interrogé le gouvernement sur la suspension du RAFEO pour les collèges privés. Le ministre Nolan Quinn a parlé d’allégations sérieuses, d’un renvoi à la police provinciale et de vérifications judiciaires.",
+        "Jamie West a posé une question sur les mineurs atteints de maladies professionnelles. Le ministre du Travail Trevor Jones a cité le registre d’exposition et le projet de loi 105. Le NPD a donné un avis d’insatisfaction qui sera débattu demain.",
+        "Le projet de loi 105 (Loi de 2026 pour protéger les travailleurs et la résilience économique de l’Ontario) a été adopté en troisième lecture par 72 voix contre 41. La motion pour clore le débat a aussi été adoptée par 72 voix contre 41.",
+        "Le projet de loi 169 (Loi de 2026 sur l'accès aux stationnements des hôpitaux et des établissements de soins de santé) a franchi la première lecture. Le débat de troisième lecture du projet de loi 140 (Loi de 2026 visant à bâtir l’Ontario plus rapidement) s’est poursuivi. Le gouvernement a vanté la réduction de la paperasserie. L’opposition s’est opposée aux changements sur les sites d’enfouissement, la Charte des droits environnementaux et les panneaux de Metrolinx."
+      ],
+      "joueurs": [
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition",
+          "sujet": "Yonge North subway, ambulance delays",
+          "sujetFr": "Métro Yonge Nord, délais d’ambulance"
+        },
+        {
+          "nom": "Prabmeet Singh Sarkaria",
+          "role": "Minister of Transportation",
+          "sujet": "Transit projects",
+          "sujetFr": "Projets de transport en commun"
+        },
+        {
+          "nom": "Sylvia Jones",
+          "role": "Minister of Health",
+          "sujet": "Offload times, nurses",
+          "sujetFr": "Temps de transfert, infirmières"
+        },
+        {
+          "nom": "Zee Hamid",
+          "role": "Minister of Tourism",
+          "sujet": "Online gambling ads",
+          "sujetFr": "Publicité de jeux en ligne"
+        },
+        {
+          "nom": "Doug Downey",
+          "role": "Attorney General",
+          "sujet": "Court delays",
+          "sujetFr": "Retards des tribunaux"
+        },
+        {
+          "nom": "Michael S. Kerzner",
+          "role": "Solicitor General",
+          "sujet": "Corrections, home invasions",
+          "sujetFr": "Services correctionnels, invasions de domicile"
+        },
+        {
+          "nom": "Nolan Quinn",
+          "role": "Minister of Colleges and Universities",
+          "sujet": "OSAP pause",
+          "sujetFr": "Suspension du RAFEO"
+        },
+        {
+          "nom": "Andrea Khanjin",
+          "role": "Minister of Red Tape Reduction",
+          "sujet": "Bill 140 third reading",
+          "sujetFr": "Projet de loi 140, troisième lecture"
+        },
+        {
+          "nom": "Peter Tabuns",
+          "role": "Toronto–Danforth",
+          "sujet": "Billboards, landfills, environment",
+          "sujetFr": "Panneaux, sites d’enfouissement, environnement"
+        },
+        {
+          "nom": "Kristyn Wong-Tam",
+          "role": "Toronto Centre",
+          "sujet": "Bill 140 schedules",
+          "sujetFr": "Annexes du projet de loi 140"
+        },
+        {
+          "nom": "Mary-Margaret McMahon",
+          "role": "Beaches–East York",
+          "sujet": "Bill 140 and waste",
+          "sujetFr": "Projet de loi 140 et déchets"
+        },
+        {
+          "nom": "Sol Mamakwa",
+          "role": "Kiiwetinoong",
+          "sujet": "First Nations consultation",
+          "sujetFr": "Consultation des Premières Nations"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "105",
+          "etape": "third reading"
+        },
+        {
+          "numero": "169",
+          "etape": "first reading"
+        },
+        {
+          "numero": "140",
+          "etape": "third reading"
+        }
+      ],
+      "faitLe": "2026-12-08T22:37:24.266Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
     }
   }
 }
