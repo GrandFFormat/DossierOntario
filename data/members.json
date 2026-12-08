@@ -6,7 +6,7 @@
   },
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-01T00:23:23.120Z",
+  "lus": "2026-12-08T00:53:08.890Z",
   "totalSieges": 124,
   "etatPartis": [
     {
@@ -214,8 +214,16 @@
       "circonscriptionFr": "Hamilton-Est—Stoney Creek",
       "urlFr": "https://www.ola.org/fr/deputes/tous/jeff-beattie",
       "numeroMembre": "125",
-      "courriel": null,
+      "courriel": "jeff.beattie@pc.ola.org",
       "bureaux": [
+        {
+          "type": "Legislative office",
+          "adresse": "Room 123, North Wing, Main Legislative Building, Queen's Park",
+          "ville": "Toronto",
+          "codePostal": "M7A 1A8",
+          "telephone": "416-325-0120",
+          "courriel": null
+        },
         {
           "type": "Constituency office",
           "adresse": "Unit 102, 115 Hwy. 8",
@@ -2046,6 +2054,14 @@
       "numeroMembre": "127",
       "courriel": "susan.lahey@pc.ola.org",
       "bureaux": [
+        {
+          "type": "Legislative office",
+          "adresse": "Room 123, North Wing, Main Legislative Building, Queen's Park",
+          "ville": "Toronto",
+          "codePostal": "M7A 1A8",
+          "telephone": "416-325-0125",
+          "courriel": null
+        },
         {
           "type": "Constituency office",
           "adresse": "Unit 9, 45 Grist Mill Rd.",

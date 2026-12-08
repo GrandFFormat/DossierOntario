@@ -1623,8 +1623,25 @@
         "en": "Committee business",
         "fr": null
       }
+    ],
+    "https://www.ola.org/en/legislative-business/committees/finance-economic-affairs/parliament-44/transcripts/committee-transcript-2026-nov-24": [],
+    "https://www.ola.org/en/legislative-business/committees/government-agencies/parliament-44/transcripts/committee-transcript-2026-nov-26": [
+      {
+        "en": "Intended appointments",
+        "fr": null
+      },
+      {
+        "en": "Committee business",
+        "fr": null
+      }
+    ],
+    "https://www.ola.org/en/legislative-business/committees/public-accounts/parliament-44/transcripts/committee-transcript-2026-nov-23": [
+      {
+        "en": "2026 Special Report, Auditor General Ministry of Transportation Ministry of Colleges, Universities, Research Excellence and Security",
+        "fr": null
+      }
     ]
   },
-  "lus": "2026-12-01T00:23:13.161Z",
-  "nombre": 174
+  "lus": "2026-12-08T00:53:02.397Z",
+  "nombre": 177
 }

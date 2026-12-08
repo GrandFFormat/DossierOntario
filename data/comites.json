@@ -2,7 +2,7 @@
   "source": "https://www.ola.org/en/legislative-business/committees",
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-01T00:23:02.283Z",
+  "lus": "2026-12-08T00:52:57.831Z",
   "nombre": 8,
   "comites": [
     {
@@ -71,6 +71,11 @@
         }
       ],
       "transcriptions": [
+        {
+          "date": "2026-11-24",
+          "libelle": "Committee Transcript 2026-Nov-24",
+          "url": "https://www.ola.org/en/legislative-business/committees/finance-economic-affairs/parliament-44/transcripts/committee-transcript-2026-nov-24"
+        },
         {
           "date": "2026-11-18",
           "libelle": "Committee Transcript 2026-Nov-18",
@@ -294,6 +299,11 @@
         }
       ],
       "transcriptions": [
+        {
+          "date": "2026-11-26",
+          "libelle": "Committee Transcript 2026-Nov-26",
+          "url": "https://www.ola.org/en/legislative-business/committees/government-agencies/parliament-44/transcripts/committee-transcript-2026-nov-26"
+        },
         {
           "date": "2026-11-19",
           "libelle": "Committee Transcript 2026-Nov-19",
@@ -1143,23 +1153,23 @@
           "role": "Members"
         },
         {
-          "identifiant": "michelle-cooper",
-          "nom": "Hon. Michelle Cooper",
-          "role": "Members"
-        },
-        {
-          "identifiant": "george-darouze",
-          "nom": "George Darouze",
-          "role": "Members"
-        },
-        {
           "identifiant": "jess-dixon",
           "nom": "Jess Dixon",
           "role": "Members"
         },
         {
-          "identifiant": "mohamed-firin",
-          "nom": "Mohamed Firin",
+          "identifiant": "hardeep-singh-grewal",
+          "nom": "Hardeep Singh Grewal",
+          "role": "Members"
+        },
+        {
+          "identifiant": "logan-kanapathi",
+          "nom": "Logan Kanapathi",
+          "role": "Members"
+        },
+        {
+          "identifiant": "joseph-racinsky",
+          "nom": "Joseph Racinsky",
           "role": "Members"
         },
         {
@@ -1169,6 +1179,11 @@
         }
       ],
       "transcriptions": [
+        {
+          "date": "2026-11-23",
+          "libelle": "Committee Transcript 2026-Nov-23",
+          "url": "https://www.ola.org/en/legislative-business/committees/public-accounts/parliament-44/transcripts/committee-transcript-2026-nov-23"
+        },
         {
           "date": "2026-11-16",
           "libelle": "Committee Transcript 2026-Nov-16",
