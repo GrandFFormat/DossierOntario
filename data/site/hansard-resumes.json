@@ -1984,6 +1984,135 @@
       "faitLe": "2026-12-08T22:37:24.266Z",
       "tronque": false,
       "modele": "claude-sonnet-5-5"
+    },
+    "2026-12-08": {
+      "jour": "2026-12-08",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-08/hansard",
+      "en": [
+        "Bill 155 (Protect Ontario’s Northern and Rural Communities Act, 2026) passed second reading on division after the government moved that the question be put. It goes to the Standing Committee on the Interior.",
+        "In the Bill 155 debate, opposition members said the bill does too little for the north and rural areas. They raised the muffler fine increase, wildfire recovery, Highways 11, 17 and 69, health care and First Nations consultation.",
+        "Bill 140 (Building Ontario Faster Act, 2026) was debated at third reading. Opposition members objected to changes to the Environmental Bill of Rights, landfill consent and the committee process. The minister said public input and court access remain.",
+        "The government House leader moved that the question be put on Bill 140. The ayes carried by voice, and the recorded vote was deferred. Bill 148 was reported from committee as amended and ordered for third reading.",
+        "Question Period covered the Moxies uniform-cost reversal, OSAP and career colleges, online gambling ads, jail conditions and reduced sentences, data centres, water protection on Highway 7, hospital parking fees and security for synagogues.",
+        "Bill 156 (Home and Community Care Awareness Week, 2026) passed second reading and goes to the Standing Committee on Social Policy. Members from all parties supported it. Opposition members also asked for better pay and funding for home care.",
+        "New bills at first reading: Bills 170, 171 and 172, on Automotive Heritage Month, a northern health travel grant committee and a physical activity tax credit. Late shows covered occupational disease in mining and wildfire hydro and phone service at Lac des Mille Lacs."
+      ],
+      "fr": [
+        "Le projet de loi 155 (Loi de 2026 pour protéger les collectivités nordiques et rurales de l’Ontario) a franchi la deuxième lecture avec dissidence, après la motion du gouvernement pour mettre la question aux voix. Il est renvoyé au Comité permanent de l’intérieur.",
+        "Dans le débat sur le projet de loi 155, des député·e·s de l’opposition ont dit que le projet de loi en fait trop peu pour le Nord et les régions rurales. Ils ont parlé de l’amende pour les silencieux, des feux de forêt, des routes 11, 17 et 69, de la santé et de la consultation des Premières Nations.",
+        "Le projet de loi 140 (Loi de 2026 visant à bâtir l’Ontario plus rapidement) a été débattu en troisième lecture. L’opposition s’est opposée aux changements à la Charte des droits environnementaux, au consentement pour les sites d’enfouissement et au processus en comité. Le ministre a dit que la participation du public et l’accès aux tribunaux demeurent.",
+        "Le leader parlementaire du gouvernement a proposé de mettre la question aux voix sur le projet de loi 140. La motion a été adoptée de vive voix et le vote par appel nominal a été reporté. Le projet de loi 148 a été rapporté du comité avec amendements et renvoyé à la troisième lecture.",
+        "La période de questions a porté sur les uniformes chez Moxies, le RAFEO et les collèges privés, la publicité de jeux en ligne, les prisons et les peines réduites, les centres de données, l’eau et la route 7, les frais de stationnement des hôpitaux et la sécurité des synagogues.",
+        "Le projet de loi 156 (Loi de 2026 sur la Semaine de sensibilisation aux soins à domicile et en milieu communautaire) a franchi la deuxième lecture et va au Comité permanent de la politique sociale. Tous les partis l’ont appuyé. L’opposition a aussi demandé de meilleurs salaires et plus de financement.",
+        "Nouveaux projets de loi en première lecture : 170, 171 et 172, sur le Mois du patrimoine automobile, un comité sur les frais de transport médical dans le Nord et un crédit d’impôt pour l’activité physique. Les débats d’ajournement ont porté sur les maladies professionnelles dans les mines et sur l’électricité et le téléphone à Lac des Mille Lacs."
+      ],
+      "joueurs": [
+        {
+          "nom": "Tyler Watt",
+          "role": "Nepean",
+          "sujet": "Bill 155 mufflers, Bill 140, public safety",
+          "sujetFr": "Projet de loi 155 silencieux, projet de loi 140, sécurité publique"
+        },
+        {
+          "nom": "Steve Clark",
+          "role": "Government House Leader",
+          "sujet": "Moved closure on Bills 155 and 140",
+          "sujetFr": "Motions de clôture sur les projets de loi 155 et 140"
+        },
+        {
+          "nom": "Todd J. McCarthy",
+          "role": "Minister of the Environment, Conservation and Parks",
+          "sujet": "Defended Bill 140 schedule 8",
+          "sujetFr": "Défense de l’annexe 8 du projet de loi 140"
+        },
+        {
+          "nom": "Mike Schreiner",
+          "role": "Guelph",
+          "sujet": "Environmental Bill of Rights, Bill 140",
+          "sujetFr": "Charte des droits environnementaux, projet de loi 140"
+        },
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition",
+          "sujet": "Moxies uniforms, OSAP",
+          "sujetFr": "Uniformes chez Moxies, RAFEO"
+        },
+        {
+          "nom": "Nolan Quinn",
+          "role": "Minister of Colleges and Universities",
+          "sujet": "OSAP and career colleges",
+          "sujetFr": "RAFEO et collèges privés"
+        },
+        {
+          "nom": "Michael S. Kerzner",
+          "role": "Solicitor General",
+          "sujet": "Jails and crime",
+          "sujetFr": "Prisons et criminalité"
+        },
+        {
+          "nom": "Bill Rosenberg",
+          "role": "Algoma–Manitoulin",
+          "sujet": "Bill 156 home care week",
+          "sujetFr": "Projet de loi 156 semaine des soins à domicile"
+        },
+        {
+          "nom": "Jamie West",
+          "role": "Sudbury",
+          "sujet": "Occupational disease in mining",
+          "sujetFr": "Maladies professionnelles dans les mines"
+        },
+        {
+          "nom": "Sol Mamakwa",
+          "role": "Kiiwetinoong",
+          "sujet": "Lac des Mille Lacs wildfire recovery",
+          "sujetFr": "Rétablissement après les feux à Lac des Mille Lacs"
+        },
+        {
+          "nom": "Lee Fairclough",
+          "role": "Etobicoke–Lakeshore",
+          "sujet": "Online gambling ads, Bill 140",
+          "sujetFr": "Publicité de jeux en ligne, projet de loi 140"
+        },
+        {
+          "nom": "Trevor Jones",
+          "role": "Minister of Labour, Immigration, Training and Skills Development",
+          "sujet": "Workers, occupational exposure",
+          "sujetFr": "Travailleurs, exposition professionnelle"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "155",
+          "etape": "second reading"
+        },
+        {
+          "numero": "140",
+          "etape": "third reading"
+        },
+        {
+          "numero": "148",
+          "etape": "report"
+        },
+        {
+          "numero": "156",
+          "etape": "second reading"
+        },
+        {
+          "numero": "170",
+          "etape": "first reading"
+        },
+        {
+          "numero": "171",
+          "etape": "first reading"
+        },
+        {
+          "numero": "172",
+          "etape": "first reading"
+        }
+      ],
+      "faitLe": "2026-12-10T01:44:12.947Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
     }
   }
 }
