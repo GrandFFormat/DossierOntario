@@ -2113,6 +2113,280 @@
       "faitLe": "2026-12-10T01:44:12.947Z",
       "tronque": false,
       "modele": "claude-sonnet-5-5"
+    },
+    "2026-12-10": {
+      "jour": "2026-12-10",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-10/hansard",
+      "en": [
+        "The House passed third reading of Bill 148 (Protect Ontario Families and Communities Act, 2026) by 70 to 42, after a motion to end debate also carried 70 to 42.",
+        "In the Bill 148 debate, opposition members criticised the OSAP indemnity schedule, supervisors for public health units and the changes to career colleges. A government member spoke on child welfare and gender-based violence measures.",
+        "The House passed 12 private bills to revive companies or respect an institute, at second and third reading, including Bill Pr47 and Bill Pr57. Royal assent was then given to 15 bills.",
+        "Question Period: the Opposition Leader pressed the Health Minister on out-of-country cancer treatment for two patients. The minister cited the FAST program and said she cannot overturn decisions.",
+        "Question Period: the Colleges and Universities Minister was asked when OSAP loans would return for students at private career colleges. He said the aim is the new year, with a KPMG audit under way.",
+        "Other questions covered foreclosures, online gambling ads (new rules promised in the new year), ODSP rates, the Environmental Bill of Rights, jobs and agri-food.",
+        "The House voted 64 to 22 to adjourn until March 30, 2027. Opposition members said the long break limits accountability. The government House leader cited committee travel. Bill 174, an older adults advocate bill, passed first reading."
+      ],
+      "fr": [
+        "La Chambre a adopté la troisième lecture du projet de loi 148 (Loi de 2026 visant à protéger les familles et les collectivités en Ontario) par 70 voix contre 42. La motion de clôture du débat a aussi été adoptée par 70 contre 42.",
+        "Durant le débat sur le projet de loi 148, des député·e·s de l’opposition ont critiqué l’annexe sur l’indemnisation liée au RAFEO, les superviseurs des bureaux de santé publique et les changements aux collèges privés. Une députée du gouvernement a parlé de la protection de l’enfance et de la violence fondée sur le sexe.",
+        "La Chambre a adopté en deuxième et troisième lectures 12 projets de loi d’intérêt privé, dont les projets de loi Pr47 et Pr57. La sanction royale a ensuite été donnée à 15 projets de loi.",
+        "Période de questions : la chef de l’opposition a interrogé la ministre de la Santé sur le traitement du cancer hors pays pour deux patients. La ministre a cité le programme FAST et dit qu’elle ne peut pas renverser les décisions.",
+        "Période de questions : le ministre des Collèges et Universités a été interrogé sur le retour des prêts du RAFEO pour les étudiants des collèges privés. Il vise le nouvel an, avec un audit de KPMG en cours.",
+        "D’autres questions portaient sur les saisies hypothécaires, la publicité de jeu en ligne (nouvelles règles promises au nouvel an), le POSPH, la Charte des droits environnementaux, l’emploi et l’agroalimentaire.",
+        "La Chambre a voté par 64 contre 22 l’ajournement jusqu’au 30 mars 2027. Des député·e·s de l’opposition ont dit que cette longue pause nuit à la reddition de comptes. Le leader parlementaire du gouvernement a mentionné les voyages des comités. Le projet de loi 174, sur un défenseur des personnes âgées, a franchi la première lecture."
+      ],
+      "joueurs": [
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition",
+          "sujet": "Cancer treatment for two patients",
+          "sujetFr": "Traitement du cancer pour deux patients"
+        },
+        {
+          "nom": "Sylvia Jones",
+          "role": "Minister of Health",
+          "sujet": "FAST program, out-of-country coverage",
+          "sujetFr": "Programme FAST, couverture hors pays"
+        },
+        {
+          "nom": "Nolan Quinn",
+          "role": "Minister of Colleges and Universities",
+          "sujet": "OSAP and career colleges",
+          "sujetFr": "RAFEO et collèges privés"
+        },
+        {
+          "nom": "Adil Shamji",
+          "role": "Don Valley East",
+          "sujet": "Bill 148 critique, OSAP",
+          "sujetFr": "Critique du projet de loi 148, RAFEO"
+        },
+        {
+          "nom": "Charmaine Williams",
+          "role": "Associate Minister of Women’s Social and Economic Opportunity",
+          "sujet": "Spoke for Bill 148, moved closure",
+          "sujetFr": "Appui au projet de loi 148, clôture"
+        },
+        {
+          "nom": "Steve Clark",
+          "role": "Government House Leader",
+          "sujet": "Adjournment motion to March 30",
+          "sujetFr": "Motion d’ajournement au 30 mars"
+        },
+        {
+          "nom": "John Vanthof",
+          "role": "Timiskaming–Cochrane",
+          "sujet": "Opposed long adjournment",
+          "sujetFr": "Opposition à la longue pause"
+        },
+        {
+          "nom": "Zee Hamid",
+          "role": "Minister of Gaming",
+          "sujet": "Online gambling rules",
+          "sujetFr": "Règles sur le jeu en ligne"
+        },
+        {
+          "nom": "Rob Flack",
+          "role": "Minister of Housing",
+          "sujet": "Foreclosures, housing",
+          "sujetFr": "Saisies, logement"
+        },
+        {
+          "nom": "Catherine Fife",
+          "role": "Waterloo",
+          "sujet": "Older adults advocate bill",
+          "sujetFr": "Projet de loi sur l’intervenant pour les aînés"
+        },
+        {
+          "nom": "Mike Schreiner",
+          "role": "Guelph",
+          "sujet": "Opposed long adjournment",
+          "sujetFr": "Opposition à la longue pause"
+        },
+        {
+          "nom": "Todd J. McCarthy",
+          "role": "Minister of the Environment, Conservation and Parks",
+          "sujet": "Environmental Bill of Rights changes",
+          "sujetFr": "Changements à la Charte des droits environnementaux"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "148",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr47",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr48",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr50",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr51",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr52",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr53",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr54",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr55",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr57",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr58",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr61",
+          "etape": "third reading"
+        },
+        {
+          "numero": "Pr63",
+          "etape": "third reading"
+        },
+        {
+          "numero": "174",
+          "etape": "first reading"
+        }
+      ],
+      "faitLe": "2026-12-11T04:45:24.624Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
+    },
+    "2026-12-09": {
+      "jour": "2026-12-09",
+      "lien": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-09/hansard",
+      "en": [
+        "Third reading debate on Bill 148 (Protect Ontario Families and Communities Act, 2026) began and was adjourned. The minister and two parliamentary assistants described measures on child welfare, intimate images, long-term care, OSAP and career colleges.",
+        "Opposition members said the 18-schedule omnibus bill got too little time. They objected to legal protection for the government over OSAP and to new powers over public health boards. They said the bill does not restore students' OSAP loans.",
+        "Opposition members said the child welfare schedule does not address prevention or harm to children in care. They said committee amendments were all voted down, and government members had voted against their own schedule 10 by mistake before it was reopened.",
+        "Question Period: the NDP leader asked the Premier to reverse the denial of out-of-country cancer treatment for two patients. The Health Minister said she cannot overrule these decisions and pointed to the FAST program.",
+        "Question Period: Liberal members asked about court delays, jails and sentences. The Attorney General cited provincial investments and criticized federal bail law. Other questions covered nurse pay, groceries, highway safety and Metrolinx.",
+        "The House passed time allocation on Bill 140 (Building Ontario Faster Act, 2026) 69 to 41. It then passed third reading 69 to 41. The Leader of the Opposition was named and removed.",
+        "Bill 173 (Forestry Awareness Day) and private bill Pr62 had first reading. The House agreed to a motion allowing committees to meet during the winter adjournment."
+      ],
+      "fr": [
+        "Le débat de troisième lecture du projet de loi 148 (Loi de 2026 visant à protéger les familles et les collectivités en Ontario) a commencé et a été ajourné. Le ministre et deux adjoints parlementaires ont présenté des mesures sur la protection de l'enfance, les images intimes, les soins de longue durée, le RAFEO et les collèges privés.",
+        "Des député·e·s de l'opposition ont dit que ce projet de loi omnibus de 18 annexes a reçu trop peu de temps. Ils ont critiqué l'immunité juridique du gouvernement sur le RAFEO et les nouveaux pouvoirs sur les conseils de santé publique. Ils ont dit que les prêts ne sont pas rétablis.",
+        "Des député·e·s de l'opposition ont dit que l'annexe sur la protection de l'enfance ne règle ni la prévention ni les préjudices subis par les enfants pris en charge. Tous leurs amendements ont été rejetés en comité et le gouvernement avait voté contre sa propre annexe 10 par erreur avant sa réouverture.",
+        "Période de questions : la cheffe de l'opposition a demandé au premier ministre de revenir sur le refus d'un traitement du cancer hors pays pour deux patients. La ministre de la Santé a dit ne pas pouvoir renverser ces décisions et a cité le programme FAST.",
+        "Période de questions : des député·e·s libéraux ont interrogé le gouvernement sur les délais des tribunaux, les prisons et les peines. Le procureur général a cité des investissements provinciaux et critiqué la loi fédérale sur la mise en liberté sous caution. D'autres questions portaient sur le salaire des infirmières, l'épicerie, les routes et Metrolinx.",
+        "La Chambre a adopté la motion de clôture sur le projet de loi 140 (Loi de 2026 visant à bâtir l'Ontario plus rapidement) par 69 voix contre 41. Elle a ensuite adopté la troisième lecture par 69 voix contre 41. La cheffe de l'opposition a été nommée et expulsée.",
+        "Le projet de loi 173 (Journée de sensibilisation à la foresterie) et le projet de loi d'intérêt privé Pr62 ont franchi la première lecture. La Chambre a accepté une motion permettant aux comités de siéger pendant l'ajournement d'hiver."
+      ],
+      "joueurs": [
+        {
+          "nom": "Michael Parsa",
+          "role": "Minister of Children, Community and Social Services",
+          "sujet": "Bill 148 third reading",
+          "sujetFr": "Troisième lecture du projet de loi 148"
+        },
+        {
+          "nom": "Lorne Coe",
+          "role": "Whitby",
+          "sujet": "OSAP and career college measures",
+          "sujetFr": "RAFEO et collèges privés"
+        },
+        {
+          "nom": "John Jordan",
+          "role": "Lanark–Frontenac–Kingston",
+          "sujet": "Long-term care changes in Bill 148",
+          "sujetFr": "Soins de longue durée dans le projet de loi 148"
+        },
+        {
+          "nom": "Alexa Gilmour",
+          "role": "Parkdale–High Park",
+          "sujet": "Child welfare and committee process",
+          "sujetFr": "Protection de l'enfance et processus en comité"
+        },
+        {
+          "nom": "Peggy Sattler",
+          "role": "London West",
+          "sujet": "OSAP indemnity and public health takeover",
+          "sujetFr": "Immunité sur le RAFEO et prise en charge de la santé publique"
+        },
+        {
+          "nom": "Marit Stiles",
+          "role": "Leader of the Opposition",
+          "sujet": "Cancer patients' out-of-country treatment",
+          "sujetFr": "Traitement du cancer hors pays"
+        },
+        {
+          "nom": "Sylvia Jones",
+          "role": "Minister of Health",
+          "sujet": "Cancer treatment and nurse pay",
+          "sujetFr": "Traitement du cancer et salaire des infirmières"
+        },
+        {
+          "nom": "Doug Downey",
+          "role": "Attorney General",
+          "sujet": "Courts, jails and bail law",
+          "sujetFr": "Tribunaux, prisons et mise en liberté sous caution"
+        },
+        {
+          "nom": "John Fraser",
+          "role": "Ottawa South",
+          "sujet": "Public safety and OSAP chronology",
+          "sujetFr": "Sécurité publique et chronologie du RAFEO"
+        },
+        {
+          "nom": "Tyler Watt",
+          "role": "Nepean",
+          "sujet": "Committee mishap and OSAP fixes",
+          "sujetFr": "Incident en comité et correctifs au RAFEO"
+        },
+        {
+          "nom": "France Gélinas",
+          "role": "Nickel Belt",
+          "sujet": "Health information, public health, University of Sudbury",
+          "sujetFr": "Renseignements de santé, santé publique, Université de Sudbury"
+        },
+        {
+          "nom": "Prabmeet Singh Sarkaria",
+          "role": "Minister of Transportation",
+          "sujet": "Highway safety and Metrolinx",
+          "sujetFr": "Sécurité routière et Metrolinx"
+        }
+      ],
+      "projets": [
+        {
+          "numero": "148",
+          "etape": "third reading"
+        },
+        {
+          "numero": "140",
+          "etape": "third reading"
+        },
+        {
+          "numero": "173",
+          "etape": "first reading"
+        },
+        {
+          "numero": "Pr62",
+          "etape": "first reading"
+        }
+      ],
+      "faitLe": "2026-12-11T04:45:40.495Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
     }
   }
 }
