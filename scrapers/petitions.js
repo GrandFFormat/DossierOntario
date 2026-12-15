@@ -30,10 +30,33 @@ function isoEn(t) {
   return `${m[3]}-${String(MOIS_EN[m[1]]).padStart(2, '0')}-${m[2].padStart(2, '0')}`;
 }
 
+/** « Lennox, Robin » → « Robin Lennox », comme l'ancien index et le reste du site. */
+function prenomNom(t) {
+  // Le nouvel index ajoute « Hon. » aux ministres (« Clark, Hon. Steve ») ; l'ancien ne le faisait pas.
+  const m = /^([^,]+),\s*(.+)$/.exec((t ?? '').trim());
+  return (m ? `${m[2]} ${m[1]}` : (t ?? '').trim()).replace(/^Hon\.\s+/, '');
+}
+
 /** Les sujets de l'index : { numero, sujet, lignes[] }. */
 function lireIndex(html) {
   const $ = cheerio.load(html);
   const sujets = [];
+  // Forme de décembre 2026 : un seul tableau triable, une ligne par présentation
+  // (Number, Title, Member, Date tabled, Date of response). On regroupe par numéro.
+  const parNumero = new Map();
+  $('td[data-label="Number"]').each((_, td) => {
+    const tr = $(td).closest('tr');
+    const cel = (label) => texte(tr.find(`td[data-label="${label}"]`).first().html() ?? '');
+    const numero = Number(cel('Number'));
+    if (!numero) return;
+    if (!parNumero.has(numero)) parNumero.set(numero, { numero, sujet: cel('Title'), lignes: [] });
+    parNumero.get(numero).lignes.push([prenomNom(cel('Member')), cel('Date tabled'), cel('Date of response')]);
+  });
+  if (parNumero.size) {
+    for (const s of parNumero.values()) s.lignes.sort((a, b) => (isoEn(a[1]) ?? '').localeCompare(isoEn(b[1]) ?? ''));
+    return [...parNumero.values()];
+  }
+  // Ancienne forme (jusqu'en décembre 2026) : un bloc par sujet.
   $('.views-row').each((_, rang) => {
     const titre = texte($(rang).find('h4').first().html() ?? '');
     const m = /^No\.\s*(\d+)\s+(.+)$/i.exec(titre);
