@@ -12,9 +12,8 @@
 // Usage : node scripts/verifier-votes.js
 
 import { readFileSync, existsSync } from 'node:fs';
-import { lirePage, texte, ADRESSE } from '../scrapers/ola.js';
+import { procesVerbaux } from '../scrapers/proces-verbaux.js';
 
-const INDEX = `${ADRESSE.base}/en/legislative-business/house-documents/parliament-44/session-1/`;
 const VOTES_PATH = 'data/votes.json';
 const SANS_NOMS_PATH = 'data/votes-sans-noms.json';
 
@@ -27,36 +26,17 @@ async function main() {
     ...(existsSync(SANS_NOMS_PATH) ? JSON.parse(readFileSync(SANS_NOMS_PATH, 'utf-8')).votes ?? [] : []),
   ];
 
-  const index = await lirePage(INDEX);
-  // L'index liste chaque jour de séance, le plus souvent par son Journal des débats
-  // (« /hansard »). On en tire les DATES, puis on va chercher le procès-verbal de
-  // chacune : c'est lui qui annonce les votes.
-  const jours = [...new Set([...index.matchAll(/session-1\/(\d{4}-\d{2}-\d{2})\//g)].map((m) => m[1]))].sort();
-  console.log(`${jours.length} jours de séance avec procès-verbal.`);
+  // Les procès-verbaux sont lus par scrapers/proces-verbaux.js et gardés d'une semaine à
+  // l'autre : seuls les jours nouveaux (et ceux des 14 derniers jours) sont téléchargés.
+  const { parJour, sansProcesVerbal } = await procesVerbaux();
+  console.log(`${parJour.size} jours de séance avec procès-verbal.`);
 
   const parJourOfficiel = new Map();
   let total = 0;
-
-  const sansProcesVerbal = [];
-  for (const jour of jours) {
-    let html;
-    try {
-      html = await lirePage(`${ADRESSE.base}/en/legislative-business/house-documents/parliament-44/session-1/${jour}/votes-proceedings`);
-    } catch (err) {
-      // Un jour de séance À VENIR a déjà son Feuilleton mais pas encore son
-      // procès-verbal : ola.org répond 404, et c'est normal.
-      if (/HTTP 404/.test(err.message)) {
-        sansProcesVerbal.push(jour);
-        continue;
-      }
-      throw err;
-    }
-    // Les procès-verbaux sont bilingues : chaque annonce apparaît en anglais ET en
-    // français. On ne compte que la version anglaise, sinon on double tout.
-    const annonces = texte(html).match(/(Carried|Lost) on the following division/gi) ?? [];
-    parJourOfficiel.set(jour, annonces.length);
-    total += annonces.length;
-    if (annonces.length) console.log(`  ${jour} : ${annonces.length} vote(s) annoncé(s)`);
+  for (const [jour, f] of parJour) {
+    parJourOfficiel.set(jour, f.annonces);
+    total += f.annonces;
+    if (f.annonces) console.log(`  ${jour} : ${f.annonces} vote(s) annoncé(s)`);
   }
 
   const parJourRecolte = new Map();

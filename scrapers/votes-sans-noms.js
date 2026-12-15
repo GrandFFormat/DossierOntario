@@ -17,65 +17,31 @@
 // Usage : node scrapers/votes-sans-noms.js
 
 import { writeFileSync, mkdirSync } from 'node:fs';
-import { lirePage, texte, ADRESSE, LEGISLATURE, SESSION } from './ola.js';
+import { LEGISLATURE, SESSION } from './ola.js';
+import { procesVerbaux, pv } from './proces-verbaux.js';
 
-const INDEX = `${ADRESSE.base}/en/legislative-business/house-documents/parliament-44/session-1/`;
-const pv = (jour) => `${ADRESSE.base}/en/legislative-business/house-documents/parliament-44/session-1/${jour}/votes-proceedings`;
 const OUT_PATH = 'data/votes-sans-noms.json';
 
-// « Carried on the following division – Ayes 69, Nays 25 » (tiret demi-cadratin).
-// Le deux-points, lui, annonce une liste de noms : ces votes-là ont leur propre page.
-const SANS_NOMS = /(Carried|Lost) on the following division\s*[–-]\s*Ayes (\d+), Nays (\d+)/g;
-
-// On n'essaie PAS de recomposer la phrase du procès-verbal : il est bilingue, ses phrases
-// s'entremêlent, et « L’hon. » porte un point qui casse tout découpage. On relève donc
-// les deux faits que le procès-verbal énonce noir sur blanc — QUI propose, et QUELLE
-// motion — et c'est le site qui écrit l'étiquette, dans la langue du visiteur.
-const MOTION = /((?:Hon\.\s+)?[A-Z][\p{L}'’\-]+(?:\s+[A-Z][\p{L}'’\-]+){0,3})\s+moved adjournment of the (House|debate)\./gu;
-
-function motionAvant(t, position) {
-  const avant = t.slice(Math.max(0, position - 500), position);
-  MOTION.lastIndex = 0;
-  let dernier = null;
-  let trouve;
-  while ((trouve = MOTION.exec(avant))) dernier = trouve;
-  if (!dernier) return { proposePar: null, motion: null };
-  return {
-    proposePar: dernier[1].trim(),
-    motion: dernier[2].toLowerCase() === 'house' ? 'ajournement-chambre' : 'ajournement-debat',
-  };
-}
-
+// La lecture des procès-verbaux, et ce qu'on y relève (qui propose, quelle motion, le
+// compte), est dans scrapers/proces-verbaux.js : partagée avec scripts/verifier-votes.js
+// et gardée d'une semaine à l'autre (15 déc. 2026).
 async function main() {
-  const index = await lirePage(INDEX);
-  const jours = [...new Set([...index.matchAll(/session-1\/(\d{4}-\d{2}-\d{2})\//g)].map((m) => m[1]))].sort();
+  // parJour ne contient que les jours qui ont un procès-verbal (les séances à venir n'en ont pas).
+  const { parJour } = await procesVerbaux();
+  const jours = [...parJour.keys()];
+  const jourSansPv = 0;
 
   const votes = [];
-  let jourSansPv = 0;
-
-  for (const jour of jours) {
-    let html;
-    try {
-      html = await lirePage(pv(jour));
-    } catch (err) {
-      // Séance à venir : le Feuilleton existe déjà, le procès-verbal pas encore.
-      if (/HTTP 404/.test(err.message)) { jourSansPv++; continue; }
-      throw err;
-    }
-
-    const t = texte(html);
-    SANS_NOMS.lastIndex = 0;
-    let trouve;
-    while ((trouve = SANS_NOMS.exec(t))) {
-      const { proposePar, motion } = motionAvant(t, trouve.index);
+  for (const [jour, f] of parJour) {
+    for (const v of f.sansNoms) {
       votes.push({
         date: jour,
-        proposePar,
-        motion,
-        resultatEn: trouve[1],
-        resultatFr: trouve[1] === 'Carried' ? 'Adoptée' : 'Rejetée',
-        pour: Number(trouve[2]),
-        contre: Number(trouve[3]),
+        proposePar: v.proposePar,
+        motion: v.motion,
+        resultatEn: v.resultatEn,
+        resultatFr: v.resultatEn === 'Carried' ? 'Adoptée' : 'Rejetée',
+        pour: v.pour,
+        contre: v.contre,
         // Ce qui manque, et pourquoi : à dire tel quel sur le site.
         sansNoms: true,
         source: pv(jour),

@@ -1,0 +1,462 @@
+{
+ "explication": "Faits relevés dans les procès-verbaux d’ola.org, par jour de séance : nombre de votes annoncés et votes sans liste de noms. Gardés pour ne pas relire chaque semaine les procès-verbaux déjà publiés.",
+ "source": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/",
+ "jours": {
+  "2025-04-14": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-04-15": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-04-16": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-04-17": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-04-29": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-04-30": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-05-01": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-05": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-05-06": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-05-07": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-08": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-12": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-05-13": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-14": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-15": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-26": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-27": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-05-28": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-05-29": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-06-02": {
+   "annonces": 7,
+   "sansNoms": []
+  },
+  "2025-06-03": {
+   "annonces": 6,
+   "sansNoms": []
+  },
+  "2025-06-04": {
+   "annonces": 5,
+   "sansNoms": [
+    {
+     "proposePar": "Marit Stiles",
+     "motion": "ajournement-chambre",
+     "resultatEn": "Lost",
+     "pour": 44,
+     "contre": 73
+    }
+   ]
+  },
+  "2025-06-05": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-10-20": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-10-21": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-10-22": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-10-23": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-10-27": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-10-28": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-10-29": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2025-10-30": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-11-03": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-11-04": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-11-05": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-11-06": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-11-17": {
+   "annonces": 6,
+   "sansNoms": []
+  },
+  "2025-11-18": {
+   "annonces": 1,
+   "sansNoms": [
+    {
+     "proposePar": "Marit Stiles",
+     "motion": "ajournement-chambre",
+     "resultatEn": "Lost",
+     "pour": 24,
+     "contre": 61
+    }
+   ]
+  },
+  "2025-11-19": {
+   "annonces": 3,
+   "sansNoms": [
+    {
+     "proposePar": "Hon. Steve Clark",
+     "motion": "ajournement-chambre",
+     "resultatEn": "Carried",
+     "pour": 69,
+     "contre": 25
+    }
+   ]
+  },
+  "2025-11-20": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-11-24": {
+   "annonces": 6,
+   "sansNoms": []
+  },
+  "2025-11-25": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-11-26": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-11-27": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-12-01": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-12-02": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2025-12-03": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-12-04": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2025-12-08": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2025-12-09": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-12-10": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2025-12-11": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-03-23": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-03-24": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-03-25": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-03-26": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-03-30": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-03-31": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-04-01": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-04-02": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-04-13": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-04-14": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-04-15": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-04-16": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-04-20": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-04-21": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-04-22": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-04-23": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-05-04": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-05-05": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-05-06": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-05-07": {
+   "annonces": 5,
+   "sansNoms": []
+  },
+  "2026-05-11": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-05-12": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-05-13": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-05-14": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-05-25": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-05-26": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-05-27": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-05-28": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-06-01": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-06-02": {
+   "annonces": 3,
+   "sansNoms": [
+    {
+     "proposePar": "Hon. Steve Clark",
+     "motion": "ajournement-chambre",
+     "resultatEn": "Carried",
+     "pour": 57,
+     "contre": 28
+    }
+   ]
+  },
+  "2026-10-27": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-10-28": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-10-29": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-11-02": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-11-03": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-11-04": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-11-05": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-11-16": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-11-17": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-11-18": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-11-19": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-11-23": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-11-24": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-11-25": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-11-26": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-11-30": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-12-01": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-12-02": {
+   "annonces": 3,
+   "sansNoms": []
+  },
+  "2026-12-03": {
+   "annonces": 1,
+   "sansNoms": []
+  },
+  "2026-12-07": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-12-08": {
+   "annonces": 0,
+   "sansNoms": []
+  },
+  "2026-12-09": {
+   "annonces": 2,
+   "sansNoms": []
+  },
+  "2026-12-10": {
+   "annonces": 4,
+   "sansNoms": [
+    {
+     "proposePar": "Hon. Steve Clark",
+     "motion": "ajournement-chambre",
+     "resultatEn": "Carried",
+     "pour": 64,
+     "contre": 24
+    }
+   ]
+  }
+ }
+}

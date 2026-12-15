@@ -151,8 +151,19 @@ async function main() {
   const parUrl = new Map(anciens.map((v) => [v.url, v]));
 
   let lus = 0;
+  let connus = 0;
   const echecs = [];
   for (const url of cibles) {
+    // Un vote publié ne change plus (15 déc. 2026) : on ne relit que les votes nouveaux, et
+    // ceux dont il manque quelque chose (liste de noms vide, ou le français pas encore lu).
+    // Avant, les 134 votes étaient relus en anglais ET en français chaque semaine (27 min).
+    const ancien = parUrl.get(url);
+    const complet = ancien && ancien.votants?.length && (sansFrancais || !ancien.urlFr || ancien.sujetFr);
+    if (complet && !process.argv.includes('--tout')) {
+      ancien.origine = liens.get(url) ?? ancien.origine;
+      connus++;
+      continue;
+    }
     try {
       const en = lireVote(await lirePage(url), 'en');
       let fr = null;
@@ -230,7 +241,7 @@ async function main() {
 
   const ecarts = votes.filter((v) => v.ecartCompte).length;
   console.log(
-    `${lus} votes lus (${votes.length} au total dans ${OUT_PATH}).` +
+    `${lus} votes lus, ${connus} déjà connus (${votes.length} au total dans ${OUT_PATH}).` +
       `\n  votes sur des projets de loi : ${votes.filter((v) => v.origine?.type === 'projet').length}` +
       `\n  votes sur des motions : ${votes.filter((v) => v.origine?.type === 'motion').length}` +
       (ecarts ? `\n  ⚠ écarts entre le compte annoncé et les noms listés : ${ecarts}` : '') +
