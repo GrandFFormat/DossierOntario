@@ -10,11 +10,11 @@
    },
    "fr": {
     "titre": "Un élu municipal pourra perdre son siège pour un manquement au code de déontologie",
-    "texte": "Le code de déontologie des élus municipaux sera fixé par règlement du lieutenant-gouverneur en conseil et non plus par chaque municipalité. Après son enquête, le commissaire à l’intégrité de la municipalité pourra recommander au commissaire à l’intégrité de l’Ontario de déclarer vacant le siège d’un membre du conseil. Si ce dernier le recommande à son tour, le conseil doit voter dans les 30 jours et la recommandation n’est approuvée que si tous les membres admis à voter sont pour. Le membre destitué est inhabile à siéger au conseil et aux conseils locaux pendant quatre ans."
+    "texte": "Le code de déontologie des élus municipaux pourra être fixé par règlement du lieutenant-gouverneur en conseil et non plus par chaque municipalité. Après son enquête, le commissaire à l’intégrité de la municipalité pourra recommander au commissaire à l’intégrité de l’Ontario de déclarer vacant le siège d’un membre du conseil. Si ce dernier le recommande à son tour, le conseil devra voter dans les 30 jours et la recommandation ne sera approuvée que si tous les membres admis à voter sont pour. Le membre destitué sera inhabile à siéger au conseil et aux conseils locaux pendant quatre ans."
    },
    "en": {
     "titre": "Municipal councillors could lose their seat for breaching the code of conduct",
-    "texte": "The code of conduct for municipal councillors will be set by a Lieutenant Governor in Council regulation instead of by each municipality. After an inquiry, a municipal Integrity Commissioner will be able to recommend to the Integrity Commissioner of Ontario that a member’s seat be declared vacant. If the Integrity Commissioner of Ontario recommends it too, council must vote within 30 days and the recommendation passes only if every member eligible to vote is in favour. A member who is removed is disqualified from council and local boards for four years."
+    "texte": "The code of conduct for municipal councillors may be set by a Lieutenant Governor in Council regulation instead of by each municipality. After an inquiry, a municipal Integrity Commissioner will be able to recommend to the Integrity Commissioner of Ontario that a member’s seat be declared vacant. If the Integrity Commissioner of Ontario recommends it too, council will have to vote within 30 days and the recommendation will pass only if every member eligible to vote is in favour. A member who is removed will be disqualified from council and local boards for four years."
    },
    "etapes": [
     {
@@ -44,7 +44,7 @@
    },
    "fr": {
     "titre": "Conduite dangereuse : permis suspendu 90 jours sur-le-champ",
-    "texte": "Un agent de police qui a des motifs raisonnables de croire qu’une personne a conduit dangereusement au sens du Code criminel devra suspendre son permis pour 90 jours et faire mettre son véhicule en fourrière pour sept jours. L’amende pour conduite imprudente sera d’au moins 1 000 $ et d’au plus 5 000 $ (au lieu de 400 $ à 2 000 $). Les recherches médicales invasives sur les chats et les chiens seront interdites, sauf exceptions. Les caméras et les enregistrements sont interdits pendant une enquête du coroner, sauf exceptions autorisées."
+    "texte": "Un agent de police qui a des motifs raisonnables de croire qu’une personne a conduit dangereusement au sens du Code criminel devra suspendre son permis pour 90 jours et faire mettre son véhicule en fourrière pour sept jours. L’amende pour conduite imprudente sera d’au moins 1 000 $ et d’au plus 5 000 $ (au lieu de 400 $ à 2 000 $). Les recherches médicales invasives sur les chats et les chiens seront interdites, sauf exceptions. Les photos et les enregistrements sont interdits pendant une enquête du coroner, sauf exceptions autorisées."
    },
    "en": {
     "titre": "Dangerous driving: 90-day licence suspension on the spot",
@@ -102,11 +102,11 @@
    },
    "fr": {
     "titre": "Billets revendus au prix payé au plus et magasins ouverts le jour de la Famille",
-    "texte": "Nul ne doit revendre un billet d’événement pour plus que le prix total payé au vendeur, plus les frais et taxes du revendeur ou de la plateforme. Un règlement municipal ne peut plus obliger les commerces de détail à fermer le jour de la Famille ou le jour de la fête de la Reine. Le lieutenant-gouverneur en conseil peut emprunter au plus 35 milliards de dollars. Les 35 offices de protection de la nature seront fusionnés en 8 nouveaux offices."
+    "texte": "Nul ne doit revendre un billet d’événement pour plus que le prix total payé au vendeur initial, plus les frais et taxes du revendeur ou de la plateforme. Un règlement municipal ne peut plus obliger les commerces de détail à fermer le jour de la Famille ou le jour de la fête de la Reine. Le lieutenant-gouverneur en conseil peut emprunter au plus 35 milliards de dollars. 35 offices de protection de la nature seront fusionnés en 8 nouveaux offices. Ce résumé ne retient que quelques-unes des 17 annexes de la loi."
    },
    "en": {
     "titre": "Resale tickets capped at the price paid and stores open on Family Day",
-    "texte": "No one may resell an event ticket for more than the total price paid to the seller, plus the reseller’s or platform’s fees and taxes. A municipal by-law can no longer require retail stores to close on Family Day or Victoria Day. The Lieutenant Governor in Council may borrow up to $35 billion. Ontario’s 35 conservation authorities will be merged into 8 new authorities."
+    "texte": "No one may resell an event ticket for more than the total price paid to the primary seller, plus the reseller’s or platform’s fees and taxes. A municipal by-law can no longer require retail stores to close on Family Day or Victoria Day. The Lieutenant Governor in Council may borrow up to $35 billion. 35 conservation authorities will be merged into 8 new authorities. This summary covers only some of the Act's 17 Schedules."
    },
    "etapes": [
     {
@@ -116,8 +116,8 @@
     },
     {
      "date": "2026-03-26",
-     "fr": "Annexes 6 et 8 (droits de cession immobilière) : effet rétroactif au 26 mars 2026",
-     "en": "Schedules 6 and 8 (land transfer tax): retroactive to March 26, 2026"
+     "fr": "Annexe 6 (Loi de 2019 sur la viabilité, la transparence et la responsabilité financières) et annexe 8 (droits de cession immobilière) : effet rétroactif au 26 mars 2026",
+     "en": "Schedule 6 (Fiscal Sustainability, Transparency and Accountability Act, 2019) and Schedule 8 (land transfer tax): retroactive to March 26, 2026"
     },
     {
      "date": "2026-04-01",
@@ -181,7 +181,7 @@
    },
    "fr": {
     "titre": "Les villes ne peuvent plus exiger de bornes de recharge dans les stationnements",
-    "texte": "Un règlement municipal de zonage ne peut plus exiger que le propriétaire d’un bâtiment fournisse un appareillage de recharge des véhicules électriques pour son stationnement. La cité de Toronto ne peut plus l’exiger non plus. Les maisons de retraite sans but lucratif sont exemptées des redevances d’aménagement. Le ministre des Transports peut fixer par règlement les tarifs des réseaux de transport en commun prescrits, qui doivent participer à un système tarifaire unifié."
+    "texte": "Un règlement municipal de zonage ne peut plus exiger que le propriétaire d’un bâtiment fournisse un appareillage de recharge des véhicules électriques pour son stationnement. La cité de Toronto ne peut plus l’exiger non plus. Les projets de maisons de retraite sans but lucratif sont exemptés des redevances d’aménagement. Le ministre des Transports peut fixer par règlement les tarifs des réseaux de transport en commun prescrits, qui doivent participer à un système tarifaire unifié."
    },
    "en": {
     "titre": "Cities can no longer require EV chargers in parking",
@@ -215,11 +215,11 @@
    },
    "fr": {
     "titre": "Le ministre pourra nommer le président de huit conseils régionaux",
-    "texte": "Après l’élection de 2026, le président du conseil de huit municipalités (Durham, Halton, Muskoka, Niagara, Peel, Simcoe, Waterloo et York) est nommé par le ministre par arrêté ou, à défaut, par les membres du conseil. Le ministre peut aussi destituer ce président et en nommer un autre. Les candidatures déjà déposées pour ces postes et pour tous les sièges du conseil de Niagara sont réputées retirées à la sanction. Les conseils de Simcoe et de Niagara se composent du président nommé et des présidents du conseil de chaque municipalité de palier inférieur (16 à Simcoe, 12 à Niagara)."
+    "texte": "Après l’élection de 2026, le président du conseil de huit municipalités (Durham, Halton, Muskoka, Niagara, Peel, Simcoe, Waterloo et York) peut être nommé par le ministre par arrêté. Sinon, les membres du conseil le nomment. Le ministre peut aussi destituer ce président et en nommer un autre. Les candidatures déjà déposées pour ces postes et pour tous les sièges du conseil de Niagara sont réputées retirées à la sanction. Les conseils de Simcoe et de Niagara se composent du président nommé et des présidents du conseil de chaque municipalité de palier inférieur (16 à Simcoe, 12 à Niagara)."
    },
    "en": {
     "titre": "The Minister can appoint the head of eight regional councils",
-    "texte": "After the 2026 election, the head of council of eight municipalities (Durham, Halton, Muskoka, Niagara, Peel, Simcoe, Waterloo and York) is appointed by the Minister by order or, failing that, by council members. The Minister may also remove that head of council and appoint another. Nominations already filed for these offices and for every seat on Niagara’s council are deemed withdrawn on Royal Assent. The Simcoe and Niagara councils will consist of the appointed head plus the head of council of each lower-tier municipality (16 in Simcoe, 12 in Niagara)."
+    "texte": "After the 2026 election, the head of council of eight municipalities (Durham, Halton, Muskoka, Niagara, Peel, Simcoe, Waterloo and York) may be appointed by the Minister by order. Otherwise, council members appoint the head. The Minister may also remove that head of council and appoint another. Nominations already filed for these offices and for every seat on Niagara’s council are deemed withdrawn on Royal Assent. The Simcoe and Niagara councils will consist of the appointed head plus the head of council of each lower-tier municipality (16 in Simcoe, 12 in Niagara)."
    },
    "etapes": [
     {
@@ -263,8 +263,8 @@
     },
     {
      "date": null,
-     "fr": "À une date fixée par décret : annexe 3, articles 6 à 8 (abrogation de la Loi de 2005 sur le Conseil ontarien de la qualité de l’enseignement supérieur)",
-     "en": "On a day to be named by order: Schedule 3, sections 6 to 8 (repeal of the Higher Education Quality Council of Ontario Act, 2005)"
+     "fr": "À une date fixée par décret : annexe 3, articles 6 à 8 (dissolution du Conseil et abrogation de la Loi de 2005 sur le Conseil ontarien de la qualité de l’enseignement supérieur)",
+     "en": "On a day to be named by order: Schedule 3, sections 6 to 8 (dissolution of the Council and repeal of the Higher Education Quality Council of Ontario Act, 2005)"
     }
    ],
    "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-05/b101ra_e.pdf"
@@ -278,11 +278,11 @@
    },
    "fr": {
     "titre": "Certains acheteurs, dont des étrangers, ne pourront plus acheter de terres agricoles",
-    "texte": "Une personne désignée par règlement, qui peut être un étranger, une personne morale ou une autre entité, ne pourra pas acheter de terres agricoles ni d’intérêt sur ces terres sans l’autorisation du ministre. Le registrateur devra refuser d’enregistrer une cession de terres agricoles si les renseignements exigés ne sont pas fournis au ministre. L’amende est d’au plus 500 000 $ pour un particulier et d’au plus 1 000 000 $ pour une personne morale. La Loi sur la qualité et la salubrité des aliments s’appliquera aussi au lait et aux produits du lait."
+    "texte": "Les étrangers, ainsi que les particuliers et les entités qui répondent aux critères fixés par règlement, ne pourront pas acheter de terres agricoles ni d’intérêt sur ces terres sans l’autorisation du ministre. Le registrateur devra refuser d’enregistrer une cession de terres agricoles si les renseignements exigés ne sont pas fournis au ministre. L’amende est d’au plus 500 000 $ pour un particulier et d’au plus 1 000 000 $ pour une personne morale. La Loi sur la qualité et la salubrité des aliments s’appliquera aussi au lait et aux produits du lait."
    },
    "en": {
     "titre": "Certain buyers, including foreigners, will be barred from buying farmland",
-    "texte": "A person or entity designated by regulation, which may include a foreign national or a corporation, will not be able to buy farmland or an interest in farmland without the Minister’s approval. The land registrar will have to refuse to register a transfer of farmland if the required information has not been given to the Minister. The fine is up to $500,000 for an individual and up to $1,000,000 for a corporation. The Food Safety and Quality Act, 2001 will also cover milk and milk products."
+    "texte": "Foreign nationals, and individuals or entities that meet criteria set by regulation, will not be able to buy farmland or an interest in farmland without the Minister’s approval. The land registrar will have to refuse to register a transfer of farmland if the required information has not been given to the Minister. The fine is up to $500,000 for an individual and up to $1,000,000 for a corporation. The Food Safety and Quality Act, 2001 will also cover milk and milk products."
    },
    "etapes": [
     {
@@ -340,11 +340,11 @@
     "en": "S.O. 2026, c. 5"
    },
    "fr": {
-    "titre": "Remise de la part fédérale de la TVH sur un logement : jusqu’à 50 000 $",
+    "titre": "Le ministre pourra rembourser la part fédérale de la TVH sur un logement, jusqu’à 50 000 $",
     "texte": "Le ministre des Finances peut, par règlement, accorder un crédit ou un paiement pour tout ou partie de la composante fédérale de la TVH payée sur un bien résidentiel. Ce crédit ou ce paiement ne doit pas dépasser 50 000 $. Si le règlement exige une convention de vente conclue avant une date, cette date doit être au plus tard le 31 mars 2027. Une personne qui reçoit une somme à laquelle elle n’a pas droit doit la rembourser au ministre."
    },
    "en": {
-    "titre": "Rebate of the federal part of HST on a home: up to $50,000",
+    "titre": "The Minister may rebate the federal part of HST on a home, up to $50,000",
     "texte": "The Minister of Finance may, by regulation, provide a credit or payment for all or part of the federal component of HST paid on residential property. The credit or payment must not exceed $50,000. If the regulation requires an agreement of purchase and sale signed by a certain date, that date must be no later than March 31, 2027. A person who receives an amount they were not entitled to must repay it to the Minister."
    },
    "etapes": [
@@ -365,11 +365,11 @@
    },
    "fr": {
     "titre": "Presses à comprimés pour fabriquer de la drogue : jusqu’à 250 000 $ d’amende",
-    "texte": "Nul ne doit utiliser, posséder ou vendre une presse à comprimés ou un précurseur pour un usage contraire à la Loi réglementant certaines drogues et autres substances (Canada). La peine est d’au plus 250 000 $ d’amende et de deux ans d’emprisonnement, ou des deux. Une municipalité locale peut imposer une pénalité administrative à qui ne respecte pas son règlement de zonage sur l’utilisation du sol. Les victimes de harcèlement criminel sont ajoutées aux victimes présumées avoir subi des troubles affectifs dans la Charte de 1995 des droits des victimes d’infractions criminelles."
+    "texte": "Nul ne doit utiliser, posséder ou vendre une presse à comprimés ou un précurseur pour un usage contraire à la Loi réglementant certaines drogues et autres substances (Canada). La peine est d’au plus 250 000 $ d’amende et de deux ans d’emprisonnement, ou des deux. Une municipalité locale peut imposer une pénalité administrative à qui ne respecte pas son règlement de zonage sur l’utilisation du sol. Les victimes de harcèlement criminel sont ajoutées aux victimes présumées avoir subi des troubles affectifs dans la Charte de 1995 des droits des victimes d’infractions criminelles. Ce résumé ne retient que quelques-unes des 16 annexes de la loi."
    },
    "en": {
     "titre": "Pill presses used to make drugs: fines up to $250,000",
-    "texte": "No person may use, possess or sell a pill press or a precursor in a way that would contravene the Controlled Drugs and Substances Act (Canada). The penalty is a fine of up to $250,000, up to two years in prison, or both. A local municipality may impose an administrative penalty on anyone who does not comply with its zoning by-law on land use. Victims of criminal harassment are added to the victims presumed to have suffered emotional distress under the Victims’ Bill of Rights, 1995."
+    "texte": "No person may use, possess or sell a pill press or a precursor in a way that would contravene the Controlled Drugs and Substances Act (Canada). The penalty is a fine of up to $250,000, up to two years in prison, or both. A local municipality may impose an administrative penalty on anyone who does not comply with its zoning by-law on land use. Victims of criminal harassment are added to the victims presumed to have suffered emotional distress under the Victims’ Bill of Rights, 1995. This summary covers only some of the Act's 16 Schedules."
    },
    "etapes": [
     {
@@ -399,17 +399,17 @@
    },
    "fr": {
     "titre": "Crédits anticipés pour 2027-2028 et impôts scolaires versés à la province",
-    "texte": "Crédits votés d’avance pour l’exercice 2027-2028, en attendant le budget : au plus 226 444 867 000 $ pour les dépenses de la fonction publique, 10 757 414 800 $ pour ses investissements et 408 521 500 $ pour les bureaux des fonctionnaires de l’Assemblée. Des crédits anticipés supplémentaires pour 2026-2027 ajoutent au plus 14 843 117 100 $, 4 902 000 100 $ et 16 232 100 $. Les impôts fonciers scolaires perçus par les municipalités seront versés au ministre des Finances plutôt qu’aux conseils scolaires. Il sera interdit de cultiver du cannabis pour le vendre au détail en Ontario, sauf pour le vendre à la Société ontarienne de vente du cannabis ou par son entremise."
+    "texte": "Crédits votés d’avance pour l’exercice 2027-2028, en attendant le vote des crédits : au plus 226 444 867 000 $ pour les dépenses de la fonction publique, 10 757 414 800 $ pour ses investissements et 408 521 500 $ pour les bureaux des fonctionnaires de l’Assemblée. Des crédits anticipés supplémentaires pour 2026-2027 ajoutent au plus 14 843 117 100 $, 4 902 000 100 $ et 16 232 100 $. Les impôts fonciers scolaires perçus par les municipalités seront versés au ministre des Finances plutôt qu’aux conseils scolaires. Il sera interdit de cultiver du cannabis pour le vendre au détail en Ontario, sauf pour le vendre à la Société ontarienne de vente du cannabis ou par son entremise. Ce résumé ne retient que quelques-unes des 25 annexes de la loi."
    },
    "en": {
     "titre": "Interim supply for 2027-28 and school taxes paid to the province",
-    "texte": "Supply voted in advance for 2027-28, pending the budget: up to $226,444,867,000 for public service expenses, $10,757,414,800 for its investments and $408,521,500 for the Legislative Offices. Supplementary interim supply for 2026-27 adds up to $14,843,117,100, $4,902,000,100 and $16,232,100. School property taxes collected by municipalities will be paid to the Minister of Finance instead of school boards. Growing cannabis for retail sale in Ontario will be prohibited, except for sale to or through the Ontario Cannabis Retail Corporation."
+    "texte": "Supply voted in advance for 2027-28, pending the voting of supply: up to $226,444,867,000 for public service expenses, $10,757,414,800 for its investments and $408,521,500 for the Legislative Offices. Supplementary interim supply for 2026-27 adds up to $14,843,117,100, $4,902,000,100 and $16,232,100. School property taxes collected by municipalities will be paid to the Minister of Finance instead of school boards. Growing cannabis for retail sale in Ontario will be prohibited, except for sale to or through the Ontario Cannabis Retail Corporation. This summary covers only some of the Act's 25 Schedules."
    },
    "etapes": [
     {
      "date": "2026-11-30",
-     "fr": "Dès la sanction : la plupart des annexes, dont les annexes 3, 10, 13, 18, 19 et 22",
-     "en": "On Royal Assent: most Schedules, including Schedules 3, 10, 13, 18, 19 and 22"
+     "fr": "Dès la sanction : les annexes 3, 10, 13, 18, 19 et 22 et une partie des annexes 2, 8, 9, 11, 12, 14, 15, 17, 20 et 23",
+     "en": "On Royal Assent: Schedules 3, 10, 13, 18, 19 and 22 and part of Schedules 2, 8, 9, 11, 12, 14, 15, 17, 20 and 23"
     },
     {
      "date": "2024-11-06",
@@ -493,11 +493,11 @@
    },
    "fr": {
     "titre": "La société 1955274 Ontario Inc. est reconstituée",
-    "texte": "Loi d’intérêt privé : la société 1955274 Ontario Inc., dissoute par statuts de dissolution le 23 juin 2022, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite parce que des activités ont continué à son nom malgré la dissolution."
+    "texte": "Loi d’intérêt privé : la société 1955274 Ontario Inc., dissoute par statuts de dissolution le 23 juin 2022, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. Selon le demandeur, des activités ont continué à son nom malgré la dissolution."
    },
    "en": {
     "titre": "1955274 Ontario Inc. is revived",
-    "texte": "Private Act: 1955274 Ontario Inc., dissolved by articles of dissolution on June 23, 2022, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made because business continued in its name despite the dissolution."
+    "texte": "Private Act: 1955274 Ontario Inc., dissolved by articles of dissolution on June 23, 2022, is revived as if it had never been dissolved, subject to rights acquired by others since then. According to the applicant, business continued in its name despite the dissolution."
    },
    "etapes": [
     {
@@ -818,11 +818,11 @@
    },
    "fr": {
     "titre": "L’évêque catholique de St. Catharines devient une personne morale simple",
-    "texte": "Loi d’intérêt privé : l’évêque catholique romain du diocèse de St. Catharines est constitué en personne morale simple. Les biens du territoire du diocèse détenus au nom de l’évêque ou des anciennes personnes morales épiscopales de Toronto, de Hamilton et de Kingston lui sont dévolus."
+    "texte": "Loi d’intérêt privé : l’évêque catholique romain du diocèse de St. Catharines est constitué en personne morale simple. Les biens du territoire du diocèse détenus au nom de l’évêque ou des personnes morales épiscopales de Toronto, de Hamilton et de Kingston lui sont dévolus."
    },
    "en": {
     "titre": "The Roman Catholic Bishop of St. Catharines becomes a corporation sole",
-    "texte": "Private Act: the Roman Catholic Bishop of the Diocese of St. Catharines is incorporated as a corporation sole. Property within the diocese held in the Bishop’s name or by the former episcopal corporations of Toronto, Hamilton and Kingston is vested in it."
+    "texte": "Private Act: the Roman Catholic Bishop of the Diocese of St. Catharines is incorporated as a corporation sole. Property within the diocese held in the Bishop’s name or by the episcopal corporations of Toronto, Hamilton and Kingston is vested in it."
    },
    "etapes": [
     {
@@ -943,11 +943,11 @@
    },
    "fr": {
     "titre": "La société 778624 Ontario Limited est reconstituée",
-    "texte": "Loi d’intérêt privé : la société 778624 Ontario Limited, dissoute le 7 janvier 1995 pour défaut de se conformer à la Loi sur l’imposition des sociétés, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom."
+    "texte": "Loi d’intérêt privé : la société 778624 Ontario Limited, dissoute le 7 janvier 1995 pour défaut de se conformer à la Loi sur l’imposition des sociétés, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom et poursuivre ses activités."
    },
    "en": {
     "titre": "778624 Ontario Limited is revived",
-    "texte": "Private Act: 778624 Ontario Limited, dissolved on January 7, 1995 for failing to comply with the Corporations Tax Act, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name."
+    "texte": "Private Act: 778624 Ontario Limited, dissolved on January 7, 1995 for failing to comply with the Corporations Tax Act, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name and continue its business."
    },
    "etapes": [
     {
@@ -1043,11 +1043,11 @@
    },
    "fr": {
     "titre": "La société 1092167 Ontario Inc. est reconstituée",
-    "texte": "Loi d’intérêt privé : la société 1092167 Ontario Inc., dissoute par statuts de dissolution le 3 mai 2022, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom."
+    "texte": "Loi d’intérêt privé : la société 1092167 Ontario Inc., dissoute par statuts de dissolution le 3 mai 2022, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom et rembourser ses dettes."
    },
    "en": {
     "titre": "1092167 Ontario Inc. is revived",
-    "texte": "Private Act: 1092167 Ontario Inc., dissolved by articles of dissolution on May 3, 2022, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name."
+    "texte": "Private Act: 1092167 Ontario Inc., dissolved by articles of dissolution on May 3, 2022, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name and repay its debts."
    },
    "etapes": [
     {
@@ -1092,11 +1092,11 @@
     "en": "S.O. 2026, c. Pr26"
    },
    "fr": {
-    "titre": "Base31 (comté de Prince Edward) : les propriétaires doivent adhérer à l’association",
+    "titre": "Base31 (comté de Prince Edward) : les propriétaires sont membres d’office de l’association",
     "texte": "Loi d’intérêt privé : tout propriétaire d’un terrain de Base31, une communauté à usage mixte projetée dans le comté de Prince Edward, est membre de la Base31 Community Association. Si un propriétaire ne paie pas ses droits à l’association, celle-ci a un privilège sur son terrain et peut l’enregistrer au bureau d’enregistrement immobilier."
    },
    "en": {
-    "titre": "Base31 (Prince Edward County): owners must belong to the association",
+    "titre": "Base31 (Prince Edward County): owners are automatically members of the association",
     "texte": "Private Act: every owner of Base31 land, a proposed mixed-use community in Prince Edward County, is a member of the Base31 Community Association. If an owner does not pay fees owed to the Association, it has a lien on the owner’s land and may register it in the land registry office."
    },
    "etapes": [
