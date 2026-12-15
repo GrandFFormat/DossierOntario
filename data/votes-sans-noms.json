@@ -3,9 +3,9 @@
   "explication": "Votes annoncés par la Chambre avec leur compte seulement : l'Assemblée ne publie pas la liste des noms pour ces motions (des motions d'ajournement, en pratique).",
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-08T00:52:07.733Z",
-  "joursLus": 101,
-  "nombre": 4,
+  "lus": "2026-12-15T14:56:35.361Z",
+  "joursLus": 104,
+  "nombre": 5,
   "votes": [
     {
       "date": "2025-06-04",
@@ -50,6 +50,17 @@
       "contre": 28,
       "sansNoms": true,
       "source": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-06-02/votes-proceedings"
+    },
+    {
+      "date": "2026-12-10",
+      "proposePar": "Hon. Steve Clark",
+      "motion": "ajournement-chambre",
+      "resultatEn": "Carried",
+      "resultatFr": "Adoptée",
+      "pour": 64,
+      "contre": 24,
+      "sansNoms": true,
+      "source": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-10/votes-proceedings"
     }
   ]
 }

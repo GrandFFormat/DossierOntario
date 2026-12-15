@@ -6,7 +6,7 @@
   },
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-08T00:53:08.890Z",
+  "lus": "2026-12-15T15:06:33.601Z",
   "totalSieges": 124,
   "etatPartis": [
     {
@@ -373,18 +373,18 @@
       "bureaux": [
         {
           "type": "Constituency office",
-          "adresse": "Unit 6, 631 Front St., P.O. Box 387",
-          "ville": "Hearst",
-          "codePostal": "P0L 1N0",
-          "telephone": "705-372-6400",
-          "courriel": null
-        },
-        {
-          "type": "Constituency office",
           "adresse": "1-2 Ash St.",
           "ville": "Kapuskasing",
           "codePostal": "P5N 3H4",
           "telephone": "705-335-6400",
+          "courriel": null
+        },
+        {
+          "type": "Constituency office",
+          "adresse": "Unit 6, 631 Front St., P.O. Box 387",
+          "ville": "Hearst",
+          "codePostal": "P0L 1N0",
+          "telephone": "705-372-6400",
           "courriel": null
         },
         {
@@ -490,18 +490,18 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "26A St. Lawrence St. W, P.O. Box 70",
-          "ville": "Madoc",
-          "codePostal": "K0K 2K0",
-          "telephone": "613-473-1112",
-          "courriel": null
-        },
-        {
-          "type": "Constituency office",
           "adresse": "6 Dundas St. W",
           "ville": "Napanee",
           "codePostal": "K7R 1Z4",
           "telephone": "613-354-3031",
+          "courriel": null
+        },
+        {
+          "type": "Constituency office",
+          "adresse": "26A St. Lawrence St. W, P.O. Box 70",
+          "ville": "Madoc",
+          "codePostal": "K0K 2K0",
+          "telephone": "613-473-1112",
           "courriel": null
         }
       ]
@@ -1389,18 +1389,18 @@
       "bureaux": [
         {
           "type": "Constituency office",
-          "adresse": "Douglas Heights Seniors Centre, 265 High St.",
-          "ville": "Fort Erie",
-          "codePostal": "L2A 3R4",
-          "telephone": "905-871-8868",
-          "courriel": "wgates-co@ndp.on.ca"
-        },
-        {
-          "type": "Constituency office",
           "adresse": "Unit 1, 6746 Morrison St.",
           "ville": "Niagara Falls",
           "codePostal": "L2E 6Z8",
           "telephone": "905-357-0681",
+          "courriel": "wgates-co@ndp.on.ca"
+        },
+        {
+          "type": "Constituency office",
+          "adresse": "Douglas Heights Seniors Centre, 265 High St.",
+          "ville": "Fort Erie",
+          "codePostal": "L2A 3R4",
+          "telephone": "905-871-8868",
           "courriel": "wgates-co@ndp.on.ca"
         },
         {
@@ -1839,18 +1839,18 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "Suite 100, 111 Heritage Rd.",
-          "ville": "Chatham",
-          "codePostal": "N7M 5W7",
-          "telephone": "519-351-0510",
-          "courriel": null
-        },
-        {
-          "type": "Constituency office",
           "adresse": "Suite 1, 22 Queens Ave.",
           "ville": "Leamington",
           "codePostal": "N8H 3G8",
           "telephone": "519-326-3367",
+          "courriel": null
+        },
+        {
+          "type": "Constituency office",
+          "adresse": "Suite 100, 111 Heritage Rd.",
+          "ville": "Chatham",
+          "codePostal": "N7M 5W7",
+          "telephone": "519-351-0510",
           "courriel": null
         }
       ]
@@ -2754,10 +2754,10 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "Unit 2, 439 Government St.",
-          "ville": "Dryden",
-          "codePostal": "P8N 2P4",
-          "telephone": "807-223-6456",
+          "adresse": "Suite B, 610 Lakeview Dr.",
+          "ville": "Kenora",
+          "codePostal": "P9N 3P7",
+          "telephone": "807-467-2415",
           "courriel": "greg.rickfordco@pc.ola.org"
         },
         {
@@ -2770,10 +2770,10 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "Suite B, 610 Lakeview Dr.",
-          "ville": "Kenora",
-          "codePostal": "P9N 3P7",
-          "telephone": "807-467-2415",
+          "adresse": "Unit 2, 439 Government St.",
+          "ville": "Dryden",
+          "codePostal": "P8N 2P4",
+          "telephone": "807-223-6456",
           "courriel": "greg.rickfordco@pc.ola.org"
         }
       ]
@@ -3018,18 +3018,18 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "Suite 28, 180 Parsons Rd.",
-          "ville": "Alliston",
-          "codePostal": "L9R 1E8",
-          "telephone": "705-435-4087",
-          "courriel": null
-        },
-        {
-          "type": "Constituency office",
           "adresse": "7317 Hwy. 26 E",
           "ville": "Stayner",
           "codePostal": "L0M 1S0",
           "telephone": "705-428-2134",
+          "courriel": null
+        },
+        {
+          "type": "Constituency office",
+          "adresse": "Suite 28, 180 Parsons Rd.",
+          "ville": "Alliston",
+          "codePostal": "L9R 1E8",
+          "telephone": "705-435-4087",
           "courriel": null
         }
       ]
@@ -3615,18 +3615,18 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "408 Queen St., P.O. Box 426",
-          "ville": "Blyth",
-          "codePostal": "N0M 1H0",
-          "telephone": "519-523-4251",
-          "courriel": "lisa.thompsonco@pc.ola.org"
-        },
-        {
-          "type": "Constituency office",
           "adresse": "Unit 3, 807 Queen St., P.O. Box 834",
           "ville": "Kincardine",
           "codePostal": "N2Z 2Y2",
           "telephone": "519-524-4994",
+          "courriel": "lisa.thompsonco@pc.ola.org"
+        },
+        {
+          "type": "Constituency office",
+          "adresse": "408 Queen St., P.O. Box 426",
+          "ville": "Blyth",
+          "codePostal": "N0M 1H0",
+          "telephone": "519-523-4251",
           "courriel": "lisa.thompsonco@pc.ola.org"
         }
       ]
@@ -3747,18 +3747,18 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "Pinewoods Centre, Unit 5, 247 Whitewood Ave., P.O. Box 398",
-          "ville": "New Liskeard",
-          "codePostal": "P0J 1P0",
-          "telephone": "705-647-5995",
-          "courriel": "jvanthof-co@ndp.on.ca"
-        },
-        {
-          "type": "Constituency office",
           "adresse": "2nd Floor, 193 King St.",
           "ville": "Sturgeon Falls",
           "codePostal": "P2B 1R8",
           "telephone": "705-753-0200",
+          "courriel": "jvanthof-co@ndp.on.ca"
+        },
+        {
+          "type": "Constituency office",
+          "adresse": "Pinewoods Centre, Unit 5, 247 Whitewood Ave., P.O. Box 398",
+          "ville": "New Liskeard",
+          "codePostal": "P0J 1P0",
+          "telephone": "705-647-5995",
           "courriel": "jvanthof-co@ndp.on.ca"
         },
         {

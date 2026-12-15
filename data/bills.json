@@ -5,11 +5,11 @@
   },
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-08T00:14:22.422Z",
+  "lus": "2026-12-15T14:08:47.643Z",
   "nombre": {
-    "total": 228,
-    "publics": 169,
-    "prives": 59
+    "total": 234,
+    "publics": 174,
+    "prives": 60
   },
   "projets": [
     {
@@ -3207,7 +3207,7 @@
       "numero": "156",
       "numeroTri": 156,
       "type": "public",
-      "titreEn": "Home and Community Care Awareness Week, 2026",
+      "titreEn": "Home and Community Care Awareness Week Act, 2026",
       "titreFr": "Loi de 2026 sur la Semaine de sensibilisation aux soins à domicile et en milieu communautaire",
       "parrains": [
         {
@@ -3508,6 +3508,107 @@
       "typeProjetSource": "deduit-du-parrain",
       "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-169",
       "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-169"
+    },
+    {
+      "numero": "170",
+      "numeroTri": 170,
+      "type": "public",
+      "titreEn": "Automotive Heritage Month Act, 2026",
+      "titreFr": "Loi de 2026 sur le Mois du patrimoine automobile",
+      "parrains": [
+        {
+          "nom": "French, Jennifer K.",
+          "role": null
+        },
+        {
+          "nom": "Gates, Wayne",
+          "role": null
+        }
+      ],
+      "typeProjet": "depute",
+      "typeProjetSource": "deduit-du-parrain",
+      "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-170",
+      "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-170"
+    },
+    {
+      "numero": "171",
+      "numeroTri": 171,
+      "type": "public",
+      "titreEn": "Northern Health Travel Grant Advisory Committee Act, 2026",
+      "titreFr": "Loi de 2026 sur le Comité consultatif des subventions aux résidents du Nord de l’Ontario pour frais de transport à des fins médicales",
+      "parrains": [
+        {
+          "nom": "Gélinas, France",
+          "role": null
+        },
+        {
+          "nom": "Bourgouin, Guy",
+          "role": null
+        },
+        {
+          "nom": "Vanthof, John",
+          "role": null
+        },
+        {
+          "nom": "Vaugeois, Lise",
+          "role": null
+        }
+      ],
+      "typeProjet": "depute",
+      "typeProjetSource": "deduit-du-parrain",
+      "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-171",
+      "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-171"
+    },
+    {
+      "numero": "172",
+      "numeroTri": 172,
+      "type": "public",
+      "titreEn": "Physical Activity Tax Credit Act, 2026",
+      "titreFr": "Loi de 2026 sur le crédit d’impôt pour les activités physiques",
+      "parrains": [
+        {
+          "nom": "Cerjanec, Rob",
+          "role": null
+        }
+      ],
+      "typeProjet": "depute",
+      "typeProjetSource": "deduit-du-parrain",
+      "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-172",
+      "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-172"
+    },
+    {
+      "numero": "173",
+      "numeroTri": 173,
+      "type": "public",
+      "titreEn": "Forestry Awareness Day Act, 2026",
+      "titreFr": "Loi de 2026 sur la Journée de sensibilisation à la foresterie",
+      "parrains": [
+        {
+          "nom": "Bourgouin, Guy",
+          "role": null
+        }
+      ],
+      "typeProjet": "depute",
+      "typeProjetSource": "deduit-du-parrain",
+      "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-173",
+      "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-173"
+    },
+    {
+      "numero": "174",
+      "numeroTri": 174,
+      "type": "public",
+      "titreEn": "Advocate for Older Adults Act, 2026",
+      "titreFr": "Loi de 2026 sur l’intervenant en faveur des personnes âgées",
+      "parrains": [
+        {
+          "nom": "Fife, Catherine",
+          "role": null
+        }
+      ],
+      "typeProjet": "depute",
+      "typeProjetSource": "deduit-du-parrain",
+      "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-174",
+      "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-174"
     },
     {
       "numero": "PR1",
@@ -4477,6 +4578,23 @@
       "typeProjetSource": "numero-pr",
       "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-pr61",
       "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-pr61"
+    },
+    {
+      "numero": "PR62",
+      "numeroTri": 62,
+      "type": "prive",
+      "titreEn": "2416493 Ontario Inc. Act, 2026",
+      "titreFr": null,
+      "parrains": [
+        {
+          "nom": "Pasma, Chandra",
+          "role": null
+        }
+      ],
+      "typeProjet": "prive",
+      "typeProjetSource": "numero-pr",
+      "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-pr62",
+      "urlFr": "https://www.ola.org/fr/affaires-legislatives/projets-loi/legislature-44/session-1/projet-loi-pr62"
     },
     {
       "numero": "PR63",
