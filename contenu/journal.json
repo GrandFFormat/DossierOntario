@@ -2,6 +2,11 @@
   "_note": "Les mises à jour du site, écrites à la main pour le lecteur, la plus récente en haut. Affichées sous « …et moi » dans le pied de page. Chaque changement visible ajoute son entrée, en français ET en anglais, dans le même commit.",
   "entrees": [
     {
+      "date": "2026-12-14",
+      "fr": "Loi + : les nouvelles lois de 2026, mois par mois. Un nouvel onglet, Loi +, résume en quelques phrases chaque loi sanctionnée depuis janvier 2026, mois par mois. Chaque boîte dit ce qui s’applique déjà et ce qui reste à venir, avec un lien vers le texte officiel. Pour commencer : 39 lois.",
+      "en": "Law +: 2026’s new laws, month by month. A new tab, Law +, sums up in a few sentences every law given Royal Assent since January 2026, month by month. Each box says what already applies and what is still to come, with a link to the official text. To start: 39 laws."
+    },
+    {
       "date": "2026-11-19",
       "fr": "À l’accueil, « Quoi de neuf » laisse la place aux dernières motions mises aux voix : numéro, qui l’a proposée, résultat et décompte, 5 à la fois avec un bouton « 5 de plus ».",
       "en": "On the home page, “What’s new” gives way to the latest motions put to a recorded vote: number, who moved it, result and count, 5 at a time with a “5 more” button."
