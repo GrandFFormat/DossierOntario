@@ -10,6 +10,7 @@
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { nouvellesLois } from './build-nouvelles-lois.js';
 
 const MODELE = 'gabarit.html';
 
@@ -243,6 +244,18 @@ const PAGES = [
     </li>
   </ol>
   <p class="regles-suite" data-i18n-html="regles.suite">These rules apply everywhere on the site. See where each piece of data comes from on the <a href="/sources">Sources</a> page, and follow what changes in the <a href="/about">site updates</a>.</p>`,
+  },
+  {
+    // Les lois sanctionnées depuis janvier 2026, mois par mois (14 déc. 2026, repris de DossierQuébec) :
+    // scripts/build-nouvelles-lois.js et data/nouvelles-lois.json. Onglet « Law + ».
+    fichier: 'new-laws.html',
+    vue: 'lois',
+    donnees: '',
+    titre: 'New laws in Ontario, month by month',
+    description: 'Every Ontario law given Royal Assent since January 2026, month by month: what it changes, what is already in force and what is still to come.',
+    contenu: `  <h1 class="titre-vue" data-i18n="lois.titre">Ontario's new laws</h1>
+  <p class="nl-sous" data-i18n-html="lois.sous"><b>Every Ontario law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.</p>
+  ${nouvellesLois()}`,
   },
   {
     // Les législatures terminées (30 oct. 2026, comme DossierQuébec) : une case par législature,
