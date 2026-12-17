@@ -1391,3 +1391,9 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
 .nl-accueil{display:grid; gap:28px; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); margin:0 0 34px;}
 .nl-prive{padding:2px 8px; border:2px solid var(--line-soft); color:var(--slate);}
 .nl-sous{max-width:760px; font-size:17px; line-height:1.5;}
+
+/* Le lien LinkedIn, à la fin du mot de Martin (17 déc. 2026). La couleur n'est pas fixée :
+   le lien prend celle du texte qui l'entoure. */
+.createur-lien{margin:18px 0 0;}
+.createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
+.createur-lien a:hover{text-decoration-thickness:2px;}

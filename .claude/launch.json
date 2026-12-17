@@ -4,8 +4,82 @@
     {
       "name": "dossierontario",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["scripts/serve.js", "4173"],
+      "runtimeArgs": [
+        "scripts/serve.js",
+        "4173"
+      ],
       "port": 4173
+    },
+    {
+      "name": "toiture-montreal-dist",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4180",
+        "--directory",
+        "C:/Users/pc/Documents/toiture-montreal/dist"
+      ],
+      "port": 4180
+    },
+    {
+      "name": "dossierquebec",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "process.chdir('../dossierquebec'); process.env.PORT='4190'; import('file:///C:/Users/pc/Documents/Dossier/dossierquebec/scripts/static-server.js')"
+      ],
+      "port": 4190
+    },
+    {
+      "name": "dossiersaskatchewan",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "process.chdir('../dossiersaskatchewan'); process.env.PORT='4191'; import('file:///C:/Users/pc/Documents/Dossier/dossiersaskatchewan/scripts/static-server.js')"
+      ],
+      "port": 4191
+    },
+    {
+      "name": "dossierflorida",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "process.chdir('../dossierflorida'); process.env.PORT='4192'; import('file:///C:/Users/pc/Documents/Dossier/dossierflorida/scripts/static-server.js')"
+      ],
+      "port": 4192
+    },
+    {
+      "name": "agentquebec",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "../../agentquebec/serveur-local.js"
+      ],
+      "port": 8799
+    },
+    {
+      "name": "dafr-equipe",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4182",
+        "--directory",
+        "C:/Users/pc/Documents/DAFRSOLUTION/site-ghl"
+      ],
+      "port": 4182
+    },
+    {
+      "name": "agentsante-tso",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4183",
+        "--directory",
+        "C:/Users/pc/Documents/agentcodeblanc-tso"
+      ],
+      "port": 4183
     }
   ]
 }

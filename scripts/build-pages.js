@@ -175,7 +175,7 @@ const PAGES = [
       <div class="createur-bulle">
         <span data-i18n="bd.intro1">Hi! My name is</span>
         <strong class="createur-nom">Martin Archambault</strong>
-        <span data-i18n="bd.intro3">I'm 45, and dossiercanada.ca is your first step into democracy!</span>
+        <span data-i18n="bd.intro3">and dossierontario.ca is your first step into democracy!</span>
       </div>
     </div>
     <div class="createur-mot">
@@ -183,6 +183,10 @@ const PAGES = [
       <p data-i18n="bd.mot2"></p>
       <p data-i18n="bd.mot3"></p>
       <p data-i18n="bd.mot4"></p>
+      <!-- Martin (17 déc. 2026) : son profil LinkedIn, à la fin de son mot.
+           rel="me" dit aux moteurs et aux IA que la personne du site et celle du
+           profil sont la même, et non deux homonymes. -->
+      <p class="createur-lien"><a href="https://www.linkedin.com/in/martin-archambault-0bbb972a/" rel="me noopener" target="_blank" data-i18n="bd.linkedin">Find me on LinkedIn ↗</a></p>
     </div>
   </div>
   <h2 class="titre-vue" data-i18n="etmoi.maj">Site updates</h2>
