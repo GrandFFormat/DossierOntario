@@ -235,7 +235,7 @@
       'regles.8.h': 'We explain what is missing',
       'regles.8.p': 'When the Assembly does not publish something, the page says so: divisions published with their totals only, without the names; absences, which the Assembly does not publish; committee votes, which are not listed here yet; bills with no French text, whose summary is shown in English with a note. Ontario has no electronic petitions, and Hansard is not translated.',
       'regles.suite': 'These rules apply everywhere on the site. See where each piece of data comes from on the <a href="/sources">Sources</a> page, and follow what changes in the <a href="/about">site updates</a>.',
-      'bd.intro1': 'Hi! My name is', 'bd.intro3': 'and dossierontario.ca is your first step into democracy!',
+      'bd.intro1': 'Hi! My name is', 'bd.intro3': 'Welcome to dossierontario.ca, your first step into democracy!',
       'bd.mot1': 'If we want people to understand politics, it has to be brought down to their level.',
       'bd.mot2': 'When I first tried to take an interest in it, on top of not knowing the jargon, bills came as two lines… and fifty PDFs. Most people would simply walk away.',
       'bd.mot3': 'So I had an idea: use artificial intelligence first to read through all of it, then to put it in plain words. That’s how DossierCanada was born.',

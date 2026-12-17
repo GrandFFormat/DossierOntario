@@ -175,7 +175,7 @@ const PAGES = [
       <div class="createur-bulle">
         <span data-i18n="bd.intro1">Hi! My name is</span>
         <strong class="createur-nom">Martin Archambault</strong>
-        <span data-i18n="bd.intro3">and dossierontario.ca is your first step into democracy!</span>
+        <span data-i18n="bd.intro3">Welcome to dossierontario.ca, your first step into democracy!</span>
       </div>
     </div>
     <div class="createur-mot">
