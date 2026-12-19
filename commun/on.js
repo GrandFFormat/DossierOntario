@@ -114,6 +114,9 @@
       'comites.cherche': 'Search a bill by number or title', 'comites.trouves': (n) => `${n} committee stud${n > 1 ? 'ies' : 'y'} of this bill`,
       'comites.aucunTrouve': 'No committee has studied a bill matching this search.',
       'projet.retour': '← All bills', 'projet.lienPage': 'This bill’s own page',
+      // « En bref » (19 déc. 2026) : la phrase claire et l’étiquette du titre officiel qui la suit.
+      'projet.enBref': 'In short', 'projet.titreOfficiel': 'Official title:',
+      'projet.titreOfficielEn': 'Official title:',
       'e404.sur': 'Error 404 · Motion defeated', 'e404.titre': 'This page was prorogued.',
       'e404.texte': 'It was tabled, sent to committee, and never heard from again. No recorded vote, no Hansard, not even a petition on paper.',
       'e404.pour': 'Yeas', 'e404.contre': 'Nays', 'e404.speaker': 'The Speaker rules the address out of order.',
@@ -435,6 +438,10 @@
       'comites.cherche': 'Chercher un projet de loi par numéro ou titre', 'comites.trouves': (n) => `${n} étude${n > 1 ? 's' : ''} en comité pour cette recherche`,
       'comites.aucunTrouve': 'Aucun comité n’a étudié de projet de loi qui correspond à cette recherche.',
       'projet.retour': '← Tous les projets de loi', 'projet.lienPage': 'La page de ce projet de loi',
+      // « En bref » : 174 lois de l’Ontario ont un titre français officiel, 60 n’ont que
+      // l’anglais. D’où deux étiquettes, choisies projet par projet.
+      'projet.enBref': 'En bref', 'projet.titreOfficiel': 'Titre officiel :',
+      'projet.titreOfficielEn': 'Titre officiel, en anglais :',
       'e404.sur': 'Erreur 404 · Motion rejetée', 'e404.titre': 'Cette page a été prorogée.',
       'e404.texte': 'Déposée, renvoyée en comité, et plus jamais revue. Aucun vote nominatif, rien au Journal des débats, même pas une pétition sur papier.',
       'e404.pour': 'Pour', 'e404.contre': 'Contre', 'e404.speaker': 'La présidence déclare cette adresse irrecevable.',
@@ -679,6 +686,19 @@
   };
   /** Choisit la version française si elle existe ET si on est en français. */
   const selonLangue = (en, fr) => (langue === 'fr' && fr ? fr : en);
+
+  // « En bref » (19 déc. 2026, repris de DossierAlberta) : la phrase claire qui remplace le
+  // titre officiel partout où un projet paraît. Un projet sans phrase, faute de résumé, garde
+  // son titre. L’étiquette se décide projet par projet : seuls 174 titres français sont officiels.
+  const enBrefDe = (p) => (p && p.enBref ? selonLangue(p.enBref.en, p.enBref.fr) : null);
+  const titreOfficielDe = (p) => ({
+    etiquette: mot(langue === 'fr' && !p.titreFr ? 'projet.titreOfficielEn' : 'projet.titreOfficiel'),
+    titre: selonLangue(p.titreEn, p.titreFr),
+  });
+  const sousTitreOfficiel = (p, balise = 'p') => {
+    const { etiquette, titre } = titreOfficielDe(p);
+    return `<${balise} class="titre-officiel-court"><b>${echapper(etiquette)}</b> ${echapper(titre)}</${balise}>`;
+  };
 
   const date = (iso) => {
     if (!iso) return null;
@@ -1196,7 +1216,7 @@
         .sort((a, b) => (b.derniereActivite ?? '').localeCompare(a.derniereActivite ?? ''))
         .slice(0, 4)
         // Martin, 16 nov. 2026 : les titres seulement ; la carte complète est sur la page des projets.
-        .map((p) => `<li><a href="/bill/${encodeURIComponent(String(p.numero).toLowerCase())}"><b>${mot('defis.numero', p.numero)}</b> — ${echapper(selonLangue(p.titreEn ?? p.titre, p.titreFr ?? p.titre))}</a>${p.derniereActivite ? ` <span class="legende">· ${date(p.derniereActivite)}</span>` : ''}</li>`)
+        .map((p) => `<li><a href="/bill/${encodeURIComponent(String(p.numero).toLowerCase())}"><b>${mot('defis.numero', p.numero)}</b> — ${(() => { const c = enBrefDe(p); return c ? `<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}` : echapper(selonLangue(p.titreEn ?? p.titre, p.titreFr ?? p.titre)); })()}</a>${p.derniereActivite ? ` <span class="legende">· ${date(p.derniereActivite)}</span>` : ''}</li>`)
         .join('');
     };
     dessiner();
@@ -1256,7 +1276,12 @@
                 <span class="defi-numero">${mot('defis.numero', numero)}</span>
                 <span class="pastille pastille-defi">🔥 ${n}</span>
               </div>
-              <h3 class="defi-carte-titre">${echapper(selonLangue(p.titreEn, p.titreFr))}</h3>
+              ${(() => {
+                const c = enBrefDe(p);
+                if (!c) return `<h3 class="defi-carte-titre">${echapper(selonLangue(p.titreEn, p.titreFr))}</h3>`;
+                return `<h3 class="defi-carte-titre defi-enbref"><span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}</h3>`
+                  + sousTitreOfficiel(p, 'div');
+              })()}
               <p class="defi-etape">${echapper(etape)}</p>
               ${
                 p.etape < 5
@@ -1305,7 +1330,8 @@
   // Partagée par la page des projets et l'accueil (« Recently active bills ») : une seule carte,
   // pas deux copies qui divergent.
   function carteProjet(p, recent = false) {
-    const titre = selonLangue(p.titreEn, p.titreFr);
+    const court = enBrefDe(p);
+    const titre = court || selonLangue(p.titreEn, p.titreFr);
     // Sur la pastille, du langage clair (la charte l'exige) ; l'état officiel, mot
     // pour mot, reste affiché juste en dessous.
     const statut = selonLangue(p.statutEn, p.statutFr) ?? p.statutDerniereEtape;
@@ -1341,7 +1367,8 @@
       <div class="projet-tete">
         <a class="numero" href="${echapper(lienProjet(p))}" title="${mot('projet.lienPage')}">${echapper(p.numero)}</a>
         <div class="projet-tete-texte">
-          <h3 class="carte-titre"><a class="lien-titre" href="${echapper(lienProjet(p))}">${echapper(titre)}</a></h3>
+          <h3 class="carte-titre${court ? ' carte-enbref' : ''}"><a class="lien-titre" href="${echapper(lienProjet(p))}">${court ? `<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>` : ''}${echapper(titre)}</a></h3>
+          ${court ? sousTitreOfficiel(p) : ''}
           <p class="legende">${mot('projet.parraine')} ${echapper(p.parrains.join(', '))}${
             // En mode « activité récente », la date est ce qu'on vient voir : elle monte dans
             // la tête de la carte au lieu d'attendre qu'on l'ouvre.

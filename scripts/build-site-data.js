@@ -79,11 +79,18 @@ function main() {
   };
 
   // ------------------------------------------------------------------ projets
+  // « En bref » (19 déc. 2026) : la phrase claire écrite par scrapers/on-enbref.js, indexée par
+  // numéro comme data/resumes.json. La liste de champs ci-dessous est explicite : un champ
+  // ajouté à bills.json n’atteindrait jamais la page sans être nommé ici.
+  // Nom distinct : data/ottawa-en-bref.json, le « en bref » du volet d’Ottawa, occupe déjà enBref.
+  const enBrefProjets = existsSync('data/bills-enbref.json') ? JSON.parse(readFileSync('data/bills-enbref.json', 'utf8')) : {};
+
   const projets = bills.projets.map((p) => {
     const f = fiches[p.numero] ?? null;
     const parrain = partiDuParrain(p.parrains.map((x) => x.nom));
     return {
       numero: p.numero,
+      enBref: enBrefProjets[p.numero] ?? null,
       type: p.type,
       typeProjet: p.typeProjet,
       titreEn: p.titreEn,

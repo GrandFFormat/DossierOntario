@@ -90,6 +90,14 @@ jobs:
         continue-on-error: true
         run: npm run resumes -- --batch
 
+      # La phrase « En bref », le récap du résumé qui remplace le titre officiel sur la carte.
+      # Après les résumés, puisqu’elle en découle. Un projet qui a déjà sa phrase n’est pas
+      # refait : un lundi ordinaire ne coûte que les nouveaux projets.
+      - name: Écrire les phrases « En bref »
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        run: node scrapers/on-enbref.js
+
       # Les séances de la Chambre ont leur propre petit travail quotidien : seances.yml.
 
       - name: Préparer les données du site et les pages

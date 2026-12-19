@@ -598,6 +598,7 @@ const echapperHtml = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g,
 const slug = (numero) => String(numero).toLowerCase();
 const projetsSite = JSON.parse(readFileSync('data/site/bills.json', 'utf8')).projets;
 const resumesEn = existsSync('data/site/resumes-en.json') ? JSON.parse(readFileSync('data/site/resumes-en.json', 'utf8')) : {};
+const enbref = existsSync('data/bills-enbref.json') ? JSON.parse(readFileSync('data/bills-enbref.json', 'utf8')) : {};
 mkdirSync('bill', { recursive: true });
 for (const vieux of readdirSync('bill')) if (vieux.endsWith('.html')) unlinkSync(`bill/${vieux}`);
 const PAGES_PROJETS = [];
@@ -611,7 +612,15 @@ for (const p of projetsSite) {
   <h1 class="titre-vue titre-projet"><span data-i18n-numero="${echapperHtml(p.numero)}">Bill ${echapperHtml(p.numero)}</span></h1>
   <section data-vue="projet" data-numero="${echapperHtml(p.numero)}">
     <article class="carte carte-projet">
-      <h2 class="carte-titre">${echapperHtml(p.titreEn)}</h2>
+      ${(() => {
+        // « En bref » dans le HTML SERVI (19 déc. 2026) : commun/on.js dessine déjà la phrase
+        // claire sur ces pages, mais seulement après le chargement. Le HTML que Google lit
+        // portait le titre officiel seul. Ces pages sont en anglais, comme les autres prérendues.
+        const court = enbref[p.numero] && enbref[p.numero].en;
+        if (!court) return `<h2 class="carte-titre">${echapperHtml(p.titreEn)}</h2>`;
+        return `<h2 class="carte-titre carte-enbref"><span class="enbref-tag">In short · </span>${echapperHtml(court)}</h2>`
+          + `<p class="titre-officiel-court"><b>Official title:</b> ${echapperHtml(p.titreEn)}</p>`;
+      })()}
       <p class="legende">Sponsored by ${echapperHtml(p.parrains.join(', '))}${p.statutEn ? ` · ${echapperHtml(p.statutEn)}` : ''}</p>
       ${puces.length ? `<ul class="resume">${puces.map((x) => `<li>${echapperHtml(x)}</li>`).join('')}</ul>` : ''}
       <a class="bouton-source" href="${echapperHtml(p.url)}">Read the bill on ola.org →</a>
