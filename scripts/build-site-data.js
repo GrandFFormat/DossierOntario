@@ -90,7 +90,7 @@ function main() {
     const parrain = partiDuParrain(p.parrains.map((x) => x.nom));
     return {
       numero: p.numero,
-      enBref: enBrefProjets[p.numero] ?? null,
+      enBref: enBrefProjets[p.numero] ? { fr: enBrefProjets[p.numero].fr, en: enBrefProjets[p.numero].en } : null,
       type: p.type,
       typeProjet: p.typeProjet,
       titreEn: p.titreEn,
