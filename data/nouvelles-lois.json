@@ -1,5 +1,5 @@
 {
- "verifieLe": "2026-12-14",
+ "verifieLe": "2026-12-22",
  "lois": [
   {
    "num": "9",
@@ -1132,6 +1132,453 @@
     }
    ],
    "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-06/Pr49ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "105",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. 13",
+    "en": "S.O. 2026, c. 13"
+   },
+   "fr": {
+    "titre": "Agences artistiques encadrées et agrément unanime des partis pour choisir l’ombudsman",
+    "texte": "Une agence artistique ne pourra plus exiger de frais à un travailleur du spectacle, sauf les commissions et les frais permis par règlement. Elle devra déposer la rémunération reçue en son nom dans un compte réservé. Pour nommer l’ombudsman, il faut maintenant une personne qui maîtrise le français et l’anglais, choisie à l’unanimité par un groupe formé d’un député de chaque parti reconnu, sauf décision contraire de l’Assemblée par consentement unanime. Une plainte sur les normes d’emploi peut être refusée si le directeur la juge frivole ou vexatoire. Personne ne pourra plus demander que certaines demandes d’évaluation environnementale soient renvoyées au Tribunal. Ce résumé ne retient que quelques-unes des 7 annexes de la loi."
+   },
+   "en": {
+    "titre": "Talent agencies regulated and unanimous party agreement to choose the Ombudsman",
+    "texte": "A talent agency will no longer be able to charge fees to an entertainment worker, except the commissions and fees allowed by regulation, and will have to deposit compensation received on the worker’s behalf in a dedicated account. The Ombudsman must now be proficient in English and French and be chosen unanimously by a panel made up of one member from each recognized party, unless the Assembly decides otherwise by unanimous consent. An employment standards complaint can be refused if the Director is satisfied it is frivolous or vexatious. No one will be able to ask any longer that certain environmental assessment applications be referred to the Tribunal. This summary covers only some of the Act’s 7 Schedules."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Dès la sanction : les annexes 3 (résidence en médecine), 5 (ombudsman) et 6 (maisons de retraite) et une partie des annexes 1 (normes d’emploi, dont le refus de plaintes), 2 et 4",
+     "en": "On Royal Assent: Schedules 3 (medical residency), 5 (Ombudsman) and 6 (retirement homes) and part of Schedules 1 (employment standards, including refusal of complaints), 2 and 4"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret du lieutenant-gouverneur en conseil : annexe 7 (Loi de 2026 visant à renforcer la réglementation des agences artistiques)",
+     "en": "On a day to be named by order of the Lieutenant Governor in Council: Schedule 7 (Strengthening Talent Agency Regulation Act, 2026)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret : l’essentiel de l’annexe 2 (évaluations environnementales)",
+     "en": "On a day to be named by order: most of Schedule 2 (environmental assessments)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret : article 2 de l’annexe 1 (partage des sommes recouvrées) et article 2 de l’annexe 4 (remboursement de casques protecteurs)",
+     "en": "On a day to be named by order: section 2 of Schedule 1 (sharing of money collected) and section 2 of Schedule 4 (reimbursement of protective headwear)"
+    },
+    {
+     "date": null,
+     "fr": "Articles 21 et 28 de l’annexe 2 : quand des articles de la Loi de 2020 visant à favoriser la reprise économique face à la COVID-19 seront en vigueur",
+     "en": "Sections 21 and 28 of Schedule 2: once sections of the COVID-19 Economic Recovery Act, 2020 are in force"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/b105ra_e.pdf"
+  },
+  {
+   "num": "140",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. 14",
+    "en": "S.O. 2026, c. 14"
+   },
+   "fr": {
+    "titre": "Route 69 accélérée et fin des demandes d’enquête de la Charte des droits environnementaux",
+    "texte": "Le projet d’agrandissement de la route 69 a son propre processus d’évaluation environnementale et certains travaux préliminaires peuvent commencer avant la fin de cette évaluation. Les dispositions de la Charte des droits environnementaux de 1993 sur les demandes d’examen et les demandes d’enquête sont abrogées, avec effet rétroactif au 27 octobre 2026. C’est maintenant le ministre plutôt que Metrolinx qui est responsable du plan de transport régional. Les amendes maximales de la Loi sur le patrimoine de l’Ontario passeront de 50 000 $ à 1 000 000 $ en général et de 1 000 000 $ à 3 000 000 $ pour certaines infractions. Un parent, un conjoint, un frère ou une sœur pourra, à certaines conditions, ouvrir ou gérer le régime d’épargne-invalidité d’un adulte dont la capacité de contracter est mise en doute. Ce résumé ne retient que quelques-unes des 23 annexes de la loi."
+   },
+   "en": {
+    "titre": "Highway 69 sped up and an end to investigation requests under the Environmental Bill of Rights",
+    "texte": "The Highway 69 expansion project has its own environmental assessment process, and certain early works can begin before that assessment is finished. The parts of the Environmental Bill of Rights, 1993 on applications for review and applications for investigation are repealed, retroactive to October 27, 2026. The Minister, no longer Metrolinx, is responsible for the regional transportation plan. Maximum fines under the Ontario Heritage Act will rise from $50,000 to $1,000,000 in general and from $1,000,000 to $3,000,000 for certain offences. A parent, spouse or sibling will be able, under certain conditions, to open or manage the disability savings plan of an adult whose capacity to enter into a contract is in doubt. This summary covers only some of the Act’s 23 Schedules."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Dès la sanction : les annexes 3, 4 (route 69), 5, 7, 12, 14 (Metrolinx), 15, 19 et 22 et une partie des annexes 2, 6, 8 et 16",
+     "en": "On Royal Assent: Schedules 3, 4 (Highway 69), 5, 7, 12, 14 (Metrolinx), 15, 19 and 22 and part of Schedules 2, 6, 8 and 16"
+    },
+    {
+     "date": "2026-10-27",
+     "fr": "Annexe 8 (Charte des droits environnementaux de 1993), articles 10 et 13 et paragraphe 14 (1) ; annexe 9 (protection de l’environnement), sauf les articles 1 et 7 : effet rétroactif au 27 octobre 2026, date de la première lecture",
+     "en": "Schedule 8 (Environmental Bill of Rights, 1993), sections 10 and 13 and subsection 14 (1); Schedule 9 (environmental protection), except sections 1 and 7: retroactive to October 27, 2026, the day of first reading"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Annexes 18 (mobilité de la main-d’œuvre), 21 (professions de la santé) et 23 (taxe de vente au détail)",
+     "en": "Schedules 18 (labour mobility), 21 (health professions) and 23 (retail sales tax)"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Annexe 16 (Commission de l’énergie de l’Ontario) : articles 4, 15 et 16 et paragraphe 11 (4)",
+     "en": "Schedule 16 (Ontario Energy Board): sections 4, 15 and 16 and subsection 11 (4)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret du lieutenant-gouverneur en conseil : annexes 1, 10 (régime d’épargne-invalidité), 11, 13, 17 (patrimoine) et 20",
+     "en": "On a day to be named by order of the Lieutenant Governor in Council: Schedules 1, 10 (disability savings plans), 11, 13, 17 (heritage) and 20"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret : l’essentiel de l’annexe 2 et des articles des annexes 6, 8, 9 et 16",
+     "en": "On a day to be named by order: most of Schedule 2 and some sections of Schedules 6, 8, 9 and 16"
+    },
+    {
+     "date": null,
+     "fr": "Paragraphes 3 (3) et 4 (3) de l’annexe 8 : quand un article de la Loi de 2024 visant à réduire les formalités administratives et à favoriser l’essor de l’Ontario sera en vigueur",
+     "en": "Subsections 3 (3) and 4 (3) of Schedule 8: once a section of the Cutting Red Tape, Building Ontario Act, 2024 is in force"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/b140ra_e.pdf"
+  },
+  {
+   "num": "148",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. 15",
+    "en": "S.O. 2026, c. 15"
+   },
+   "fr": {
+    "titre": "Un recours contre le partage d’images intimes et plus de pouvoirs sur les conseils de santé",
+    "texte": "Une personne pourra poursuivre quiconque réalise ou partage une image intime d’elle sans son consentement, ou menace de la partager. Le tribunal pourra faire retirer l’image des plateformes et accorder des dommages-intérêts. Le ministre peut donner des directives à un conseil de santé, ou y nommer un superviseur, s’il estime que l’intérêt public le justifie. Les foyers de soins de longue durée devront avoir un programme de soins pour la démence. Leur directeur médical sera remplacé par un directeur des services cliniques, médecin ou infirmier de la catégorie supérieure. Un travailleur social ou un technicien en travail social reconnu coupable, en discipline, de certains mauvais traitements d’ordre sexuel envers un client perdra obligatoirement son certificat d’inscription. Ce résumé ne retient que quelques-unes des 18 annexes de la loi."
+   },
+   "en": {
+    "titre": "A remedy against sharing intimate images and more powers over boards of health",
+    "texte": "A person will be able to sue anyone who makes or distributes an intimate image of them without consent, or threatens to distribute it. The court will be able to have the image removed from platforms and award damages. The Minister may issue directives to a board of health, or appoint a supervisor, if the Minister considers it in the public interest. Long-term care homes will have to run a dementia care program, and their Medical Director will be replaced by a Clinical Director, who must be a physician or a registered nurse in the extended class. A social worker or social service worker found, in a discipline proceeding, to have committed certain acts of sexual abuse of a client will have their certificate of registration revoked. This summary covers only some of the Act’s 18 Schedules."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Dès la sanction : les annexes 9 (conseils de santé) et 13 et une partie des annexes 2, 6, 8, 12, 14 et 17",
+     "en": "On Royal Assent: Schedules 9 (boards of health) and 13 and part of Schedules 2, 6, 8, 12, 14 and 17"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Annexe 2 (services à l’enfance, à la jeunesse et à la famille) : articles 3 à 5",
+     "en": "Schedule 2 (child, youth and family services): sections 3 to 5"
+    },
+    {
+     "date": "2027-04-01",
+     "fr": "Annexe 8 (assurance-santé) : paragraphes 3 (1) et 4 (2) et article 5 ; annexe 12 : article 2",
+     "en": "Schedule 8 (health insurance): subsections 3 (1) and 4 (2) and section 5; Schedule 12: section 2"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret du lieutenant-gouverneur en conseil : annexe 10 (Loi de 2026 sur la protection des images intimes)",
+     "en": "On a day to be named by order of the Lieutenant Governor in Council: Schedule 10 (Intimate Images Protection Act, 2026)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret : annexe 6 (soins de longue durée), articles 2, 4 et 5 ; annexe 18 (travail social)",
+     "en": "On a day to be named by order: Schedule 6 (long-term care), sections 2, 4 and 5; Schedule 18 (social work)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par décret : annexes 1, 3, 4, 5, 7, 11, 15 et 16 et des articles des annexes 2, 14 et 17",
+     "en": "On a day to be named by order: Schedules 1, 3, 4, 5, 7, 11, 15 and 16 and some sections of Schedules 2, 14 and 17"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/b148ra_e.pdf"
+  },
+  {
+   "num": "PR47",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr28",
+    "en": "S.O. 2026, c. Pr28"
+   },
+   "fr": {
+    "titre": "La société M E Investments Inc. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société M E Investments Inc., dissoute par statuts de dissolution le 27 janvier 2022, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom."
+   },
+   "en": {
+    "titre": "M E Investments Inc. is revived",
+    "texte": "Private Act: M E Investments Inc., dissolved by articles of dissolution on January 27, 2022, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr47ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR48",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr29",
+    "en": "S.O. 2026, c. Pr29"
+   },
+   "fr": {
+    "titre": "La société CIJ Consulting Inc. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société CIJ Consulting Inc., dissoute par statuts de dissolution le 16 janvier 2024, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom."
+   },
+   "en": {
+    "titre": "CIJ Consulting Inc. is revived",
+    "texte": "Private Act: CIJ Consulting Inc., dissolved by articles of dissolution on January 16, 2024, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr48ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR50",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr30",
+    "en": "S.O. 2026, c. Pr30"
+   },
+   "fr": {
+    "titre": "La société Avant Assets Inc. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société Avant Assets Inc., dissoute par statuts de dissolution le 22 mars 2024, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour exercer des activités à son nom."
+   },
+   "en": {
+    "titre": "Avant Assets Inc. is revived",
+    "texte": "Private Act: Avant Assets Inc., dissolved by articles of dissolution on March 22, 2024, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to carry on business in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr50ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR51",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr31",
+    "en": "S.O. 2026, c. Pr31"
+   },
+   "fr": {
+    "titre": "La société 861282 Ontario Limited est reconstituée",
+    "texte": "Loi d’intérêt privé : la société 861282 Ontario Limited, dissoute par statuts de dissolution le 25 juin 2024, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom."
+   },
+   "en": {
+    "titre": "861282 Ontario Limited is revived",
+    "texte": "Private Act: 861282 Ontario Limited, dissolved by articles of dissolution on June 25, 2024, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr51ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR52",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr32",
+    "en": "S.O. 2026, c. Pr32"
+   },
+   "fr": {
+    "titre": "La société Julian Pepper Capital Inc. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société Julian Pepper Capital Inc., dissoute par statuts de dissolution le 26 juin 2025, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour exercer des activités à son nom."
+   },
+   "en": {
+    "titre": "Julian Pepper Capital Inc. is revived",
+    "texte": "Private Act: Julian Pepper Capital Inc., dissolved by articles of dissolution on June 26, 2025, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to carry on business in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr52ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR53",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr33",
+    "en": "S.O. 2026, c. Pr33"
+   },
+   "fr": {
+    "titre": "La société J.C.C. Corp. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société J.C.C. Corp., dissoute le 8 mai 2015 pour défaut de se conformer au paragraphe 115 (2) de la Loi sur les sociétés par actions, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des questions fiscales en suspens."
+   },
+   "en": {
+    "titre": "J.C.C. Corp. is revived",
+    "texte": "Private Act: J.C.C. Corp., dissolved on May 8, 2015 for failing to comply with subsection 115 (2) of the Business Corporations Act, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with outstanding tax matters."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr53ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR54",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr34",
+    "en": "S.O. 2026, c. Pr34"
+   },
+   "fr": {
+    "titre": "La société Ray Hunking Trucking Limited est reconstituée",
+    "texte": "Loi d’intérêt privé : la société Ray Hunking Trucking Limited, dissoute par statuts de dissolution le 11 avril 2006, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom."
+   },
+   "en": {
+    "titre": "Ray Hunking Trucking Limited is revived",
+    "texte": "Private Act: Ray Hunking Trucking Limited, dissolved by articles of dissolution on April 11, 2006, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr54ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR55",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr35",
+    "en": "S.O. 2026, c. Pr35"
+   },
+   "fr": {
+    "titre": "La société London Hydro Holdings Inc. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société London Hydro Holdings Inc., dissoute par statuts de dissolution le 1er février 2002, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La Ville de London en était l’unique actionnaire. La demande a été faite pour reprendre les activités exercées avant sa dissolution."
+   },
+   "en": {
+    "titre": "London Hydro Holdings Inc. is revived",
+    "texte": "Private Act: London Hydro Holdings Inc., dissolved by articles of dissolution on February 1, 2002, is revived as if it had never been dissolved, subject to rights acquired by others since then. The City of London was its sole shareholder. The application was made to resume the business it conducted before its dissolution."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr55ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR57",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr36",
+    "en": "S.O. 2026, c. Pr36"
+   },
+   "fr": {
+    "titre": "La Supply Chain Management Association Ontario devient le National Institute of Supply Chain Leaders",
+    "texte": "Loi d’intérêt privé : l’association change de nom et sa loi de 2015 est abrogée. Seuls ses membres qui satisfont aux exigences peuvent utiliser les titres « NISCL, Certified Supply Chain Leader », « NISCL-CSCL » et « CSCL ». Toute autre personne qui les utilise en Ontario commet une infraction."
+   },
+   "en": {
+    "titre": "The Supply Chain Management Association Ontario becomes the National Institute of Supply Chain Leaders",
+    "texte": "Private Act: the association changes its name and its 2015 Act is repealed. Only its members who meet the requirements may use the designations “NISCL, Certified Supply Chain Leader”, “NISCL-CSCL” and “CSCL”. Anyone else who uses them in Ontario commits an offence."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr57ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR58",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr37",
+    "en": "S.O. 2026, c. Pr37"
+   },
+   "fr": {
+    "titre": "La société 5028833 Ontario Ltd. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société 5028833 Ontario Ltd., dissoute par statuts de dissolution le 29 août 2024, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom, soit des fonds non réclamés dans une institution financière."
+   },
+   "en": {
+    "titre": "5028833 Ontario Ltd. is revived",
+    "texte": "Private Act: 5028833 Ontario Ltd., dissolved by articles of dissolution on August 29, 2024, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name, namely unclaimed funds at a financial institution."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr58ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR61",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr38",
+    "en": "S.O. 2026, c. Pr38"
+   },
+   "fr": {
+    "titre": "La société Befana Investments Ltd. est reconstituée",
+    "texte": "Loi d’intérêt privé : la société Befana Investments Ltd., dissoute par statuts de dissolution le 14 mai 2024, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens immobiliers restés à son nom."
+   },
+   "en": {
+    "titre": "Befana Investments Ltd. is revived",
+    "texte": "Private Act: Befana Investments Ltd., dissolved by articles of dissolution on May 14, 2024, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with real property still held in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr61ra_e.pdf",
+   "prive": true
+  },
+  {
+   "num": "PR63",
+   "sanction": "2026-12-10",
+   "chapitre": {
+    "fr": "L.O. 2026, chap. Pr39",
+    "en": "S.O. 2026, c. Pr39"
+   },
+   "fr": {
+    "titre": "La société Martin Farms Limited est reconstituée",
+    "texte": "Loi d’intérêt privé : la société Martin Farms Limited, dissoute par statuts de dissolution le 21 décembre 2021, est reconstituée comme si elle n’avait jamais été dissoute, sous réserve des droits acquis par des tiers depuis. La demande a été faite pour régler des biens restés à son nom."
+   },
+   "en": {
+    "titre": "Martin Farms Limited is revived",
+    "texte": "Private Act: Martin Farms Limited, dissolved by articles of dissolution on December 21, 2021, is revived as if it had never been dissolved, subject to rights acquired by others since then. The application was made to deal with property still held in its name."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-10",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The whole Act, on Royal Assent"
+    }
+   ],
+   "source": "https://www.ola.org/sites/default/files/node-files/bill/document/pdf/2026/2026-12/Pr63ra_e.pdf",
    "prive": true
   }
  ]
