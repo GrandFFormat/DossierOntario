@@ -863,6 +863,9 @@ body{font-size:15px;}
 .etape{border:1px solid var(--line-soft); background:var(--paper); font-family:'Archivo',sans-serif;}
 .etape.franchie{background:var(--ink); border-color:var(--ink); color:var(--paper);}
 .etape.courante{background:var(--rouge); border-color:var(--rouge); color:#fff;}
+/* Thème sombre : dans les cartes, le fond des étapes s'inverse, le texte doit suivre (23 déc. 2026). */
+:root[data-theme="dark"] .carte-projet .etape.franchie{color:var(--paper);}
+:root[data-theme="dark"] .carte-projet .etape.courante{color:var(--ink);}
 
 /* --- Bandes : plus de couleur pleine, des filets */
 .bande{border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
