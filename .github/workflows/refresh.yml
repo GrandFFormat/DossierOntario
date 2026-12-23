@@ -110,6 +110,7 @@ jobs:
       # du tout. Sans le secret ANTHROPIC_API_KEY l'étape est SAUTÉE et le reste tourne —
       # le site affiche alors la note officielle de l'Assemblée, comme avant.
       - name: Écrire les résumés en langage clair
+        id: resumes
         if: env.ANTHROPIC_API_KEY != ''
         continue-on-error: true
         run: npm run resumes -- --batch
@@ -118,6 +119,7 @@ jobs:
       # Après les résumés, puisqu’elle en découle. Un projet qui a déjà sa phrase n’est pas
       # refait : un lundi ordinaire ne coûte que les nouveaux projets.
       - name: Écrire les phrases « En bref »
+        id: enbref
         if: env.ANTHROPIC_API_KEY != ''
         continue-on-error: true
         run: node scrapers/on-enbref.js
@@ -131,7 +133,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add -A data *.html bill fr sitemap.xml llms.txt
+          git add -A data *.html bill fr minister leader mpp sitemap.xml llms.txt
           if git diff --staged --quiet; then
             echo 'Rien de neuf du côté de l’Assemblée.'
           else
@@ -144,13 +146,13 @@ jobs:
               git fetch origin master && git reset --hard origin/master
               cp -r /tmp/data-robot/. data/
               npm run build
-              git add -A data *.html bill fr sitemap.xml llms.txt
+              git add -A data *.html bill fr minister leader mpp sitemap.xml llms.txt
               git commit -m "Données de l'Assemblée au $(date -u +%Y-%m-%d)" && git push
             fi
           fi
 
       # Le site est déjà publié ici. On échoue exprès pour que GitHub envoie son courriel.
-      - name: Signaler les sources en panne
+      - name: Signaler les étapes en panne
         env:
           bills: ${{ steps.bills.outcome }}
           calendrier: ${{ steps.calendrier.outcome }}
@@ -162,13 +164,15 @@ jobs:
           petitions: ${{ steps.petitions.outcome }}
           members: ${{ steps.members.outcome }}
           ministers: ${{ steps.ministers.outcome }}
+          resumes: ${{ steps.resumes.outcome }}
+          enbref: ${{ steps.enbref.outcome }}
         run: |
           manque=''
-          for source in bills calendrier bill_details votes votes_sans_noms comites seances petitions members ministers; do
+          for source in bills calendrier bill_details votes votes_sans_noms comites seances petitions members ministers resumes enbref; do
             if [ "${!source}" = 'failure' ]; then manque="$manque $source"; fi
           done
           if [ -n "$manque" ]; then
-            echo "::error::Le reste est publié, mais ces lectures ont échoué (anciennes données gardées) :$manque"
+            echo "::error::Le reste est publié, mais ces étapes ont échoué (anciennes données gardées) :$manque"
             exit 1
           fi
-          echo 'Toutes les sources ont répondu.'
+          echo 'Toutes les sources ont répondu, résumés et « En bref » compris.'

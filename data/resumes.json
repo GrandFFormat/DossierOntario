@@ -1577,42 +1577,42 @@
     "21": {
       "en": {
         "puces": [
-          "Creates the Foodbelt Protection Plan Advisory Committee with members appointed within 60 days of Royal Assent",
-          "Committee members drawn from farmers, agricultural experts, soil scientists, planners and food/agricultural organizations",
-          "Committee will recommend a Foodbelt Protection Plan to preserve a continuous agricultural land base and reduce land speculation",
-          "Committee must consult broadly with the agricultural community and publish its report within 12 months of Royal Assent",
-          "Minister of Agriculture must report to the Assembly within 60 days of receiving the Committee's report",
-          "Amends the Planning Act to block rezoning or use changes on designated agricultural land without an Agricultural Impact Assessment",
-          "This assessment requirement applies to both municipal zoning by-laws and Minister's Zoning Orders"
+          "Creates the Foodbelt Protection Plan Advisory Committee with farmers, agricultural experts, soil scientists, planners and food organizations",
+          "Committee members must be appointed within 60 days of Royal Assent",
+          "Committee will recommend a Foodbelt Protection Plan to preserve a continuous agricultural land base",
+          "Recommendations cover farmland identification, development restrictions, exceptions like agritourism, and reducing land speculation",
+          "Committee must publish its report within 12 months of Royal Assent and send it to the Agriculture Minister",
+          "Minister must report to the Legislature on implementation progress within 60 days of receiving the report",
+          "Amends Planning Act to require an Agricultural Impact Assessment before rezoning agricultural land or issuing Minister's Zoning Orders on it"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2025-05-13",
+        "derniereActivite": "2026-12-02",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.926Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
           "entree": 2888,
-          "sortie": 305
+          "sortie": 298
         }
       },
       "fr": {
         "puces": [
-          "Crée un Comité consultatif sur le plan de protection de la ceinture alimentaire, formé d'agriculteurs, d'experts et de planificateurs nommés par le gouvernement",
-          "Le Comité doit être nommé dans les 60 jours suivant la sanction de la loi",
-          "Le Comité doit recommander comment protéger un territoire agricole continu contre les conversions à des usages non agricoles",
-          "Il doit aussi proposer des mesures contre la spéculation foncière et pour restreindre l'extraction d'agrégats en zone agricole",
-          "Le Comité doit consulter la communauté agricole et publier son rapport dans les 12 mois suivant la sanction de la loi",
+          "Crée un Comité consultatif sur le plan de protection de la ceinture alimentaire, composé d'agriculteurs, d'experts et d'organismes agricoles",
+          "Le Comité doit formuler des recommandations pour préserver un territoire agricole continu et protégé contre les conversions non agricoles",
+          "Les membres du Comité doivent être nommés dans les 60 jours suivant la sanction royale de la loi",
+          "Le Comité doit publier son rapport de recommandations dans les 12 mois suivant la sanction royale",
           "Le ministre de l'Agriculture doit faire rapport à l'Assemblée sur la mise en œuvre des recommandations dans les 60 jours suivant la réception du rapport",
-          "Interdit aux municipalités et au ministre de changer le zonage de certaines terres agricoles sans évaluation préalable des répercussions sur l'agriculture"
+          "Les municipalités et le ministre ne pourront plus modifier le zonage de terres agricoles désignées sans évaluation préalable des répercussions sur l'agriculture",
+          "Le gouvernement pourra créer des règlements précisant les utilisations agricoles visées et encadrant ces évaluations"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2025-05-13",
+        "derniereActivite": "2026-12-02",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.967Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
           "entree": 3860,
-          "sortie": 385
+          "sortie": 371
         }
       }
     },
@@ -7586,204 +7586,166 @@
     "105": {
       "fr": {
         "puces": [
-          "Le projet de loi omnibus 105 modifie neuf lois touchant l'emploi, la santé et sécurité au travail, l'environnement, les maisons de retraite et crée une nouvelle loi encadrant les agences artistiques.",
-          "Il vise notamment à mieux protéger certains travailleurs, à simplifier des processus d'approbation et à moderniser des règles administratives."
+          "Projet de loi omnibus modifiant sept lois ontariennes touchant notamment l'emploi, l'environnement, la santé, la sécurité au travail, l'ombudsman, les maisons de retraite et les agences artistiques.",
+          "Il vise entre autres à réduire les formalités administratives, à accélérer les approbations de projets et à créer un nouveau cadre réglementaire pour les agences artistiques."
         ],
         "annexes": [
           {
             "numero": 1,
             "titre": "Loi de 2000 sur les normes d'emploi",
             "puces": [
-              "Interdit aux employeurs d'exiger que les employés paient le coût des uniformes, sauf en cas de perte, dommage anormal ou non-remise convenue",
-              "Les sommes exigées illégalement sont récupérables comme un salaire",
-              "Le directeur peut réaffecter certaines plaintes pour inspection et refuser certaines réaffectations pour enquête",
-              "Modifie l'ordre de répartition des sommes recouvrées : les employés sont payés en premier, puis le reste est réparti"
+              "Permet au directeur de réaffecter certaines plaintes aux fins d'inspection ou de refuser leur réaffectation à l'enquête.",
+              "Les employés doivent être payés en premier lors de la répartition des sommes recouvrées; le reste va proportionnellement à l'agent, au directeur et au ministre des Finances."
             ]
           },
           {
             "numero": 2,
             "titre": "Loi sur les évaluations environnementales",
             "puces": [
-              "Permet de prescrire des évaluations environnementales de portée générale déjà approuvées",
-              "Si un projet a plusieurs promoteurs, un seul peut présenter la demande d'autorisation ou satisfaire aux exigences de départ",
-              "Supprime l'exigence d'un examen complété par le ministère et la possibilité de demander un renvoi au Tribunal",
-              "Supprime l'obligation que le lieutenant-gouverneur en conseil approuve certaines décisions du ministre, qui peut désormais lui renvoyer une décision"
+              "Permet de prescrire les évaluations environnementales de portée générale déjà approuvées.",
+              "Si un projet a plusieurs promoteurs, un seul peut présenter la demande d'autorisation ou satisfaire aux exigences de départ.",
+              "Abroge l'exigence d'un examen ministériel achevé et la possibilité de demander un renvoi au Tribunal.",
+              "Supprime l'approbation obligatoire par le lieutenant-gouverneur en conseil des décisions du ministre, qui peut désormais lui renvoyer une décision."
             ]
           },
           {
             "numero": 3,
-            "titre": "Loi de 1995 sur les relations de travail",
+            "titre": "Loi sur le ministère de la Santé et des Soins de longue durée",
             "puces": [
-              "Réduit de deux mois à un mois le délai pour qu'un autre syndicat demande l'accréditation comme agent négociateur dans la construction",
-              "Réduit aussi à un mois le délai pour demander une déclaration qu'un syndicat ne représente plus les employés d'une unité"
+              "Ajoute le pouvoir de réglementer l'admission des diplômés de médecine formés hors Canada aux programmes de résidence en Ontario.",
+              "Permet de prioriser les diplômés ayant un lien avec l'Ontario et de définir ce lien par règlement."
             ]
           },
           {
             "numero": 4,
-            "titre": "Loi sur le ministère de la Santé et des Soins de longue durée",
+            "titre": "Loi sur la santé et la sécurité au travail",
             "puces": [
-              "Permet de réglementer l'admission des diplômés de médecine formés hors Canada aux programmes ontariens de résidence",
-              "Permet de prioriser les diplômés ayant un lien avec l'Ontario et de préciser ce qui constitue ce lien"
+              "Permet au directeur général de la prévention de recueillir des renseignements personnels sur l'exposition des travailleurs pour tenir un registre d'exposition professionnelle.",
+              "Le ministre peut reconnaître des normes de formation et d'équipement conformes à celles d'un autre territoire canadien.",
+              "La Commission de la sécurité professionnelle doit rembourser, dans certains cas, le coût d'un casque protecteur acheté."
             ]
           },
           {
             "numero": 5,
-            "titre": "Loi sur la santé et la sécurité au travail",
+            "titre": "Loi sur l'ombudsman",
             "puces": [
-              "Permet au directeur général de la prévention de recueillir des renseignements personnels sur l'exposition des travailleurs à des agents biologiques, chimiques ou physiques pour un registre d'exposition",
-              "Permet au ministre de reconnaître des normes de formation et d'équipement équivalentes à celles d'une autre province canadienne",
-              "Permet au ministre de rembourser aux employeurs et constructeurs le coût d'achat de casques protecteurs prescrits"
+              "La nomination de l'ombudsman exige désormais la maîtrise du français et de l'anglais.",
+              "La personne nommée doit être choisie à l'unanimité par un groupe de députés d'un parti reconnu chacun, présidé par le président de l'Assemblée."
             ]
           },
           {
             "numero": 6,
-            "titre": "Loi sur l'ombudsman",
+            "titre": "Loi de 2010 sur les maisons de retraite",
             "puces": [
-              "Exige désormais que la personne nommée ombudsman maîtrise le français et l'anglais",
-              "Exige que la personne soit choisie par un groupe spécial unanime composé d'un député de chaque parti reconnu, présidé par le président de l'Assemblée"
+              "Transfère au ministre, plutôt qu'au lieutenant-gouverneur en conseil, le pouvoir de nommer les administrateurs du conseil de l'Office de réglementation.",
+              "Le ministre doit fixer la durée du mandat dans l'acte de nomination; les administrateurs nommés sont amovibles.",
+              "Supprime le renvoi à une catégorie de professionnels de la santé relevant d'une loi abrogée concernant l'obligation de signaler des incidents.",
+              "Permet de prescrire par règlement d'autres catégories de personnes tenues de faire un rapport."
             ]
           },
           {
             "numero": 7,
-            "titre": "Loi de 2010 sur les maisons de retraite",
-            "puces": [
-              "Transfère au ministre, plutôt qu'au lieutenant-gouverneur en conseil, le pouvoir de nommer des administrateurs au conseil de l'Office de réglementation",
-              "Exige que le ministre fixe la durée du mandat dans l'acte de nomination, l'administrateur étant nommé à titre amovible",
-              "Supprime un renvoi à une catégorie de professionnels relevant d'une loi abrogée concernant l'obligation de rapport",
-              "Permet de prescrire par règlement d'autres catégories de personnes tenues de faire un rapport"
-            ]
-          },
-          {
-            "numero": 8,
             "titre": "Loi de 2026 visant à renforcer la réglementation des agences artistiques",
             "puces": [
-              "Nouvelle loi qui interdit aux agences artistiques d'exiger des frais aux travailleurs du spectacle, sauf commissions et frais prescrits, et plafonne les commissions",
-              "Exige des déclarations écrites, la tenue de dossiers et le dépôt des rémunérations reçues dans un compte bancaire exclusif avec délais de versement",
-              "Crée un directeur des agences artistiques et des agents de conformité avec pouvoirs d'inspection, d'enquête et d'ordonnance",
-              "Établit une procédure de plaintes, un mécanisme de révision par la Commission des relations de travail de l'Ontario, des mesures de recouvrement et des peines pour infractions"
-            ]
-          },
-          {
-            "numero": 9,
-            "titre": "Loi de 1997 sur la sécurité professionnelle et l'assurance contre les accidents du travail",
-            "puces": [
-              "Permet à la Commission de verser des prestations aux travailleurs après l'âge de 65 ans selon la probabilité qu'ils restent en emploi",
-              "Fait passer le taux de versement pour perte de gains de 85 % à 90 % de la différence des gains moyens nets avant et après la lésion, avec règles similaires pour les survivants",
-              "Permet à la Commission de réexaminer les versements après 72 mois suivant la lésion, selon une fréquence prescrite ou en cas de changement important de circonstances",
-              "Ajoute les établissements de soins privés pour bénéficiaires internes et les foyers de groupe aux catégories de secteurs assujetties au régime"
+              "Interdit aux agences artistiques d'exiger des frais des travailleurs du spectacle, sauf commissions et frais prescrits, et plafonne les commissions.",
+              "Exige des déclarations écrites, la tenue de dossiers et le dépôt des paiements des travailleurs dans un compte bancaire exclusif selon des délais fixés.",
+              "Crée un directeur des agences artistiques et des agents de conformité avec pouvoirs d'inspection, d'enquête et d'ordonnance, et une procédure de plainte.",
+              "Prévoit la révision des ordonnances par la Commission des relations de travail, des mécanismes de recouvrement et des peines pour infractions, incluant des peines accrues en cas de récidive pour les personnes morales."
             ]
           }
         ],
-        "omnibus": 9,
+        "omnibus": 7,
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-26",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.629Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 7716,
-          "sortie": 1961
+          "entree": 5896,
+          "sortie": 1532
         }
       },
       "en": {
         "puces": [
-          "Amends nine Ontario laws covering workplace rules, environmental approvals, health workforce rules, worker compensation and creates a new law regulating talent agencies.",
-          "Expands some worker protections (uniform costs, WSIB benefits, exposure registry) while speeding up approval and certification processes in other areas."
+          "Amends six existing Ontario Acts covering employment standards, environmental assessments, health, workplace safety, the Ombudsman and retirement homes",
+          "Creates a new law regulating talent agencies to protect entertainment workers from unfair fees and practices"
         ],
         "annexes": [
           {
             "numero": 1,
             "titre": "Employment Standards Act, 2000",
             "puces": [
-              "Bans employers from charging employees for uniforms or required items, except in limited cases like loss or damage.",
-              "Unlawfully charged amounts can be enforced and collected as unpaid wages.",
-              "Lets the Director assign some complaints only for inspection, or refuse to assign some complaints at all.",
-              "Changes how collected enforcement money is divided, paying employees first, then splitting the rest proportionally."
+              "Director may assign complaints for inspection or refuse to assign some complaints for investigation",
+              "New rules for enforcement money: employees paid first, remainder split among collector, Director and Minister of Finance"
             ]
           },
           {
             "numero": 2,
             "titre": "Environmental Assessment Act",
             "puces": [
-              "Allows the government to prescribe approved 'class' environmental assessments covering certain undertakings.",
-              "Lets one proponent's application suffice for projects with multiple proponents.",
-              "Removes the ministry review step and the ability for anyone to request a Tribunal referral.",
-              "Removes the need for Cabinet approval of a Minister's decision, letting the Minister refer matters to Cabinet instead."
+              "Allows prescribing approved class environmental assessments, with sections 15.1 to 17 applying to them",
+              "For multi-proponent projects, approval application or commencement compliance by one proponent is sufficient",
+              "Repeals requirement for ministry review and ability to request Tribunal referral of applications",
+              "Removes requirement for Lieutenant Governor in Council approval of Minister's decision, though Minister may still refer it"
             ]
           },
           {
             "numero": 3,
-            "titre": "Labour Relations Act, 1995",
+            "titre": "Ministry of Health and Long-Term Care Act",
             "puces": [
-              "Shortens construction-industry timelines for unions to apply for certification or decertification from two months to one month."
+              "Allows regulations governing admission of foreign medical school graduates to Ontario residency programs",
+              "Regulations may prioritize graduates with a connection to Ontario and define that connection"
             ]
           },
           {
             "numero": 4,
-            "titre": "Ministry of Health and Long-Term Care Act",
+            "titre": "Occupational Health and Safety Act",
             "puces": [
-              "Allows new regulations on admitting foreign medical school graduates to Ontario residency programs.",
-              "Lets rules prioritize graduates who have a connection to Ontario, with that connection to be defined by regulation."
+              "Chief Prevention Officer may collect personal data on workers' exposure to hazardous agents for a registry",
+              "Minister may recognize training and equipment standards matching other Canadian jurisdictions",
+              "Workplace Safety and Insurance Board must reimburse cost of headwear bought for head protection in certain cases"
             ]
           },
           {
             "numero": 5,
-            "titre": "Occupational Health and Safety Act",
+            "titre": "Ombudsman Act",
             "puces": [
-              "Lets the Chief Prevention Officer collect workers' personal exposure data for a new occupational exposure registry.",
-              "Allows the Minister to recognize other provinces' training and equipment standards as compliant in Ontario.",
-              "Authorizes the Minister to reimburse prescribed employers for the cost of prescribed protective headwear."
+              "Ombudsman appointment requires proficiency in both English and French",
+              "Appointment must result from unanimous agreement of an all-party panel chaired by the non-voting Speaker, unless the Assembly unanimously decides otherwise"
             ]
           },
           {
             "numero": 6,
-            "titre": "Ombudsman Act",
+            "titre": "Retirement Homes Act, 2010",
             "puces": [
-              "Requires the Ombudsman to be proficient in both English and French before appointment.",
-              "Requires unanimous agreement of an all-party legislative panel, chaired by the Speaker, to select the Ombudsman."
+              "Transfers authority to appoint directors of the Retirement Homes Regulatory Authority board from Lieutenant Governor in Council to the Minister",
+              "Minister must set appointment terms and appointees serve at the Minister's pleasure",
+              "Removes reference to a category of healthcare practitioner under the repealed Drugless Practitioners Act from mandatory reporting duty",
+              "Allows regulations to prescribe additional categories of persons required to report suspected incidents"
             ]
           },
           {
             "numero": 7,
-            "titre": "Retirement Homes Act, 2010",
-            "puces": [
-              "Transfers authority to appoint directors of the Retirement Homes Regulatory Authority board from Cabinet to the Minister.",
-              "Requires the Minister to set appointment terms, with directors serving at the Minister's pleasure.",
-              "Updates mandatory reporting rules for suspected incidents, removing an obsolete practitioner category and allowing more to be added by regulation."
-            ]
-          },
-          {
-            "numero": 8,
             "titre": "Strengthening Talent Agency Regulation Act, 2026",
             "puces": [
-              "Creates a new law banning talent agencies from charging entertainment workers fees beyond prescribed commissions.",
-              "Requires agencies to deposit worker compensation in dedicated accounts and remit it within set timelines.",
-              "Creates a Director of Talent Agencies with inspection, investigation and order-making powers, plus a complaints process.",
-              "Sets offences, penalties, enhanced fines for repeat corporate offenders, and an Ontario Labour Relations Board review process."
-            ]
-          },
-          {
-            "numero": 9,
-            "titre": "Workplace Safety and Insurance Act, 1997",
-            "puces": [
-              "Allows WSIB to pay benefits to workers past age 65 if they are likely still working, based on a Board determination.",
-              "Raises the loss-of-earnings benefit rate from 85 per cent to 90 per cent of pre- versus post-injury net earnings.",
-              "Applies the same benefit-rate increase to survivor's benefits.",
-              "Lets the Board review long-term loss-of-earnings payments beyond the current 72-month limit for more recent injuries."
+              "Prohibits talent agencies from charging entertainment workers fees except prescribed commissions and other prescribed fees",
+              "Requires written statements, record retention, dedicated accounts and timely remittance of worker compensation",
+              "Creates Director of Talent Agencies and compliance officers with inspection, investigation and order-making powers",
+              "Sets offences, penalties, repeat-offender enhancements, and review of orders by the Ontario Labour Relations Board"
             ]
           }
         ],
-        "omnibus": 9,
+        "omnibus": 7,
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-26",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.629Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 5397,
-          "sortie": 1399
+          "entree": 4261,
+          "sortie": 1085
         }
       }
     },
@@ -8987,36 +8949,35 @@
       "fr": {
         "puces": [
           "Proclame la semaine débutant le troisième lundi de février comme Semaine de sensibilisation à l'exploitation minière",
-          "Vise à faire connaître l'importance de l'industrie minière pour l'Ontario",
-          "Souligne les projets miniers, les débouchés professionnels et l'innovation du secteur",
-          "Entre en vigueur dès la sanction royale"
+          "Vise à faire connaître l'importance économique de l'industrie minière en Ontario",
+          "Encourage l'information sur les projets miniers, les emplois et l'innovation dans ce secteur"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-05-26",
+        "derniereActivite": "2026-12-09",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.950Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
           "entree": 1850,
-          "sortie": 158
+          "sortie": 142
         }
       },
       "en": {
         "puces": [
-          "Declares the week starting the third Monday in February each year as Mining Awareness Week",
-          "States mining contributes significant economic benefits to Ontario",
-          "Aims to raise awareness of mining projects, value, careers and innovation",
+          "Proclaims the week starting the third Monday in February as Mining Awareness Week",
+          "Aims to raise awareness of mining's importance to Ontario",
+          "Preamble cites mining's economic benefits and role in careers and innovation",
           "Act takes effect on the day it receives Royal Assent",
           "Short title is the Mining Awareness Week Act, 2026"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-05-26",
+        "derniereActivite": "2026-12-09",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.967Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
           "entree": 1478,
-          "sortie": 148
+          "sortie": 150
         }
       }
     },
@@ -9692,7 +9653,8 @@
     "140": {
       "en": {
         "puces": [
-          "A large omnibus bill that repeals or reduces licensing/permit requirements in several sectors (agriculture, farm implements, auto trade, fuel tax), creates a special fast-tracked approval process for the Highway 69 expansion, scales back environmental assessment and Environmental Bill of Rights review requirements, and makes numerous changes to energy, heritage, labour mobility and tax rules."
+          "A 23-schedule omnibus bill that reduces licensing and permit requirements in several sectors, creates a dedicated environmental assessment process for the Highway 69 expansion, scales back parts of the Environmental Bill of Rights and renewable energy approval appeals, and makes numerous regulatory and enforcement changes across agriculture, energy, heritage, transportation and tax statutes.",
+          "It also enacts two new Acts (for the Highway 69 project and for family members managing disability savings plans) and increases penalties under the Ontario Heritage Act."
         ],
         "annexes": [
           {
@@ -9701,23 +9663,25 @@
             "puces": [
               "Repeals the requirement to obtain a licence for drainage-installation machines.",
               "Shifts regulation-making power from the Lieutenant Governor in Council to the Minister.",
-              "Allows regulations to adopt external guidelines, protocols or procedures as updated over time."
+              "Amends the definition of \"Minister\".",
+              "Allows regulations to adopt and require compliance with guidelines, protocols or procedures as amended."
             ]
           },
           {
             "numero": 2,
             "titre": "Animal Health Act, 2009",
             "puces": [
-              "Replaces licensing of livestock medicine sellers with a registration system instead.",
-              "Makes a technical French-version correction and repeals some not-yet-in-force provisions."
+              "Replaces licensing with registration for the sale of livestock medicines.",
+              "Makes a technical correction to the French version.",
+              "Repeals certain not-yet-in-force provisions."
             ]
           },
           {
             "numero": 3,
             "titre": "Bees Act",
             "puces": [
-              "Removes permit requirements for moving bees in/out of quarantine areas.",
-              "Removes permit requirements for buying, selling or transporting bees-wax refuse or used honeycombs.",
+              "Repeals the permit requirement for moving bees to or from quarantine areas.",
+              "Repeals the permit requirement for buying, selling or transporting bees-wax refuse or used honeycombs.",
               "Updates terminology relating to community recreation centres."
             ]
           },
@@ -9726,28 +9690,28 @@
             "titre": "Building Highway 69 Faster Act, 2026",
             "puces": [
               "Creates a project-specific environmental assessment process for the Highway 69 Expansion Project.",
-              "Exempts the project from the Environmental Assessment Act, subject to some exceptions.",
-              "Exempts related proposals from public-comment rights under the Environmental Bill of Rights, 1993.",
-              "Requires Indigenous consultation, environmental study reports, and allows early works before assessment completes."
+              "Exempts the project from the Environmental Assessment Act and from Part II of the Environmental Bill of Rights, 1993.",
+              "Requires an Indigenous consultation plan and draft/final environmental study reports, with public consultation.",
+              "Designates the project as a priority highway project under the Building Highways Faster Act, 2024."
             ]
           },
           {
             "numero": 5,
             "titre": "Construction Act",
             "puces": [
-              "Lets prescribed owners set a custom annual holdback payment date instead of the contract anniversary.",
-              "Adds transition rules for contracts signed between January 1, 2026 and the amendments' coming into force.",
-              "Extends the first application date of holdback rules for prescribed owners."
+              "Lets prescribed owners set an annual holdback payment date instead of the contract anniversary date.",
+              "Adds a transition rule for contracts entered into between January 1, 2026 and the amendments' coming into force.",
+              "Extends the first application date of section 26 for certain owners."
             ]
           },
           {
             "numero": 6,
             "titre": "Courts of Justice Act",
             "puces": [
-              "Removes references to 'statement of claim' or 'notice of application' from key definitions.",
-              "Allows regulations to deem such references as 'notice of civil proceeding' and classify proceedings as actions or applications.",
-              "Corrects French terminology in two provisions and repeals a spent subsection.",
-              "Clarifies certain fees are prescribed under the Administration of Justice Act."
+              "Removes references to \"statement of claim\" or \"notice of application\" from key definitions.",
+              "Allows regulations to deem such references to mean a \"notice of civil proceeding\".",
+              "Repeals a spent provision and corrects French terminology in two sections.",
+              "Clarifies that certain fees are prescribed under the Administration of Justice Act."
             ]
           },
           {
@@ -9761,34 +9725,35 @@
             "numero": 8,
             "titre": "Environmental Bill of Rights, 1993",
             "puces": [
-              "Repeals sections on statements of environmental values and amends the Act's stated purposes.",
+              "Repeals sections on statements of environmental values and amends the Act's purposes.",
               "Exempts certain proposals under the Modernizing Ontario for People and Businesses Act, 2020 from notice-and-comment requirements.",
-              "Repeals Parts IV to VI, eliminating applications for review, investigation requests and environmental protection actions.",
-              "Amends whistleblower/reprisal protections and allows retroactive transitional regulations."
+              "Repeals Parts IV to VI, covering applications for review, investigation requests and environmental protection actions.",
+              "Amends reprisal protections and adds transitional and retroactive regulation-making powers, with a compensation provision."
             ]
           },
           {
             "numero": 9,
             "titre": "Environmental Protection Act",
             "puces": [
-              "Expands the definition of 'renewable energy source' to include prescribed biomass.",
-              "Repeals provisions allowing Ontario Land Tribunal appeals of renewable energy approvals, retroactively."
+              "Expands \"renewable energy source\" to include prescribed biomass.",
+              "Repeals sections allowing Ontario Land Tribunal appeals of renewable energy approvals, retroactively."
             ]
           },
           {
             "numero": 10,
             "titre": "Family Members' Authority to Act on Behalf of Disability Savings Plan Beneficiaries Act, 2026",
             "puces": [
-              "Lets certain family members open or hold a disability savings plan for an adult beneficiary under set conditions.",
-              "Sets out when such a family member's authority to act as plan holder ends."
+              "Lets certain individuals open a disability savings plan on behalf of an adult beneficiary.",
+              "Allows those individuals to act as plan holder if conditions are met.",
+              "Sets out when a person ceases to be authorized to act as plan holder."
             ]
           },
           {
             "numero": 11,
             "titre": "Farm Implements Act",
             "puces": [
-              "Removes the registration requirement for distributors of farm implements or parts.",
-              "Guarantees dealer registration upon submission of a completed application.",
+              "Removes the registration requirement for distributors of farm implements.",
+              "Guarantees dealer registration to any applicant who submits a completed application.",
               "Updates rules on registration expiry, suspension, revocation, appeals and document service."
             ]
           },
@@ -9796,15 +9761,16 @@
             "numero": 12,
             "titre": "Fuel Tax Act",
             "puces": [
-              "Eliminates the 'distributor' category for sellers of special fuel products."
+              "Eliminates the designated \"distributor\" category for sellers of special products."
             ]
           },
           {
             "numero": 13,
             "titre": "Highway Traffic Act",
             "puces": [
-              "Repeals the licensing requirement for dealing in vehicles, operating used car lots, or vehicle wrecking/dismantling.",
-              "Adds powers to inquire into and require record submissions from businesses doing these activities."
+              "Repeals the licence requirement for dealing in motor vehicles, operating used car lots or vehicle wrecking.",
+              "Authorizes inquiries or examinations of persons carrying out these activities.",
+              "Requires such persons to submit records to the Ministry."
             ]
           },
           {
@@ -9812,44 +9778,46 @@
             "titre": "Metrolinx Act, 2006",
             "puces": [
               "Transfers responsibility for the regional transportation plan from Metrolinx to the Minister.",
-              "Requires the Minister to create, review and amend the plan and sets content requirements.",
-              "Requires Metrolinx to be guided by the Minister's transportation plan in its decisions."
+              "Requires the Minister to make, review and amend the transportation plan.",
+              "Adds regulation-making power on exemptions for non-fare revenue signage.",
+              "Requires Metrolinx to be guided by the Minister's transportation plan."
             ]
           },
           {
             "numero": 15,
             "titre": "Ministry of Infrastructure Act, 2011",
             "puces": [
-              "Requires underground infrastructure information to be supplied to the Minister, who can order its disclosure.",
-              "Deems such information protected under the Freedom of Information and Protection of Privacy Act.",
-              "Allows administrative penalties for non-compliance with related orders or regulations."
+              "Requires information on underground infrastructure to be supplied to the Minister.",
+              "Lets the Minister order persons or entities to supply such information.",
+              "Deems supplied information protected under the Freedom of Information and Protection of Privacy Act.",
+              "Allows administrative penalties for non-compliance with orders or regulations."
             ]
           },
           {
             "numero": 16,
             "titre": "Ontario Energy Board Act, 1998",
             "puces": [
-              "Confirms 'person' under the Act always included partnerships and limited partnerships.",
-              "Gives the Minister new power to direct the Board on distributors' capital plans and consumer protection for sub-meter customers.",
-              "Lets the Board exempt distributed energy resource participants from licensing for up to five years.",
-              "Extends interim licence terms up to two years and adds new procurement, invoicing and cost-recovery rules for distributors."
+              "Gives the Minister power to direct the Board on distributors' capital plans and on unit sub-meter provider oversight.",
+              "Lets the Board exempt distributed energy resource participants from licensing requirements for up to five years.",
+              "Imposes new restrictions, including board composition rules, on certain municipal-corporation distributors.",
+              "Extends interim licence terms to up to two years and adds a procurement-preference regulation power with cost recovery."
             ]
           },
           {
             "numero": 17,
             "titre": "Ontario Heritage Act",
             "puces": [
-              "Replaces archaeology rules, requiring registration for exploratory work and authorization for advanced archaeology.",
-              "Creates new compliance orders, conservation orders and compensation orders enforceable by the Minister.",
-              "Allows administrative penalties for Act or regulation violations.",
-              "Raises maximum fines to $1,000,000 (general) and $3,000,000 (certain offences), with director/officer liability for corporate fines."
+              "Re-enacts rules restricting archaeology activities unless registered or authorized by the Minister.",
+              "Creates new compliance orders, conservation orders, compensation orders and administrative penalties.",
+              "Raises the general maximum fine from $50,000 to $1,000,000 and imprisonment from one year to two years.",
+              "Makes directors and officers personally liable, jointly with the corporation, for fines imposed on it."
             ]
           },
           {
             "numero": 18,
             "titre": "Ontario Labour Mobility Act, 2009",
             "puces": [
-              "Limits conditions an Ontario regulatory body can impose on out-of-province certified applicants to those listed in the Canadian Free Trade Agreement.",
+              "Limits conditions an Ontario regulatory authority can impose on out-of-province certified applicants to those listed in the Canadian Free Trade Agreement.",
               "Provides some exceptions and a related consequential amendment."
             ]
           },
@@ -9857,42 +9825,42 @@
             "numero": 19,
             "titre": "Planning Act",
             "puces": [
-              "Bars Ontario Land Tribunal appeals on parts of a plan already referred to the Tribunal, unless an earlier notice of appeal was filed.",
-              "Applies this restriction even to appeals filed before the Schedule takes effect."
+              "Bars Ontario Land Tribunal appeals on parts of a plan already referred to the Tribunal, unless appealed beforehand.",
+              "Applies this restriction retroactively to appeals filed before the Schedule's coming into force."
             ]
           },
           {
             "numero": 20,
             "titre": "Public Transportation and Highway Improvement Act",
             "puces": [
-              "Replaces roadside control rules for King's Highways and controlled-access highways with a new permit system.",
-              "Allows the Minister to issue directions, take enforcement action, and recover enforcement costs.",
-              "Adds inspection and audit powers to check compliance.",
-              "Comes into force on a date set by the Lieutenant Governor in Council."
+              "Replaces roadside control rules for King's Highways and controlled-access highways with a permit system.",
+              "Allows the Minister to issue directions, take enforcement action and recover related costs.",
+              "Adds inspection and audit powers and new regulation-making authority on roadside controls.",
+              "Comes into force on a day to be named by proclamation."
             ]
           },
           {
             "numero": 21,
             "titre": "Regulated Health Professions Act, 1991",
             "puces": [
-              "Limits conditions a health profession college can impose on out-of-province certified applicants to those listed in the Canadian Free Trade Agreement."
+              "Limits conditions a health profession College can impose on out-of-province certified applicants to those listed in the Canadian Free Trade Agreement."
             ]
           },
           {
             "numero": 22,
             "titre": "Resource Recovery and Circular Economy Act, 2016",
             "puces": [
-              "Amends brand holder responsibilities for products in designated classes, including who else may carry them out.",
-              "Adjusts requirements to offer services to municipalities and prescribed entities.",
-              "Adds regulation-making powers on information sharing and agreements, which may apply retroactively."
+              "Amends brand holders' responsibilities for products in designated classes, including who else may carry them out.",
+              "Adjusts obligations to offer services to municipalities and prescribed entities.",
+              "Adds regulation-making power on information provision and agreements, usable retroactively for existing agreements."
             ]
           },
           {
             "numero": 23,
             "titre": "Retail Sales Tax Act",
             "puces": [
-              "Replaces the vendor permit requirement with a registration requirement for certain insurance-related activities.",
-              "Repeals spent provisions and makes related amendments."
+              "Replaces the vendor permit requirement with a registration requirement for insurance-related activities.",
+              "Makes related amendments to other provisions and repeals spent provisions."
             ]
           }
         ],
@@ -9900,42 +9868,42 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-26",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.629Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
-          "entree": 9158,
-          "sortie": 2795
+          "entree": 9272,
+          "sortie": 2930
         }
       },
       "fr": {
         "puces": [
-          "Ce projet de loi omnibus modifie 23 lois ontariennes pour réduire les formalités administratives, accélérer certains projets et simplifier les évaluations environnementales",
-          "Il crée deux nouvelles lois : l'une pour accélérer l'agrandissement de la route 69, l'autre pour permettre à un proche de gérer un régime d'épargne-invalidité"
+          "Ce projet de loi omnibus modifie 23 lois ontariennes, réduisant plusieurs exigences de permis au profit d'inscriptions, allégeant des processus environnementaux et d'aménagement, et créant de nouveaux pouvoirs réglementaires, notamment pour accélérer le projet d'agrandissement de la route 69.",
+          "Il touche des domaines variés : agriculture, énergie, patrimoine, transport, environnement, professions réglementées et fiscalité, avec des changements allant de simplifications administratives à des hausses importantes d'amendes."
         ],
         "annexes": [
           {
             "numero": 1,
             "titre": "Loi sur les installations de drainage agricole",
             "puces": [
-              "Abolit l'obligation d'avoir un permis pour utiliser une machine installant des drains agricoles",
-              "Transfère au ministre, plutôt qu'au lieutenant-gouverneur en conseil, le pouvoir de faire des règlements",
-              "Permet aux règlements d'adopter et d'exiger le respect de lignes directrices ou protocoles"
+              "Abolit l'obligation d'obtenir un permis pour utiliser une machine installant des drains agricoles",
+              "Transfère au ministre (plutôt qu'au lieutenant-gouverneur en conseil) le pouvoir de prendre des règlements",
+              "Permet aux règlements d'incorporer des lignes directrices ou protocoles et d'en exiger le respect"
             ]
           },
           {
             "numero": 2,
             "titre": "Loi de 2009 sur la santé animale",
             "puces": [
-              "Remplace les permis par de simples inscriptions pour contrôler la vente de médicaments pour le bétail",
-              "Modification technique à la version française et abrogation de dispositions non encore en vigueur"
+              "Remplace les permis par des inscriptions pour contrôler la vente de médicaments pour le bétail",
+              "Modifications techniques et abrogation de dispositions pas encore en vigueur"
             ]
           },
           {
             "numero": 3,
             "titre": "Loi sur l'apiculture",
             "puces": [
-              "Supprime l'obligation d'un permis pour faire entrer ou sortir des abeilles d'une zone en quarantaine",
+              "Supprime l'obligation d'un permis pour déplacer des abeilles en zone de quarantaine",
               "Supprime l'obligation d'un permis pour acheter, vendre ou transporter résidus de cire et rayons de miel usagés",
               "Modifie la terminologie relative aux centres de loisirs communautaires"
             ]
@@ -9945,26 +9913,28 @@
             "titre": "Loi de 2026 visant à construire plus rapidement la route 69",
             "puces": [
               "Crée un processus d'évaluation environnementale spécifique au projet d'agrandissement de la route 69",
-              "Soustrait le projet à la Loi sur les évaluations environnementales et à certaines règles de la Charte des droits environnementaux",
-              "Exige un plan de consultation des Autochtones et du public ainsi qu'un rapport final d'étude environnementale",
-              "Permet certains travaux préliminaires avant la fin du processus d'évaluation"
+              "Soustrait le projet à la Loi sur les évaluations environnementales et à la partie II de la Charte des droits environnementaux",
+              "Exige un plan de consultation autochtone, un rapport d'étude environnemental et des consultations publiques",
+              "Permet des travaux préliminaires avant la fin du processus; désigne le projet comme chantier routier prioritaire"
             ]
           },
           {
             "numero": 5,
             "titre": "Loi sur la construction",
             "puces": [
-              "Permet à certains propriétaires de fixer une date annuelle propre pour le versement de la retenue, au lieu de la date anniversaire du contrat",
-              "Prévoit des règles transitoires pour les contrats conclus à partir du 1er janvier 2026"
+              "Permet aux propriétaires prescrits de fixer une date annuelle de retenue différente de la date anniversaire du contrat",
+              "Prévoit des règles transitoires pour les contrats conclus dès le 1er janvier 2026",
+              "Reporte l'application de ces nouvelles règles pour certains propriétaires prescrits"
             ]
           },
           {
             "numero": 6,
             "titre": "Loi sur les tribunaux judiciaires",
             "puces": [
-              "Remplace les notions de déclaration et d'avis de requête par celle d'avis d'instance civile",
-              "Abroge une disposition devenue caduque et corrige des termes en français",
-              "Autorise des règlements précisant si une instance est une action ou une requête"
+              "Remplace les termes « déclaration » et « avis de requête » par « avis d'instance civile »",
+              "Abroge une disposition devenue caduque sur les requêtes",
+              "Autorise des règlements précisant si une instance est une action ou une requête",
+              "Précise que certains frais sont fixés sous la Loi sur l'administration de la justice"
             ]
           },
           {
@@ -9978,10 +9948,10 @@
             "numero": 8,
             "titre": "Charte des droits environnementaux de 1993",
             "puces": [
-              "Abroge les dispositions sur les déclarations de valeurs environnementales (articles 7 à 11)",
-              "Abroge les parties sur les demandes d'examen, d'enquête et les mesures de protection de l'environnement",
-              "Exempte certaines propositions des exigences d'avis et de consultation du public",
-              "Modifie les règles sur les représailles et prévoit une indemnisation ainsi que des règlements rétroactifs"
+              "Abroge les articles sur les déclarations de valeurs environnementales et les parties sur les demandes d'examen et d'enquête",
+              "Exempte certaines propositions liées à la modernisation de l'Ontario des exigences d'avis et de consultation",
+              "Modifie les dispositions sur les représailles et ajoute une disposition d'indemnisation",
+              "Prévoit des règlements transitoires pouvant avoir un effet rétroactif"
             ]
           },
           {
@@ -9989,7 +9959,7 @@
             "titre": "Loi sur la protection de l'environnement",
             "puces": [
               "Modifie les définitions liées à l'énergie renouvelable pour y inclure la biomasse prescrite",
-              "Abroge les dispositions permettant de contester une autorisation de projet d'énergie renouvelable devant le Tribunal",
+              "Abroge les dispositions permettant de contester au Tribunal les autorisations de projets d'énergie renouvelable",
               "Ces abrogations ont un effet rétroactif à la première lecture de la loi"
             ]
           },
@@ -9997,8 +9967,8 @@
             "numero": 10,
             "titre": "Loi de 2026 autorisant un membre de la famille à agir au nom d'un bénéficiaire d'un régime d'épargne-invalidité",
             "puces": [
-              "Permet à un proche de contracter ou gérer un régime d'épargne-invalidité pour un adulte bénéficiaire, sous conditions",
-              "Précise les circonstances mettant fin à cette autorisation"
+              "Permet à certains membres de la famille de contracter ou gérer un régime d'épargne-invalidité pour un adulte bénéficiaire",
+              "Précise les conditions et les circonstances mettant fin à cette autorisation"
             ]
           },
           {
@@ -10006,23 +9976,23 @@
             "titre": "Loi sur les appareils agricoles",
             "puces": [
               "Supprime l'obligation d'inscription pour les distributeurs d'appareils agricoles",
-              "Donne droit à l'inscription pour tout vendeur présentant une demande dûment remplie",
-              "Met à jour les règles sur la suspension, la révocation et les appels des inscriptions de vendeurs"
+              "Garantit le droit à l'inscription des vendeurs ayant présenté une demande complète",
+              "Traite de l'expiration, la suspension, la révocation et les appels liés à l'inscription des vendeurs"
             ]
           },
           {
             "numero": 12,
             "titre": "Loi de la taxe sur les carburants",
             "puces": [
-              "Supprime la catégorie de 'distributeur' de produits spéciaux désignés par le ministre"
+              "Supprime le concept de « distributeur » désigné par le ministre pour les produits spéciaux"
             ]
           },
           {
             "numero": 13,
             "titre": "Code de la route",
             "puces": [
-              "Abolit l'obligation de permis pour exploiter un commerce de véhicules, une aire de remisage ou un service de ferraillage",
-              "Permet de demander des renseignements, des examens et des dossiers à ces exploitants"
+              "Abroge l'obligation d'un permis pour exploiter un commerce de véhicules, une aire de remisage ou une activité de mise à la ferraille",
+              "Permet au ministère de demander des renseignements et des examens aux personnes exerçant ces activités"
             ]
           },
           {
@@ -10030,14 +10000,16 @@
             "titre": "Loi de 2006 sur Metrolinx",
             "puces": [
               "Transfère de Metrolinx au ministre la responsabilité d'élaborer le plan de transport régional",
-              "Oblige Metrolinx à se laisser guider par ce plan dans toutes ses décisions et activités"
+              "Oblige Metrolinx à suivre ce plan dans ses décisions et activités",
+              "Ajoute un pouvoir réglementaire pour exempter certaines signalisations génératrices de revenus"
             ]
           },
           {
             "numero": 15,
             "titre": "Loi de 2011 sur le ministère de l'Infrastructure",
             "puces": [
-              "Oblige à fournir au ministre des renseignements sur les infrastructures souterraines, sur demande",
+              "Oblige à fournir au ministre des renseignements sur les infrastructures souterraines",
+              "Permet au ministre d'ordonner par arrêté la communication de ces renseignements",
               "Protège ces renseignements comme renseignements confidentiels et prévoit des pénalités administratives en cas de non-conformité"
             ]
           },
@@ -10046,57 +10018,57 @@
             "titre": "Loi de 1998 sur la Commission de l'énergie de l'Ontario",
             "puces": [
               "Donne au ministre le pouvoir de diriger la Commission sur les plans d'immobilisations des distributeurs et la protection des clients de compteurs divisionnaires",
-              "Permet à la Commission de dispenser certains arrangements d'énergie décentralisée des exigences de permis, pour une durée maximale de cinq ans",
-              "Ajoute des restrictions pour certains distributeurs, dont la composition de leur conseil d'administration",
-              "Prolonge la durée maximale des permis provisoires de six mois à deux ans, renouvelables"
+              "Permet à la Commission de dispenser certains arrangements énergétiques décentralisés des exigences de permis, pour une durée maximale de cinq ans",
+              "Impose de nouvelles restrictions aux distributeurs liés à Hydro One, y compris sur la composition des conseils d'administration",
+              "Prolonge la durée possible des permis provisoires à deux ans et prévoit de nouveaux mécanismes de recouvrement des frais d'acquisition"
             ]
           },
           {
             "numero": 17,
             "titre": "Loi sur le patrimoine de l'Ontario",
             "puces": [
-              "Remplace les permis par un régime d'inscription ou d'autorisation pour les activités d'archéologie",
-              "Crée de nouveaux pouvoirs d'arrêtés de conformité, de conservation et d'indemnisation ainsi que des pénalités administratives",
-              "Fait passer l'amende maximale générale de 50 000 $ à 1 000 000 $ et l'emprisonnement maximal d'un an à deux ans",
-              "Rend les administrateurs et dirigeants d'une personne morale solidairement responsables du paiement de l'amende"
+              "Crée un régime d'inscription ou d'autorisation pour les activités d'archéologie exploratoire ou de pointe",
+              "Permet au ministre d'émettre des arrêtés de conformité, de conservation et d'indemnisation, et d'imposer des pénalités administratives",
+              "Augmente les amendes maximales de 50 000 $ à 1 000 000 $ et l'emprisonnement maximal d'un an à deux ans",
+              "Rend les administrateurs et dirigeants solidairement responsables du paiement des amendes imposées à une personne morale"
             ]
           },
           {
             "numero": 18,
-            "titre": "Loi ontarienne de 2009 sur la mobilité de la main-d'oeuvre",
+            "titre": "Loi ontarienne de 2009 sur la mobilité de la main-d'œuvre",
             "puces": [
-              "Limite les exigences qu'un ordre professionnel peut imposer aux titulaires d'une accréditation extraprovinciale à celles prévues par l'Accord de libre-échange canadien"
+              "Limite les exigences qu'une autorité de réglementation ontarienne peut imposer aux titulaires d'une accréditation extraprovinciale à celles prévues par l'Accord de libre-échange canadien"
             ]
           },
           {
             "numero": 19,
             "titre": "Loi sur l'aménagement du territoire",
             "puces": [
-              "Interdit l'appel au Tribunal ontarien de l'aménagement du territoire sur une partie de plan renvoyée au Tribunal, sauf avis d'appel déposé avant le renvoi",
-              "Cette règle s'applique même aux avis d'appel déposés avant l'entrée en vigueur"
+              "Empêche l'appel au Tribunal ontarien de l'aménagement du territoire sur une partie d'un plan renvoyé, sauf avis déposé avant le renvoi",
+              "Cette restriction s'applique même aux avis d'appel déjà déposés avant l'entrée en vigueur"
             ]
           },
           {
             "numero": 20,
             "titre": "Loi sur l'aménagement des voies publiques et des transports en commun",
             "puces": [
-              "Remplace les règles de surveillance des routes principales et à accès limité par un régime de permis du ministre",
-              "Prévoit des exceptions pour activités prescrites et donne au ministre des pouvoirs de directives et d'exécution",
-              "Ajoute des pouvoirs d'inspection et de vérification, et entre en vigueur par décret"
+              "Remplace les règles de surveillance des routes principales et à accès limité par un régime de permis ministériel",
+              "Permet au ministre de donner des directives, prendre des mesures d'exécution et recouvrer les frais engagés",
+              "Ajoute des pouvoirs d'inspection et de vérification pour assurer l'observation de la loi"
             ]
           },
           {
             "numero": 21,
             "titre": "Loi de 1991 sur les professions de la santé réglementées",
             "puces": [
-              "Limite les exigences d'inscription qu'un ordre professionnel peut imposer aux titulaires d'un certificat extraprovincial à celles de l'Accord de libre-échange canadien"
+              "Limite les exigences d'inscription imposées aux titulaires d'un certificat extraprovincial à celles prévues par l'Accord de libre-échange canadien"
             ]
           },
           {
             "numero": 22,
             "titre": "Loi de 2016 sur la récupération des ressources et l'économie circulaire",
             "puces": [
-              "Modifie les responsabilités des titulaires de marque pour les produits de catégories désignées",
+              "Modifie les responsabilités des titulaires de marque de produits désignés et des autres personnes pouvant les assumer",
               "Ajoute un pouvoir réglementaire sur la fourniture de renseignements et la conclusion d'accords",
               "Permet à un règlement de s'appliquer à des accords conclus avant son dépôt"
             ]
@@ -10114,12 +10086,12 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-26",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.629Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 12980,
-          "sortie": 3265
+          "entree": 13134,
+          "sortie": 3440
         }
       }
     },
@@ -10838,60 +10810,60 @@
     "148": {
       "en": {
         "puces": [
-          "Omnibus bill creating a new civil action and protection process for victims of intimate image distribution, while expanding scopes of practice for several regulated health professions and updating rules for long-term care, retirement homes, career colleges and student financial aid.",
-          "Also strengthens health system oversight (ministerial directives to boards of health, health information sharing for system administration) and updates disciplinary and privacy rules across several professional and social service Acts."
+          "Updates 18 different Acts covering health professions, child welfare, long-term care, postsecondary education and privacy.",
+          "Creates a new law letting victims sue over non-consensual intimate images and expands several health providers' authorized duties."
         ],
         "annexes": [
           {
             "numero": 1,
             "titre": "Audiology and Speech-Language Pathology Act, 1991",
             "puces": [
-              "Speech-language pathologists authorized to apply a form of energy prescribed by regulation."
+              "Speech-language pathologists authorized to apply a prescribed form of energy as a controlled act."
             ]
           },
           {
             "numero": 2,
             "titre": "Child, Youth and Family Services Act, 2017",
             "puces": [
-              "Children's aid societies must give children and parents info on alternative dispute resolution at set intervals.",
-              "New process lets a Director convert certain foreign adoptions into ones that terminate prior legal parent-child ties.",
-              "Allows information sharing without consent between societies and child welfare authorities within Ontario.",
-              "New regulation power to prohibit publishing locations where child and family services are provided, with an offence."
+              "Children's aid societies must give families info on alternative dispute resolution at set intervals.",
+              "New certificate process to convert foreign intercountry adoptions into full Ontario adoptions.",
+              "Expands no-consent info sharing between societies and child welfare authorities within Ontario.",
+              "New offence for publishing information identifying locations where certain services are provided."
             ]
           },
           {
             "numero": 3,
             "titre": "Chiropractic Act, 1991",
             "puces": [
-              "Chiropractors authorized to order application of a form of energy prescribed by regulation."
+              "Chiropractors authorized to order application of a prescribed form of energy."
             ]
           },
           {
             "numero": 4,
             "titre": "Dental Hygiene Act, 1991",
             "puces": [
-              "Dental hygienists authorized to administer a regulation-designated substance by injection.",
+              "Dental hygienists authorized to administer a designated substance by injection.",
               "Adds related requirements and regulation-making powers for this new authorized act.",
-              "French-language terminology updated to 'l'exercice de la profession d'hygiéniste dentaire'."
+              "French-language wording for 'practice of dental hygiene' corrected throughout the Act."
             ]
           },
           {
             "numero": 5,
             "titre": "Denturism Act, 1991",
             "puces": [
-              "Scope of denturism broadened to include design, construction, repair and fitting of implant-supported dentures.",
+              "Scope of denturism expanded to include design, repair and fitting of implant-supported dentures.",
               "Denturists authorized to fit and dispense implant-supported dentures.",
-              "Adds related requirements, regulation-making powers, and consequential changes to the Regulated Health Professions Act, 1991."
+              "Adds related requirements and regulation-making powers, plus consequential amendments."
             ]
           },
           {
             "numero": 6,
             "titre": "Fixing Long-Term Care Act, 2021",
             "puces": [
-              "Licensees must have an organized dementia care program.",
-              "Director can require placement co-ordinators to submit reports on placement and admission matters.",
-              "Replaces the Medical Director role with a Clinical Director, who may be a physician or extended-class nurse.",
-              "Sets a four-year limitation period for prosecuting offences, instead of none."
+              "Long-term care licensees must have an organized dementia care program.",
+              "Replaces requirement for a physician 'Medical Director' with a 'Clinical Director' (physician or nurse practitioner).",
+              "Director can require placement co-ordinators to report on home placement and admission matters.",
+              "Sets a four-year limitation period for prosecuting offences, replacing the current unlimited period."
             ]
           },
           {
@@ -10899,15 +10871,15 @@
             "titre": "Healing Arts Radiation Protection Act",
             "puces": [
               "Denturists may operate X-ray machines after completing a prescribed course.",
-              "Certain other health professionals may prescribe X-rays as regulations permit.",
-              "Dental hygienists and denturists may be designated as radiation protection officers."
+              "Other health professionals may prescribe X-rays as regulations allow.",
+              "Dental hygienists and denturists can now be designated radiation protection officers."
             ]
           },
           {
             "numero": 8,
             "titre": "Health Insurance Act",
             "puces": [
-              "General Manager may pay late insured-service claims only if the delay is due to extenuating circumstances.",
+              "General Manager may pay late insured-service claims only where lateness is due to extenuating circumstances.",
               "Allows regulations setting time limits for hearings under subsection 20(1).",
               "Removes requirement that review panels include one physician and at least one lawyer."
             ]
@@ -10916,88 +10888,88 @@
             "numero": 9,
             "titre": "Health Protection and Promotion Act",
             "puces": [
-              "Minister may issue binding public-interest directives to a board of health, published online.",
-              "Minister may appoint a supervisor to take over some or all powers of a board of health.",
-              "Sets out factors the Minister must consider in making these public-interest decisions."
+              "Minister can issue binding public-interest directives to boards of health, published online.",
+              "Minister can appoint a supervisor to take over a board of health's powers if in the public interest.",
+              "Sets out factors Minister may consider in making these public-interest decisions."
             ]
           },
           {
             "numero": 10,
             "titre": "Intimate Images Protection Act, 2026",
             "puces": [
-              "Creates a civil action against anyone who makes, distributes, or threatens to distribute an intimate image without consent.",
-              "Courts may order internet intermediaries to remove images or order defendants to pay damages.",
-              "Allows applications to stop or prevent distribution of intimate images, including orders without a hearing.",
-              "Non-compliance with most orders is an offence punishable by fine or imprisonment, or both."
+              "Creates a civil right to sue anyone who makes, distributes or threatens to distribute an intimate image without consent.",
+              "Courts can order internet intermediaries to remove images or order defendants to pay damages.",
+              "Victims can apply for orders to stop or prevent distribution, sometimes without a hearing.",
+              "Breaching an order (other than a money order) is an offence punishable by fine or imprisonment."
             ]
           },
           {
             "numero": 11,
             "titre": "Ministry of Community and Social Services Act",
             "puces": [
-              "New regulation power to prohibit publishing locations of Ministry-funded services, with an offence for breach."
+              "New offence for publishing information identifying locations of Ministry-funded services."
             ]
           },
           {
             "numero": 12,
             "titre": "Ministry of Health and Long-Term Care Appeal and Review Boards Act, 1998",
             "puces": [
-              "Removes requirement for a minimum number of lawyer and physician members on the Health Services Appeal and Review Board."
+              "Removes requirement for minimum numbers of lawyer and physician members on the Health Services Appeal and Review Board."
             ]
           },
           {
             "numero": 13,
             "titre": "Ministry of Training, Colleges and Universities Act",
             "puces": [
-              "Replaces existing liability provisions with new Crown liability rules and extinguishes certain causes of action.",
-              "Minister may suspend an institution's eligibility for student loans, awards and grants.",
-              "Institutions may be deemed jointly liable with students for loan debts under certain agreements.",
-              "Adds new regulation powers over loans, grants, institution ownership changes, and inspections."
+              "Replaces Crown liability rules and extinguishes certain causes of action.",
+              "Minister can suspend an institution's eligibility for student loans, awards and grants.",
+              "Institutions may be made jointly liable with students for loan amounts owed.",
+              "Adds new regulation-making powers on loans, grants, agreements and ownership changes."
             ]
           },
           {
             "numero": 14,
             "titre": "Ontario Career Colleges Act, 2005",
             "puces": [
-              "Training Completion Assurance Fund becomes a Public Accounts item with spending limits.",
-              "Career colleges must maintain at least one approved campus and get Superintendent approval for campuses.",
-              "Colleges barred from contracting out of student rights or protections under the Act.",
-              "Adds Crown liability provisions and power to pause new registrations or programs for a set period."
+              "Training Completion Assurance Fund reclassified as a Public Accounts item with spending limits.",
+              "Career colleges must maintain at least one approved campus; approval process added.",
+              "Colleges barred from contracting out of students' rights or protections under the Act.",
+              "Colleges must publicly notify loss of registration or enforcement actions taken against them."
             ]
           },
           {
             "numero": 15,
             "titre": "Optometry Act, 1991",
             "puces": [
-              "Optometrists authorized to dispense regulation-designated drugs.",
-              "Optometrists authorized to perform a regulation-prescribed procedure in or below the cornea or eye's mucous membrane."
+              "Optometrists authorized to dispense designated drugs.",
+              "Optometrists authorized to perform prescribed procedures in or below the cornea or eye's mucous membrane."
             ]
           },
           {
             "numero": 16,
             "titre": "Personal Health Information Protection Act, 2004",
             "puces": [
-              "Adds facilitation of health system administration as a purpose of the Act.",
-              "Updates terminology to 'Indigenous midwives' and 'Indigenous healers', making such midwives health information custodians.",
-              "Lets the Agency indirectly collect personal health information for health system administration, subject to safeguards.",
-              "Expands electronic health record rules, including new collection, use and liability-protection provisions."
+              "Adds health system administration as a purpose of the Act.",
+              "Updates terminology to 'Indigenous midwives' and 'Indigenous healers', making some midwives health information custodians.",
+              "Gives a new Agency powers to collect and use personal health information for health system administration.",
+              "Expands rules for the electronic health record, including new collection and liability-protection provisions."
             ]
           },
           {
             "numero": 17,
             "titre": "Retirement Homes Act, 2010",
             "puces": [
-              "Adds a resident's right to ongoing support from caregivers to the Residents' Bill of Rights.",
-              "Allows ministry officials to give licensees binding direction on preventing and managing certain infectious diseases."
+              "Adds a right to ongoing caregiver support to the Residents' Bill of Rights.",
+              "Allows senior ministry officials to give licensees binding directions on infectious disease prevention."
             ]
           },
           {
             "numero": 18,
             "titre": "Social Work and Social Service Work Act, 1998",
             "puces": [
-              "Defines sexual abuse of a client by a College member and sets special disciplinary rules for such cases.",
-              "Requires mandatory revocation of registration for certain findings of client sexual abuse.",
-              "Sets distinct rules for reinstating a member whose registration was revoked for sexual abuse."
+              "Introduces a defined concept of 'sexual abuse of a client' by a College member.",
+              "Requires mandatory revocation of registration for certain sexual abuse findings.",
+              "Sets special rules for reinstatement after revocation for sexual abuse."
             ]
           }
         ],
@@ -11005,18 +10977,18 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-30",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.640Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
-          "entree": 9151,
-          "sortie": 2283
+          "entree": 9220,
+          "sortie": 2119
         }
       },
       "fr": {
         "puces": [
-          "Ce projet de loi omnibus modifie 17 lois existantes touchant la santé, les services sociaux et l'éducation postsecondaire, et crée une nouvelle loi sur la protection des images intimes.",
-          "Il élargit les actes autorisés pour plusieurs professions de la santé réglementées, renforce la surveillance des foyers de soins de longue durée et des conseils de santé, et ajoute des protections pour la vie privée et contre le partage non consenti d'images intimes."
+          "Le projet de loi 148 regroupe 18 annexes touchant la santé, les services à l'enfance, l'éducation postsecondaire et crée une nouvelle loi contre le partage non consenti d'images intimes.",
+          "Il élargit les actes autorisés de plusieurs professions réglementées de la santé, renforce la surveillance des foyers de soins de longue durée, des maisons de retraite et des collèges d'enseignement professionnel."
         ],
         "annexes": [
           {
@@ -11030,10 +11002,10 @@
             "numero": 2,
             "titre": "Loi de 2017 sur les services à l'enfance, à la jeunesse et à la famille",
             "puces": [
-              "Les sociétés d'aide à l'enfance devront informer les enfants et leurs parents des méthodes de règlement extrajudiciaire des différends, à intervalles précisés.",
-              "Un nouveau certificat permettra de convertir en Ontario une adoption internationale prononcée ailleurs sans rupture du lien de filiation préexistant.",
-              "La collecte et la divulgation sans consentement de renseignements personnels entre services de bien-être de l'enfance seront étendues aux services situés en Ontario.",
-              "De nouveaux règlements pourront interdire la publication de renseignements identifiant les lieux de services financés par le ministère, avec infraction en cas de contravention."
+              "Les sociétés d'aide à l'enfance devront informer les enfants et leurs parents des méthodes de règlement extrajudiciaire des différends, à intervalles précis.",
+              "Un directeur pourra délivrer un certificat convertissant certaines adoptions internationales en adoptions rompant le lien de filiation préexistant.",
+              "Les sociétés pourront échanger des renseignements personnels, sans consentement, avec des services de bien-être de l'enfance situés en Ontario (en plus de ceux hors Ontario).",
+              "Le gouvernement pourra interdire par règlement la publication de renseignements identifiant certains lieux de services financés par le ministère, sous peine d'infraction."
             ]
           },
           {
@@ -11048,15 +11020,16 @@
             "titre": "Loi de 1991 sur les hygiénistes dentaires",
             "puces": [
               "Les hygiénistes dentaires pourront administrer par injection une substance désignée par les règlements, avec exigences supplémentaires.",
-              "Des modifications terminologiques remplacent « exercice de l'hygiène dentaire » par « exercice de la profession d'hygiéniste dentaire » dans la version française."
+              "Des termes de la version française de la loi sont uniformisés pour dire «exercice de la profession d'hygiéniste dentaire»."
             ]
           },
           {
             "numero": 5,
             "titre": "Loi de 1991 sur les denturologistes",
             "puces": [
-              "Le champ d'exercice de la denturologie est élargi pour inclure la conception, réparation et adaptation de prothèses implantaires.",
-              "Les denturologistes pourront adapter et préparer des prothèses implantaires, avec exigences supplémentaires et modifications corrélatives."
+              "Le champ d'exercice de la denturologie est élargi pour inclure la conception, construction, réparation et adaptation de prothèses implantaires.",
+              "Les denturologistes pourront adapter et préparer des prothèses implantaires, avec exigences supplémentaires.",
+              "Des modifications corrélatives sont apportées à la Loi de 1991 sur les professions de la santé réglementées."
             ]
           },
           {
@@ -11064,80 +11037,80 @@
             "titre": "Loi de 2021 sur le redressement des soins de longue durée",
             "puces": [
               "Les foyers de soins de longue durée devront instaurer un programme structuré de soins aux personnes atteintes de démence.",
-              "Le directeur médical obligatoire est remplacé par un directeur des services cliniques, qui peut être médecin ou infirmière/infirmier autorisé de catégorie supérieure.",
-              "Les contrats de gestion pourront inclure des règles sur la répartition des obligations financières entre titulaire de permis et gestionnaire.",
-              "Un délai de prescription de quatre ans est instauré pour les poursuites, remplaçant l'absence actuelle de délai."
+              "Le poste de directeur médical (obligatoirement un médecin) est remplacé par un directeur des services cliniques, qui peut être médecin ou infirmière/infirmier autorisé de catégorie supérieure.",
+              "Les règlements sur les contrats de gestion pourront répartir les obligations financières entre titulaire de permis et gestionnaire.",
+              "Un délai de prescription de quatre ans est fixé pour les poursuites, alors qu'aucun délai ne s'appliquait auparavant."
             ]
           },
           {
             "numero": 7,
             "titre": "Loi sur la protection contre les rayons X",
             "puces": [
-              "Les denturologistes pourront faire fonctionner des appareils à rayons X après un cours prescrit.",
+              "Les denturologistes pourront faire fonctionner des appareils à rayons X après avoir suivi un cours prescrit.",
               "D'autres professionnels de la santé pourront prescrire l'irradiation par rayons X selon un mode autorisé par règlement.",
-              "Les hygiénistes dentaires et denturologistes pourront être désignés agents de radioprotection."
+              "Les hygiénistes dentaires et les denturologistes pourront être désignés agents de radioprotection contre les rayons X."
             ]
           },
           {
             "numero": 8,
             "titre": "Loi sur l'assurance-santé",
             "puces": [
-              "Le directeur général pourra payer un service assuré malgré une demande présentée en retard, en cas de circonstances atténuantes.",
-              "L'obligation pour un comité de révision de compter au moins un médecin et un avocat est abrogée.",
-              "Des règlements pourront fixer des délais pour les audiences prévues par la Loi."
+              "Le directeur général pourra payer un service assuré même si la demande est présentée en retard, en cas de circonstances atténuantes.",
+              "Des règlements pourront prescrire les délais applicables aux audiences visées au paragraphe 20(1).",
+              "L'obligation pour un comité de révision de compter au moins un médecin et un avocat est abrogée."
             ]
           },
           {
             "numero": 9,
             "titre": "Loi sur la protection et la promotion de la santé",
             "puces": [
-              "Le ministre pourra donner des directives à un conseil de santé s'il estime que l'intérêt public le justifie; les directives seront publiées en ligne.",
-              "Le ministre pourra nommer un superviseur d'un conseil de santé, qui exercera les pouvoirs du conseil jusqu'à la fin de son mandat.",
-              "La loi précise les éléments que le ministre peut considérer pour justifier ces décisions dans l'intérêt public."
+              "Le ministre pourra donner des directives à un conseil de santé s'il estime que l'intérêt public le justifie; les directives devront être publiées en ligne.",
+              "Le ministre pourra nommer un superviseur d'un conseil de santé, qui exercera alors les pouvoirs du conseil jusqu'à la fin de son mandat.",
+              "La loi précise les éléments que le ministre pourra considérer pour justifier ces décisions d'intérêt public."
             ]
           },
           {
             "numero": 10,
             "titre": "Loi de 2026 sur la protection des images intimes",
             "puces": [
-              "Une nouvelle loi est créée permettant une action civile contre quiconque partage une image intime sans consentement ou menace de le faire.",
-              "Le tribunal pourra ordonner aux plateformes Internet de retirer des images intimes ou condamner le responsable à des dommages-intérêts.",
+              "Une nouvelle loi permettra d'intenter une action civile contre quiconque partage ou menace de partager une image intime sans consentement.",
+              "Les tribunaux pourront ordonner aux intermédiaires Internet de retirer des images intimes ou condamner le responsable à des dommages-intérêts.",
               "Une personne pourra demander une ordonnance pour faire cesser ou empêcher le partage d'une image intime, même sans audience.",
-              "Le non-respect d'une ordonnance constituera une infraction passible d'amende et/ou d'emprisonnement."
+              "Le non-respect d'une ordonnance (sauf celles de nature pécuniaire) constitue une infraction passible d'amende et/ou d'emprisonnement."
             ]
           },
           {
             "numero": 11,
             "titre": "Loi sur le ministère des Services sociaux et communautaires",
             "puces": [
-              "De nouveaux règlements pourront interdire la publication de renseignements identifiant les lieux de services financés par le ministère, avec infraction en cas de contravention."
+              "Le gouvernement pourra interdire par règlement la publication de renseignements identifiant certains lieux de services financés par le ministère, sous peine d'infraction."
             ]
           },
           {
             "numero": 12,
             "titre": "Loi de 1998 sur les commissions d'appel et de révision du ministère de la Santé et des Soins de longue durée",
             "puces": [
-              "L'exigence d'un nombre minimal d'avocats et de médecins membres de la Commission d'appel et de révision des services de santé est abrogée."
+              "L'obligation pour la Commission d'appel et de révision des services de santé de compter un nombre minimal d'avocats et de médecins membres est abrogée."
             ]
           },
           {
             "numero": 13,
             "titre": "Loi sur le ministère de la Formation et des Collèges et Universités",
             "puces": [
-              "Les règles sur la responsabilité de la Couronne sont revues et certaines causes d'action sont éteintes.",
-              "Le ministre pourra suspendre l'approbation de certains établissements à octroyer des prêts, bourses et aide financière aux étudiants.",
-              "Les étudiants et établissements pourront être solidairement responsables du remboursement de certains prêts.",
-              "De nouveaux pouvoirs réglementaires sont ajoutés concernant l'aide financière, les ententes et les transferts de propriété d'établissements."
+              "Le ministre pourra suspendre l'approbation de certains établissements comme admissibles aux prêts, à l'aide financière et aux bourses des étudiants.",
+              "Certains établissements pourront être réputés parties à des contrats de prêt, rendant l'étudiant et l'établissement solidairement responsables de la dette.",
+              "Les inspections commencées pendant certaines heures pourront se poursuivre après ces heures si cela est raisonnable.",
+              "De nouvelles règles sur la responsabilité de la Couronne et l'extinction de certaines causes d'action sont ajoutées."
             ]
           },
           {
             "numero": 14,
             "titre": "Loi de 2005 sur les collèges d'enseignement professionnel de l'Ontario",
             "puces": [
-              "Le Fonds d'assurance pour l'achèvement de la formation devient un compte dans les comptes publics, avec restrictions sur son usage.",
-              "Les collèges devront obtenir une autorisation du surintendant pour chaque campus et maintenir au moins un campus.",
-              "Le surintendant pourra réviser ou révoquer les autorisations de programmes et imposer des conditions supplémentaires.",
-              "De nouveaux pouvoirs réglementaires permettront d'interdire temporairement de nouvelles inscriptions, programmes ou campus."
+              "Les collèges devront maintenir au moins un campus et obtenir l'autorisation du surintendant pour chaque campus.",
+              "Le surintendant et le Tribunal devront tenir compte de la protection des intérêts des étudiants, actuels, éventuels et anciens.",
+              "Les collèges qui perdent leur inscription devront en aviser le public; des mesures d'exécution sont prévues.",
+              "Le gouvernement pourra par règlement interdire temporairement de nouvelles inscriptions, programmes ou campus."
             ]
           },
           {
@@ -11152,27 +11125,27 @@
             "numero": 16,
             "titre": "Loi de 2004 sur la protection des renseignements personnels sur la santé",
             "puces": [
-              "Les objets de la Loi sont élargis pour inclure la facilitation de l'administration du système de santé.",
-              "Les sages-femmes autochtones offrant des services traditionnels sont ajoutées comme dépositaires de renseignements sur la santé.",
-              "L'Agence obtient de nouveaux pouvoirs pour recueillir, utiliser et divulguer des renseignements personnels sur la santé liés à l'administration du système de santé.",
-              "Les règles concernant le dossier de santé électronique sont élargies, notamment pour l'Agence et l'organisation prescrite."
+              "Les objets de la loi incluront désormais la facilitation de l'administration du système de santé.",
+              "Les sages-femmes autochtones offrant des services traditionnels sont ajoutées à la définition de «praticien de la santé», devenant dépositaires de renseignements sur la santé.",
+              "Une nouvelle Agence pourra recueillir, utiliser et divulguer des renseignements personnels sur la santé liés à l'administration du système de santé, sous réserve de règles approuvées par le commissaire à la vie privée.",
+              "L'organisation prescrite pourra demander le versement de renseignements au dossier de santé électronique et préparer des résumés ou autres formes d'aide."
             ]
           },
           {
             "numero": 17,
             "titre": "Loi de 2010 sur les maisons de retraite",
             "puces": [
-              "Un droit à un soutien continu de la part de fournisseurs de soins est ajouté à la déclaration des droits des résidents.",
-              "Des titulaires de poste supérieur du ministère pourront donner des directives exécutoires aux titulaires de permis sur la prévention des maladies infectieuses."
+              "Un nouveau droit des résidents est ajouté: le droit à un soutien continu de la part de fournisseurs de soins.",
+              "Certains titulaires de poste supérieur du ministère pourront donner des directives exécutoires aux titulaires de permis sur la prévention et la gestion de maladies infectieuses précises."
             ]
           },
           {
             "numero": 18,
             "titre": "Loi de 1998 sur le travail social et les techniques de travail social",
             "puces": [
-              "La notion de mauvais traitements d'ordre sexuel infligés à un client par un membre de l'Ordre est introduite.",
-              "La révocation du certificat d'inscription devient obligatoire en cas de conclusion de mauvais traitements d'ordre sexuel sur un client.",
-              "Des règles distinctes s'appliquent pour la remise en vigueur d'un certificat révoqué pour ce motif."
+              "La notion de mauvais traitements d'ordre sexuel infligés à un client par un membre est introduite dans la loi.",
+              "Une conclusion de certains mauvais traitements d'ordre sexuel entraînera la révocation obligatoire du certificat d'inscription du membre.",
+              "Des règles distinctes s'appliqueront à la remise en vigueur du certificat d'un membre révoqué pour mauvais traitements d'ordre sexuel."
             ]
           }
         ],
@@ -11180,12 +11153,12 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-30",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.640Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 13287,
-          "sortie": 3191
+          "entree": 13378,
+          "sortie": 3325
         }
       }
     },
@@ -11234,60 +11207,60 @@
     "150": {
       "en": {
         "puces": [
-          "Proclaims the week starting the second Sunday in February each year as Ontario Colleges Athletic Association Week",
-          "Honors the Ontario Colleges Athletic Association, which represents 26 member institutions and about 4,000 student-athletes",
-          "Notes member institutions generate more than $200 million annually through sport-related activity",
-          "Act takes effect immediately upon receiving Royal Assent",
-          "Short title is the Ontario Colleges Athletic Association Week Act, 2026"
+          "Declares the week starting the second Sunday in February each year as Ontario Colleges Athletic Association Week",
+          "Recognizes the Ontario Colleges Athletic Association, which represents 26 member institutions and about 4,000 student-athletes",
+          "Notes the Association's member institutions generate more than $200 million annually through sport-related activity",
+          "Creates an annual occasion to highlight college sport achievements and encourage participation",
+          "Marks the Association's 60th anniversary and its role in Ontario's sport system",
+          "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-16",
+        "derniereActivite": "2026-12-02",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-11-16T21:39:57.604Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
           "entree": 1758,
-          "sortie": 191
+          "sortie": 219
         }
       },
       "fr": {
         "puces": [
-          "Déclare la semaine débutant le deuxième dimanche de février Semaine de l'Ontario Colleges Athletic Association, chaque année",
-          "Vise à souligner les performances des étudiants-athlètes dans le sport collégial en Ontario",
-          "L'Association représente 26 établissements membres et environ 4 000 étudiants-athlètes",
-          "Souligne la contribution économique estimée à plus de 200 millions de dollars par année",
-          "Marque aussi le 60e anniversaire de l'Ontario Colleges Athletic Association"
+          "Proclame chaque année la semaine qui commence le deuxième dimanche de février Semaine de l'Ontario Colleges Athletic Association",
+          "Souligne le sport collégial ontarien, qui réunit environ 4 000 étudiants-athlètes dans 26 établissements",
+          "Vise à reconnaître les performances sportives, la participation et le soutien communautaire dans les collèges",
+          "Attire l'attention sur le 60e anniversaire de l'Ontario Colleges Athletic Association"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-16",
+        "derniereActivite": "2026-12-02",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-11-16T21:39:57.606Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
           "entree": 2255,
-          "sortie": 215
+          "sortie": 202
         }
       }
     },
     "151": {
       "fr": {
         "puces": [
-          "Proclame juin Mois du patrimoine congolais (RDC) en l'honneur de l'indépendance de la RDC le 30 juin 1960.",
-          "Proclame septembre Mois du patrimoine érythréen, en lien avec la lutte pour l'indépendance débutée en 1961.",
-          "Proclame août Mois du patrimoine gambien, période des rassemblements culturels de la communauté.",
-          "Proclame septembre Mois du patrimoine ghanéen, en référence à la Journée du fondateur du Ghana.",
-          "Proclame juin Mois du patrimoine kenyan, rappelant l'autonomie obtenue le 1er juin 1963.",
-          "Proclame novembre Mois du patrimoine marocain, pour souligner l'indépendance du Maroc le 18 novembre 1956.",
-          "Proclame octobre Mois du patrimoine nigérien, marquant l'indépendance du Nigéria le 1er octobre 1960."
+          "Proclame le mois de juin Mois du patrimoine congolais (RDC)",
+          "Proclame le mois de septembre Mois du patrimoine érythréen",
+          "Proclame le mois d'août Mois du patrimoine gambien",
+          "Proclame le mois de septembre Mois du patrimoine ghanéen",
+          "Proclame le mois de juin Mois du patrimoine kenyan",
+          "Proclame le mois de novembre Mois du patrimoine marocain",
+          "Proclame le mois d'octobre Mois du patrimoine nigérien"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-17",
+        "derniereActivite": "2026-12-03",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.627Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
           "entree": 3892,
-          "sortie": 356
+          "sortie": 216
         }
       },
       "en": {
@@ -11302,9 +11275,9 @@
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-17",
+        "derniereActivite": "2026-12-03",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.627Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
           "entree": 3029,
           "sortie": 191
@@ -11436,17 +11409,17 @@
     "155": {
       "fr": {
         "puces": [
-          "Projet de loi omnibus qui modifie 8 lois touchant les forêts, la faune, le transport routier, l'agriculture, le Nord de l'Ontario et les terres publiques, et qui crée deux nouvelles lois : une pour la Société de transport Ontario Northland et une pour le développement économique rural.",
-          "Le gouvernement dit vouloir soutenir les régions rurales et nordiques en réduisant les formalités administratives et en renforçant les réseaux de transport."
+          "Ce projet de loi omnibus modifie huit lois touchant les forêts, la faune, les véhicules, l'agriculture, le transport dans le Nord et les terres publiques",
+          "Il crée deux nouvelles lois : une pour la Société de transport Ontario Northland et une pour soutenir le développement de l'Ontario rural"
         ],
         "annexes": [
           {
             "numero": 1,
             "titre": "Loi de 1994 sur la durabilité des forêts de la Couronne",
             "puces": [
-              "Permet au ministre de renouveler un permis forestier selon les circonstances prévues par règlement",
-              "Accorde au ministre le pouvoir de créer un système d'enregistrement pour ces renouvellements",
-              "Abroge le pouvoir du lieutenant-gouverneur en conseil de régir la récolte d'arbres réservés à la Couronne hors des forêts de la Couronne"
+              "Le ministre pourra renouveler un permis forestier dans les circonstances prévues par les règlements",
+              "Un système d'enregistrement pourra être établi par règlement pour encadrer ces renouvellements",
+              "Abroge le pouvoir réglementaire sur la récolte d'arbres réservés à la Couronne hors des forêts de la Couronne"
             ]
           },
           {
@@ -11454,25 +11427,25 @@
             "titre": "Loi de 1997 sur la protection du poisson et de la faune",
             "puces": [
               "Ajoute une définition de « juge » et modifie des dispositions connexes",
-              "Crée une exception, prévue par règlement, à l'interdiction de chasser ou piéger un animal spécialement protégé",
-              "Permet d'endommager une digue de castor dans certaines circonstances prescrites par règlement",
-              "Ajoute un pouvoir pour un juge d'ordonner la production de documents pour appuyer une enquête"
+              "Crée une exception, prévue par règlement, à l'interdiction de chasser un animal spécialement protégé",
+              "Permet de détruire une digue de castor dans certaines circonstances réglementaires",
+              "Autorise un juge à ordonner la production de documents pour appuyer une enquête, et permet un nouveau système d'enregistrement"
             ]
           },
           {
             "numero": 3,
             "titre": "Code de la route",
             "puces": [
-              "Autorise la suspension des techniciens inscrits qui inspectent les véhicules et délivrent des certificats",
+              "Permet la suspension des techniciens inscrits qui inspectent les véhicules et délivrent des certificats",
               "Permet au directeur des normes d'inspection des véhicules de déléguer ses pouvoirs à un fonctionnaire",
-              "Prévoit des amendes de 200 $ à 1 000 $ pour certaines contraventions liées au bruit et à la fumée des véhicules"
+              "Prévoit des amendes de 200 $ à 1 000 $ pour contraventions aux règles sur le bruit et la fumée des véhicules"
             ]
           },
           {
             "numero": 4,
             "titre": "Loi sur le ministère de l'Agriculture, de l'Alimentation et des Affaires rurales",
             "puces": [
-              "Permet au ministre de créer des programmes sans devoir prendre un arrêté",
+              "Le ministre pourra mettre sur pied des programmes sans avoir à prendre d'arrêté",
               "Abroge le pouvoir du lieutenant-gouverneur en conseil de créer des programmes par décret",
               "Ajoute des dispositions transitoires pour les programmes existants"
             ]
@@ -11482,7 +11455,7 @@
             "titre": "Loi sur le Fonds du patrimoine du Nord de l'Ontario",
             "puces": [
               "Ajoute un poste de vice-président au conseil d'administration de la Société de gestion du Fonds",
-              "Ajoute des règles pour orienter l'affectation des sommes versées au Fonds"
+              "Ajoute une disposition encadrant l'affectation des sommes versées au Fonds"
             ]
           },
           {
@@ -11490,19 +11463,19 @@
             "titre": "Loi de 2026 sur la Société de transport Ontario Northland",
             "puces": [
               "Transforme la Commission de transport Ontario Northland en Société de transport Ontario Northland, mandataire de la Couronne",
-              "Définit ses objets : services de transport, infrastructure, réparation de biens liés aux transports dans le Nord de l'Ontario",
-              "Donne au ministre des pouvoirs de contrôle, dont celui de donner des directives et de demander des rapports",
-              "Crée un cadre d'application avec infractions et pénalités administratives, et abroge l'ancienne loi sur la Commission"
+              "Fixe ses objets : transport dans le Nord, infrastructures, gestion des biens, fabrication et réparation liées aux transports",
+              "Encadre sa gouvernance, son financement, ses rapports et confère au ministre des pouvoirs de directive et de contrôle",
+              "Crée des infractions, des pénalités administratives et abroge la Loi sur la Commission de transport Ontario Northland"
             ]
           },
           {
             "numero": 7,
             "titre": "Loi sur les terres publiques",
             "puces": [
-              "Interdit d'occuper des terres publiques sans autorisation et d'y bloquer l'accès avec un véhicule ou un objet",
-              "Permet de demander un permis pour circuler sur un chemin fermé, avec délivrance automatique si le délai n'est pas respecté",
-              "Augmente le montant des amendes et crée de nouveaux pouvoirs d'inspection, de mandat d'enquête et de saisie",
-              "Ajoute des pénalités administratives pour les contraventions à la loi ou aux règlements"
+              "Interdit d'occuper des terres publiques sans autorisation et de bloquer l'accès à celles-ci avec un objet ou véhicule",
+              "Crée un système de permis pour circuler sur un chemin fermé, avec délivrance automatique en cas de non-réponse du ministère",
+              "Annule certaines réserves de bois ou d'arbres prévues dans des lettres patentes après le 1er avril 1869",
+              "Ajoute des pouvoirs d'inspection, de mandats d'enquête, de saisie, augmente les amendes et prévoit des pénalités administratives"
             ]
           },
           {
@@ -11510,7 +11483,8 @@
             "titre": "Loi de 2026 sur le respect de l'Ontario rural",
             "puces": [
               "Permet au ministre de créer des programmes de développement économique rural, dont le Programme de développement des collectivités rurales de l'Ontario",
-              "Maintient le Comité consultatif pour l'Ontario rural comme organisme consultatif",
+              "Permet au ministre de créer des organismes consultatifs",
+              "Maintient le Comité consultatif pour l'Ontario rural avec des règles précises",
               "Proclame la troisième semaine de septembre Semaine de l'Ontario rural"
             ]
           }
@@ -11519,45 +11493,46 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-30",
+        "derniereActivite": "2026-12-08",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.627Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
           "entree": 5711,
-          "sortie": 1545
+          "sortie": 1511
         }
       },
       "en": {
         "puces": [
-          "Amends several Acts affecting forestry, fish and wildlife, highways, agriculture, Northern Ontario funding and transportation, public lands, and rural development.",
-          "Creates a new Ontario Northland Transportation Corporation and a new rural development law, while adding enforcement and penalty powers in other areas."
+          "Amends multiple Acts affecting forestry, wildlife, highways, agriculture programs, and northern/rural Ontario, including creating a new Ontario Northland Transportation Corporation and a new rural development Act.",
+          "Expands regulatory, enforcement, and administrative penalty powers across several resource and transportation-related statutes."
         ],
         "annexes": [
           {
             "numero": 1,
             "titre": "Crown Forest Sustainability Act, 1994",
             "puces": [
-              "Allows the Minister to renew licences under subsection 27(1) in circumstances set by regulations.",
-              "Grants new power to create a registration system governing such licence renewals.",
-              "Repeals the Lieutenant Governor in Council's authority over harvesting trees reserved to the Crown outside Crown forests."
+              "Minister may now renew a licence under subsection 27(1) in circumstances set by regulations.",
+              "New regulation-making power lets the Minister set up a registration system for such renewals.",
+              "Repeals authority of the Lieutenant Governor in Council to regulate harvesting of trees reserved to the Crown but not in Crown forests."
             ]
           },
           {
             "numero": 2,
             "titre": "Fish and Wildlife Conservation Act, 1997",
             "puces": [
-              "Adds a new definition of \"justice\" and amends related provisions.",
-              "Creates a new exception allowing hunting or trapping of specially protected wildlife in prescribed circumstances.",
-              "Allows destruction of beaver dams in circumstances set by regulations without penalty.",
-              "Adds power for a justice to order people to produce or prepare documents for investigations, and creates a registration system for activities and records."
+              "Adds a new definition of 'justice' and updates related provisions.",
+              "Creates an exception allowing hunting or trapping of specially protected wildlife only in prescribed circumstances.",
+              "Allows damaging or destroying a beaver dam in circumstances set by regulation.",
+              "Adds new power for a justice to order people to produce or prepare documents for investigations, and allows a new registration system for activities and records."
             ]
           },
           {
             "numero": 3,
             "titre": "Highway Traffic Act",
             "puces": [
-              "Allows suspension of registered vehicle inspection technicians and delegation of the Director's powers to a public servant.",
-              "Sets penalties of $200 to $1,000 for violations of noise and smoke rules for motor vehicles and motor assisted bicycles."
+              "Allows suspension of registered technicians who inspect vehicles and issue certificates.",
+              "Lets the Director of Vehicle Inspection Standards delegate powers to a public servant.",
+              "Sets fines of $200 to $1,000 for violations involving vehicle noise and smoke."
             ]
           },
           {
@@ -11566,35 +11541,35 @@
             "puces": [
               "Allows the Minister to establish programs without needing to make a formal order.",
               "Repeals the Lieutenant Governor in Council's power to establish programs by order.",
-              "Adds new transition rules for existing programs."
+              "Adds new transition rules for existing and future programs."
             ]
           },
           {
             "numero": 5,
             "titre": "Northern Ontario Heritage Fund Act",
             "puces": [
-              "Creates a vice-chair position for the Northern Ontario Heritage Fund Corporation's board of directors.",
-              "Adds new guidance on how the Corporation may use money in the Heritage Fund."
+              "Creates a vice-chair position for the Northern Ontario Heritage Fund Corporation's board.",
+              "Adds new guidance for how the Corporation may use Fund money."
             ]
           },
           {
             "numero": 6,
             "titre": "Ontario Northland Transportation Corporation Act, 2026",
             "puces": [
-              "Continues the Ontario Northland Transportation Commission as a new Crown corporation, the Ontario Northland Transportation Corporation.",
-              "Sets out the Corporation's objects, including transportation services, infrastructure, and asset manufacturing, mainly in northern Ontario.",
-              "Gives the Corporation expropriation powers and establishes governance, financial reporting and Minister oversight rules.",
-              "Creates compliance officers and an enforcement regime with offences and administrative penalties; repeals the old Commission Act."
+              "Continues the Ontario Northland Transportation Commission as a new Corporation, an agent of the Crown.",
+              "Sets objects including transportation services, infrastructure, and multimodal systems, mainly in northern Ontario.",
+              "Grants expropriation power and sets up a board, reporting rules, audits, and payment of net profits to the Consolidated Revenue Fund.",
+              "Creates compliance officers, offences, and administrative penalties, and repeals the former Ontario Northland Transportation Commission Act."
             ]
           },
           {
             "numero": 7,
             "titre": "Public Lands Act",
             "puces": [
-              "Bans occupying public lands without authorization and blocking access to public lands with vehicles or structures.",
-              "Allows applying for a travel permit on a closed road, with automatic issuance if no decision is made in time.",
-              "Voids certain old timber reservations in land patents granted after April 1, 1869.",
-              "Adds inspection, warrant, seizure, forfeiture, and administrative penalty powers, and raises fines under section 70.3."
+              "Bans unauthorized occupation of public lands and blocking access with vehicles or structures.",
+              "Allows permits to travel on closed roads, with automatic issuance if no decision is made in time.",
+              "Voids certain timber/tree reservations in land patents issued after April 1, 1869.",
+              "Adds inspection, warrant, production order, seizure, forfeiture powers, higher fines, and new administrative penalties."
             ]
           },
           {
@@ -11602,7 +11577,7 @@
             "titre": "Respecting Rural Ontario Act, 2026",
             "puces": [
               "Lets the Minister establish rural economic development programs, including the existing Rural Ontario Development Program.",
-              "Continues the Rural Economic Development Advisory Panel as the new Rural Ontario Advisory Panel.",
+              "Continues the Rural Economic Development Advisory Panel as the renamed Rural Ontario Advisory Panel.",
               "Declares the third full week of September as Rural Ontario Week."
             ]
           }
@@ -11611,48 +11586,47 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-30",
+        "derniereActivite": "2026-12-08",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.627Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
           "entree": 4321,
-          "sortie": 1271
+          "sortie": 1329
         }
       }
     },
     "156": {
       "fr": {
         "puces": [
-          "Proclame la première semaine complète d'octobre de chaque année Semaine de sensibilisation aux soins à domicile et en milieu communautaire",
-          "Vise à reconnaître les contributions des professionnels et travailleurs de ce secteur",
-          "Vise à sensibiliser le public au rôle de ces soins dans le système de santé"
+          "Déclare la première semaine complète d'octobre de chaque année Semaine de sensibilisation aux soins à domicile et en milieu communautaire",
+          "Vise à reconnaître les contributions des travailleurs de ce secteur et à sensibiliser le public à son rôle"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-23",
+        "derniereActivite": "2026-12-08",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.627Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
           "entree": 1958,
-          "sortie": 146
+          "sortie": 126
         }
       },
       "en": {
         "puces": [
           "Declares the first full week of October each year as Home and Community Care Awareness Week",
           "Aims to recognize contributions of home and community care workers and professionals",
-          "Promotes public awareness of home and community care's role in Ontario's health system",
-          "The Act takes effect on the day it receives Royal Assent",
+          "Intended to raise public awareness of home and community care's role in health care",
+          "Act takes effect on the day it receives Royal Assent",
           "Short title is the Home and Community Care Awareness Week Act, 2026"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-23",
+        "derniereActivite": "2026-12-08",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.640Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
           "entree": 1498,
-          "sortie": 155
+          "sortie": 151
         }
       }
     },
@@ -11701,8 +11675,8 @@
     "158": {
       "fr": {
         "puces": [
-          "Le projet de loi modifie trois lois pour créer une nouvelle catégorie de coûts énergétiques facturés aux centres de traitement de données et pour renforcer l'encadrement de la sécurité des barrages et installations miniers.",
-          "Il prévoit aussi des changements aux règles de reconduction des baux miniers et aux pouvoirs d'inspection et d'exécution en matière minière."
+          "Le projet de loi modifie trois lois pour créer une nouvelle catégorie de coûts à facturer aux centres de traitement de données et pour moderniser les règles encadrant les mines, notamment la sécurité des barrages et installations de résidus miniers.",
+          "Il vise aussi à accélérer l'expansion de l'infrastructure énergétique et l'exploration minière, tout en renforçant les pouvoirs de conformité et d'exécution du ministère."
         ],
         "annexes": [
           {
@@ -11710,29 +11684,29 @@
             "titre": "Loi de 1998 sur l'électricité",
             "puces": [
               "Ajoute une définition de « centre de traitement de données » dans la loi.",
-              "Crée un nouveau pouvoir pour que la SIERE fixe une quote-part des coûts d'approvisionnement, de production et de stockage d'électricité découlant des centres de traitement de données.",
-              "Les distributeurs devront aussi fixer une quote-part semblable pour certains consommateurs désignés par règlement.",
-              "Prévoit des pouvoirs réglementaires pour préciser les méthodes de calcul de ces quotes-parts."
+              "Nouvel article 25.33.1 : la SIERE doit fixer une quote-part des coûts d'approvisionnement en électricité attribuable à un centre de traitement de données.",
+              "Les distributeurs devront aussi fixer une quote-part pour les consommateurs désignés par règlement liés à ces coûts.",
+              "Des pouvoirs réglementaires précisent les méthodes et facteurs de calcul de ces quotes-parts."
             ]
           },
           {
             "numero": 2,
             "titre": "Loi sur les mines",
             "puces": [
-              "Les demandes et reconductions de baux miniers devront inclure tous les documents et renseignements prescrits.",
-              "Certains baux miniers pourront être reconduits pour des termes de 21 ans au lieu de 10 ans.",
-              "Un nouveau régime de permis est créé pour les barrages miniers et installations de lixiviation en tas, avec pouvoirs du ministre de délivrer, modifier, suspendre ou révoquer les permis.",
-              "Nouvelles exigences de gestion de la sécurité des barrages de résidus miniers, nouveaux pouvoirs d'inspection, d'ordres de contravention et de recouvrement des coûts de remédiation, et nouveau devoir de prudence pour administrateurs et dirigeants."
+              "Les baux miniers reconductibles pourront l'être pour des termes de 21 ans au lieu de 10 ans, selon les critères existants.",
+              "Nouveau régime de permis obligatoire pour construire ou modifier un barrage minier ou une installation de lixiviation en tas, avec pouvoirs du ministre de suspendre ou révoquer les permis.",
+              "Nouvelles exigences de gestion de la sécurité des barrages et des installations de stockage de résidus, incluant inspections et préparation aux urgences.",
+              "Nouveaux pouvoirs d'inspection, d'ordres de contravention et de devoir de prudence pour les administrateurs et dirigeants afin d'assurer la conformité."
             ]
           },
           {
             "numero": 3,
             "titre": "Loi de 1998 sur la Commission de l'énergie de l'Ontario",
             "puces": [
-              "Nouveau pouvoir réglementaire pour fixer des taux, droits, cotisations ou surcotisations liés aux centres de traitement de données, notamment pour le transport d'électricité et l'infrastructure connexe.",
-              "Élargit les types de paiements que la SIERE peut être tenue de verser aux producteurs d'électricité.",
-              "Retire à la Commission le pouvoir de décider sans audience certaines requêtes d'autorisation de construction de lignes de transport lorsque la SIERE a conclu un contrat avec le requérant.",
-              "Corrige diverses mentions du ministère responsable de l'application de la loi."
+              "Nouvel article 78.0.1 permettant de fixer par règlement des taux et sommes à payer liés aux centres de traitement de données, notamment pour le transport d'électricité.",
+              "La SIERE pourra être tenue d'effectuer d'autres types de paiements aux producteurs, au-delà de la puissance fournie par les groupes électrogènes.",
+              "La Commission perd le pouvoir de trancher sans audience certaines demandes de construction de lignes de transport lorsque le requérant a un contrat avec la SIERE.",
+              "Corrections de mentions ministérielles liées à l'application de la loi."
             ]
           }
         ],
@@ -11740,47 +11714,46 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-30",
+        "derniereActivite": "2026-12-02",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.640Z",
+        "genereLe": "2026-12-23T20:12:54.938Z",
         "jetons": {
           "entree": 5490,
-          "sortie": 935
+          "sortie": 933
         }
       },
       "en": {
         "puces": [
-          "Creates rules and new charges so that data centres' electricity and grid infrastructure costs are assessed separately rather than borne by regular ratepayers.",
-          "Overhauls mining lease renewal rules and adds a major new permitting, safety and enforcement regime for mining dams and tailings storage facilities."
+          "Creates new rules so that data centres' electricity costs and infrastructure needs are charged to them directly, and overhauls mining rules around leases, dam/tailings safety, and enforcement."
         ],
         "annexes": [
           {
             "numero": 1,
             "titre": "Electricity Act, 1998",
             "puces": [
-              "Adds a definition of \"data centre\" to the Act.",
+              "Adds a legal definition of \"data centre\" to the Act.",
               "Lets the IESO assess market participants for electricity costs caused by specific data centres.",
-              "Requires distributors to similarly assess prescribed consumers for data-centre-related costs.",
-              "Adds regulation-making powers to set methods for calculating these new assessments."
+              "Requires distributors to similarly assess consumers for data-centre-related costs.",
+              "Adds regulation-making powers to set methods and rules for calculating these assessments."
             ]
           },
           {
             "numero": 2,
             "titre": "Mining Act",
             "puces": [
-              "Requires prescribed documents and information for mining lease applications and renewals.",
-              "Allows certain mining leases to be renewed for 21-year terms instead of 10.",
-              "Creates a new permitting regime for mining dams and heap leach facilities, with Minister's enforcement powers.",
-              "Establishes tailings storage facility safety requirements and new inspector and director enforcement powers."
+              "Requires applicants for mining leases or renewals to submit any prescribed documents and information.",
+              "Allows certain mining leases to be renewed for 21-year terms instead of 10 years.",
+              "Creates a new permit system for mining dams and heap leach facilities, with Minister's power to suspend or revoke permits.",
+              "Adds tailings storage facility safety requirements, inspector orders, contravention orders, and director/officer liability duties."
             ]
           },
           {
             "numero": 3,
             "titre": "Ontario Energy Board Act, 1998",
             "puces": [
-              "Adds new section 78.0.1 letting Cabinet set special rates and charges for data centres' electricity transmission use.",
-              "Expands IESO's authority to make payments to generators for additional generation facility matters.",
-              "Removes Board's ability to skip hearings for certain transmission line applications tied to IESO procurement contracts.",
+              "Adds new section 78.0.1 letting Cabinet set special rates and charges for data centres' transmission and infrastructure costs.",
+              "Expands IESO's required payments to generators and broadens definitions of \"generator\" and \"generation facility\".",
+              "Removes Board's ability to skip hearings on transmission line applications tied to IESO procurement contracts.",
               "Corrects references to the responsible Ministry throughout the Act."
             ]
           }
@@ -11789,12 +11762,12 @@
         "sansContenu": false,
         "tronque": false,
         "source": "note-explicative",
-        "derniereActivite": "2026-11-30",
+        "derniereActivite": "2026-12-02",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-12-01T00:31:38.640Z",
+        "genereLe": "2026-12-23T20:12:54.937Z",
         "jetons": {
           "entree": 3804,
-          "sortie": 640
+          "sortie": 583
         }
       }
     },
@@ -11915,6 +11888,611 @@
         "jetons": {
           "entree": 2788,
           "sortie": 314
+        }
+      }
+    },
+    "162": {
+      "fr": {
+        "puces": [
+          "Modifie la Loi sur l'assurance-santé pour les services reçus hors du Canada qui consistent surtout à administrer un médicament",
+          "Interdit d'exiger qu'un service identique soit déjà offert en Ontario pour refuser le remboursement",
+          "Interdit d'exiger que le médicament soit déjà financé par les fonds publics de l'Ontario dans des circonstances médicales semblables",
+          "Interdit d'exiger que le médicament soit autorisé au Canada ou temporairement indisponible en Ontario",
+          "Permet encore d'exiger des données cliniques démontrant l'efficacité du médicament",
+          "Permet d'exiger qu'un retard d'accès au médicament risque d'entraîner la mort ou des lésions graves irréversibles",
+          "S'applique aux demandes de paiement présentées le 1er janvier 2024 ou après cette date"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-01",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.938Z",
+        "jetons": {
+          "entree": 2472,
+          "sortie": 328
+        }
+      },
+      "en": {
+        "puces": [
+          "Amends the Health Insurance Act regarding coverage for drug treatments received outside Canada",
+          "Bans certain restrictions on insuring overseas treatments consisting mainly of drug administration",
+          "Ontario can no longer require the same treatment be available in Ontario to deny coverage",
+          "Cannot require the drug be publicly funded in Ontario or approved for use in Canada",
+          "Cannot require the drug be temporarily unavailable in Ontario to qualify for coverage",
+          "Still allows requiring clinical evidence of the drug's efficacy before approval",
+          "Still allows requiring travel abroad be necessary due to risk of death or irreversible tissue damage"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-01",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 1921,
+          "sortie": 277
+        }
+      }
+    },
+    "163": {
+      "fr": {
+        "puces": [
+          "Le projet de loi crée un nouveau Conseil de justice et modifie les règles de nomination et de gouvernance des tribunaux décisionnels de l'Ontario",
+          "Il met aussi en place des comités temporaires d'arbitres pour réduire l'arriéré de cas au Tribunal des droits de la personne et à la Commission de la location immobilière"
+        ],
+        "annexes": [
+          {
+            "numero": 1,
+            "titre": "Loi de 2009 sur la responsabilisation et la gouvernance des tribunaux décisionnels et les nominations à ces tribunaux",
+            "puces": [
+              "Le Conseil se voit attribuer plusieurs nouvelles fonctions en vertu de la Loi",
+              "Les nominations des membres non-présidents doivent suivre les recommandations d'un comité de sélection",
+              "Le Secrétariat des nominations doit dresser une liste publique des candidats, incluant leur comparution devant le Comité permanent des organismes gouvernementaux",
+              "Création d'un comité d'accès à la justice chargé de recommander au procureur général des mesures pour renforcer l'indépendance des tribunaux et l'accès à la justice"
+            ]
+          },
+          {
+            "numero": 2,
+            "titre": "Loi de 2026 sur la réduction des retards et de la partisanerie dans les tribunaux (nouvelle loi)",
+            "puces": [
+              "Création d'un Conseil de justice chargé de surveiller les tribunaux décisionnels, repérer les obstacles et conseiller l'Assemblée",
+              "Le procureur général doit aviser le Conseil par écrit au moins six mois à l'avance de tout changement législatif ou réglementaire touchant les tribunaux",
+              "Un plan de recrutement et un comité de sélection sont requis avant toute nomination, avec recommandations visant les candidats les mieux qualifiés et la diversité",
+              "Les postes des tribunaux sont réputés permanents et ne peuvent être déclarés superflus que selon des critères précis, après avis du Conseil"
+            ]
+          },
+          {
+            "numero": 3,
+            "titre": "Code des droits de la personne",
+            "puces": [
+              "Création d'un Comité de réduction de l'arriéré, soit des arbitres chargés de régler certains cas devant le Tribunal des droits de la personne de l'Ontario",
+              "Le Comité permanent des organismes gouvernementaux choisit les cas confiés à ce comité, qui est dissous une fois ceux-ci réglés"
+            ]
+          },
+          {
+            "numero": 4,
+            "titre": "Loi de 2006 sur la location à usage d'habitation",
+            "puces": [
+              "Création d'un Comité de réduction de l'arriéré, soit des arbitres chargés de régler certains cas devant la Commission de la location immobilière",
+              "Le Comité permanent des organismes gouvernementaux choisit les cas confiés à ce comité, qui est dissous une fois ceux-ci réglés"
+            ]
+          }
+        ],
+        "omnibus": 4,
+        "sansContenu": false,
+        "tronque": false,
+        "source": "note-explicative",
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.938Z",
+        "jetons": {
+          "entree": 4140,
+          "sortie": 993
+        }
+      },
+      "en": {
+        "puces": [
+          "Creates new oversight and appointment rules for adjudicative tribunals, including a new Council and Access to Justice Panel.",
+          "Sets up temporary Backlog Reduction Panels to resolve case backlogs at the Human Rights Tribunal and the Landlord and Tenant Board."
+        ],
+        "annexes": [
+          {
+            "numero": 1,
+            "titre": "Adjudicative Tribunals Accountability, Governance and Appointments Act, 2009",
+            "puces": [
+              "Assigns several duties under the Act to the new Council instead of other bodies.",
+              "Requires non-chair appointments to be made in concurrence with a selection committee's recommendation.",
+              "Requires a public list of tribunal appointees, including attendance before the Standing Committee on Government Agencies.",
+              "Creates an Access to Justice Panel to advise the Attorney General on tribunal independence and access to justice."
+            ]
+          },
+          {
+            "numero": 2,
+            "titre": "Fewer Backlogs and Less Partisan Tribunals Act, 2026",
+            "puces": [
+              "Establishes the Adjudicative Tribunal Justice Council, with members appointed by various specified groups.",
+              "Gives the Council duties to monitor tribunals, prepare recruitment plans, and help fill vacancies.",
+              "Requires selection committees to recommend the most qualified candidates reflecting the tribunal's community of users.",
+              "Sets rules on member terms, reappointments, and requires Ministers to meet criteria before declaring positions redundant."
+            ]
+          },
+          {
+            "numero": 3,
+            "titre": "Human Rights Code",
+            "puces": [
+              "Creates a Backlog Reduction Panel of adjudicators to resolve cases at the Human Rights Tribunal.",
+              "The Standing Committee on Government Agencies decides which cases go to the panel.",
+              "The panel dissolves once all referred cases are resolved."
+            ]
+          },
+          {
+            "numero": 4,
+            "titre": "Residential Tenancies Act, 2006",
+            "puces": [
+              "Creates a Backlog Reduction Panel of adjudicators to resolve cases at the Landlord and Tenant Board.",
+              "The Standing Committee on Government Agencies decides which cases go to the panel.",
+              "The panel dissolves once all referred cases are resolved."
+            ]
+          }
+        ],
+        "omnibus": 4,
+        "sansContenu": false,
+        "tronque": false,
+        "source": "note-explicative",
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.939Z",
+        "jetons": {
+          "entree": 3180,
+          "sortie": 750
+        }
+      }
+    },
+    "164": {
+      "fr": {
+        "puces": [
+          "Oblige l'installation d'un défibrillateur près de l'entrée principale de chaque école ontarienne dans les 12 mois suivant l'entrée en vigueur de la loi",
+          "Exige que l'emplacement du défibrillateur soit indiqué par des panneaux conformes aux règlements",
+          "Oblige la direction d'école à faire entretenir, inspecter et vérifier le défibrillateur chaque mois ou plus souvent",
+          "Permet au ministre de nommer des inspecteurs pouvant entrer dans les écoles sans mandat pour vérifier le respect de la loi",
+          "Donne aux inspecteurs le pouvoir d'examiner, copier ou saisir des documents et d'interroger des personnes",
+          "Exige l'enregistrement de chaque défibrillateur d'école dans les 30 jours suivant son installation auprès du registrateur désigné"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.938Z",
+        "jetons": {
+          "entree": 3207,
+          "sortie": 329
+        }
+      },
+      "en": {
+        "puces": [
+          "Requires a defibrillator installed near the main entrance of every Ontario school within 12 months of the Act taking effect",
+          "Defibrillator locations must be clearly marked with signs meeting regulatory standards",
+          "School principals must maintain defibrillators per manufacturer guidelines and inspect them at least monthly",
+          "Minister can appoint inspectors to enter schools without warrant to check compliance",
+          "Inspectors can examine, copy, or remove documents and question people during inspections",
+          "Schools must register installed defibrillators with the designated registrar within 30 days of installation"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.939Z",
+        "jetons": {
+          "entree": 2456,
+          "sortie": 217
+        }
+      }
+    },
+    "165": {
+      "en": {
+        "puces": [
+          "Creates the Affordable Solar Energy for All Act, 2026",
+          "Requires the Minister of Energy and Mines to act, including legislation if needed, to allow plug-in solar equipment use",
+          "Plug-in photovoltaic equipment is defined as movable solar generation gear plugged into a standard outlet",
+          "Such equipment must offset electricity use, switch off during outages, max 1,200 watts, and be safety certified",
+          "Minister must ensure no law or rule prevents consumers using or paying for this equipment",
+          "Minister must exclude this equipment from interconnection requirements",
+          "Consumers should use this equipment without extra fees, charges, requirements or installations"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.938Z",
+        "jetons": {
+          "entree": 1956,
+          "sortie": 250
+        }
+      },
+      "fr": {
+        "puces": [
+          "Crée la Loi de 2026 sur l'accès universel à une énergie solaire abordable en Ontario",
+          "Oblige le ministre de l'Énergie et des Mines à permettre l'usage de panneaux solaires enfichables chez les consommateurs",
+          "Vise les panneaux solaires mobiles branchés sur une prise standard, d'une puissance maximale de 1 200 watts",
+          "Interdit d'imposer des frais supplémentaires ou des exigences additionnelles pour utiliser cet équipement",
+          "Empêche les lois, règlements ou règles de logement d'interdire ou de facturer l'utilisation de ces panneaux",
+          "Exempte cet équipement des exigences habituelles d'interconnexion au réseau électrique",
+          "La loi entre en vigueur dès qu'elle reçoit la sanction royale"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 2560,
+          "sortie": 314
+        }
+      }
+    },
+    "166": {
+      "fr": {
+        "puces": [
+          "Crée un service de « point de contact unique » pour signaler un décès à plusieurs organismes gouvernementaux en une seule fois",
+          "Après un décès, le registraire général pourra proposer de transmettre les détails du certificat de décès à des institutions désignées par règlement",
+          "La proposition sera faite aux proches ou personnes qui répondent à des critères déterminés par règlement",
+          "Les renseignements ne seront divulgués que si la proposition est acceptée, selon la formule prévue par règlement",
+          "Le consentement à cette divulgation rend la transmission des renseignements personnels conforme à la loi sur l'accès à l'information",
+          "Le registraire général pourra fixer par règlement les institutions visées, les critères et la façon de donner son accord",
+          "La loi entrera en vigueur à une date fixée plus tard par décret"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.939Z",
+        "jetons": {
+          "entree": 2486,
+          "sortie": 310
+        }
+      },
+      "en": {
+        "puces": [
+          "Amends the Vital Statistics Act to create a single-point-of-contact death notification service",
+          "Lets the Registrar General offer to disclose a deceased person's death certificate details to prescribed institutions",
+          "Service only applies after a death occurs and after offering the service to eligible people",
+          "Disclosure requires consent from the person and must follow a prescribed form",
+          "Such disclosures count as compliant with privacy law under the Freedom of Information and Protection of Privacy Act",
+          "Gives the Registrar General power to make regulations on how the service works",
+          "Short title is the Tell Us Once Act (One-Window Reporting of Deaths, in Honour of Randy Watt), 2026"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-02",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 2018,
+          "sortie": 253
+        }
+      }
+    },
+    "167": {
+      "fr": {
+        "puces": [
+          "Crée la Loi Chris de 2026 pour encadrer les services de traitement en établissement liés à l'utilisation de substances, avec hébergement de nuit",
+          "Oblige tout fournisseur de ce type de services à détenir un permis délivré par un nouveau directeur provincial",
+          "Exige des contrats de service écrits détaillant coûts, services, plaintes et conditions avant de traiter un client",
+          "Impose le signalement des incidents critiques (blessures graves ou décès) au directeur dans les 48 heures",
+          "Exige des vérifications de casier judiciaire pour les employés en contact direct avec les clients",
+          "Prévoit des inspections, des pénalités administratives et des amendes pouvant atteindre 50 000 $ pour un particulier et 300 000 $ pour une personne morale",
+          "Entre en vigueur 12 mois après la sanction royale"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-03",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.938Z",
+        "jetons": {
+          "entree": 15035,
+          "sortie": 319
+        }
+      },
+      "en": {
+        "puces": [
+          "Creates Chris's Law requiring a licence to operate bed-based substance use treatment services, including withdrawal management",
+          "Appoints a Director of Bed-Based Substance Use Treatment to issue, amend, suspend or cancel licences",
+          "Requires written policies on consent, service contracts, incident prevention and treating clients with dignity",
+          "Mandates detailed service contracts covering costs, qualifications, complaint process and refund terms",
+          "Requires reporting critical incidents to the Director within 48 hours, with follow-up reports within 14 days",
+          "Gives inspectors power to enter premises, demand records and seek court injunctions for non-compliance",
+          "Sets fines up to $50,000 for individuals and $300,000 for corporations for offences under the Act"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-03",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 10743,
+          "sortie": 280
+        }
+      }
+    },
+    "168": {
+      "en": {
+        "puces": [
+          "Requires the Minister to act within 13 months to end postal code based auto insurance pricing in the Greater Toronto Area",
+          "Insurers must treat the whole GTA as a single rating area for auto insurance rates",
+          "Insurers would be barred from using a driver's home address to set premiums",
+          "Insurers could not refuse coverage based on where a driver lives within the GTA",
+          "Insurers must refund amounts charged in violation of these rules, and violations become offences",
+          "Total premiums charged to GTA drivers cannot rise solely because of these changes",
+          "Within 6 months, insurers must disclose to GTA policyholders renewing policies the factors used to set their premium"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-03",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.939Z",
+        "jetons": {
+          "entree": 2457,
+          "sortie": 247
+        }
+      },
+      "fr": {
+        "puces": [
+          "Oblige le ministre à agir, y compris par des lois, pour réformer les taux d'assurance-automobile dans le Grand Toronto d'ici 13 mois",
+          "Les assureurs devront regrouper les taux d'assurance-automobile du Grand Toronto en une seule zone de tarification",
+          "Les assureurs ne pourront plus utiliser l'adresse domiciliaire ou le code postal pour fixer les taux ou refuser une couverture",
+          "Les sommes perçues en contravention à ces règles devront être remboursées aux titulaires de police",
+          "Une contravention aux nouvelles règles constituera une infraction",
+          "La prime totale payée par les conducteurs du Grand Toronto ne doit pas augmenter uniquement à cause de ces changements",
+          "Dans les six mois, les assureurs devront divulguer aux titulaires de police les facteurs servant à fixer leurs primes au renouvellement"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-03",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 3262,
+          "sortie": 342
+        }
+      }
+    },
+    "169": {
+      "en": {
+        "puces": [
+          "Bans charging parking fees at hospitals and health care facilities for people attending them",
+          "Allows fees only for people who are not attending the hospital or health care facility",
+          "Restricts parking at these facilities to patients, visitors, employees, contractors, students and other attendees",
+          "Requires a set number or rate of parking spaces be reserved for employees and contractors",
+          "Sets a fine of up to $500 for violating the parking access rules",
+          "Requires facilities to notify parking operators within one month of ending existing parking agreements",
+          "Requires the Minister to create a parking strategy and validation system within six months, published online"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-07",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.939Z",
+        "jetons": {
+          "entree": 2716,
+          "sortie": 224
+        }
+      },
+      "fr": {
+        "puces": [
+          "Interdit d'exiger des frais de stationnement aux hôpitaux et établissements de soins de santé, sauf si la personne ne s'y rend pas",
+          "Réserve les places de stationnement aux patients, visiteurs, employés, entrepreneurs et étudiants qui se rendent sur place",
+          "Oblige à réserver un nombre ou taux de places prescrit pour les employés et entrepreneurs",
+          "Prévoit une amende maximale de 500 $ pour quiconque enfreint les règles d'accès au stationnement",
+          "Exige l'avis de résiliation aux exploitants d'installations de stationnement dans le mois suivant l'entrée en vigueur",
+          "Oblige le ministre à créer, dans les six mois, un système de validation et une stratégie en matière de stationnement",
+          "La stratégie doit inclure des plans pour gérer les pertes financières des hôpitaux et des exploitants"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-07",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 3741,
+          "sortie": 339
+        }
+      }
+    },
+    "170": {
+      "en": {
+        "puces": [
+          "Proclaims July as Automotive Heritage Month in Ontario each year",
+          "Recognizes contributions of the automotive industry and its workers to Ontario",
+          "Aims to honour design, craftsmanship and manufacturing history of the industry",
+          "Intended to engage autoworkers, collectors, car clubs and historians",
+          "Comes into force on the day it receives Royal Assent"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-08",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 1912,
+          "sortie": 156
+        }
+      },
+      "fr": {
+        "puces": [
+          "Proclame le mois de juillet de chaque année Mois du patrimoine automobile en Ontario",
+          "Souligne les contributions de l'industrie automobile et de ses travailleurs à l'histoire de la province",
+          "Vise à célébrer l'innovation, le savoir-faire et les collectionneurs, clubs et passionnés d'automobiles",
+          "La loi entre en vigueur dès qu'elle reçoit la sanction royale"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-08",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 2506,
+          "sortie": 180
+        }
+      }
+    },
+    "171": {
+      "en": {
+        "puces": [
+          "Creates a Northern Health Travel Grant Advisory Committee within 60 days of the Act coming into force",
+          "Committee members must be Northern Ontario residents with lived experience of long-distance medical travel",
+          "Minister must ensure diversity, including Indigenous, Francophone, rural and remote community representation",
+          "Committee advises on reimbursement rates, travel modes, pre-payment options and direct payments to providers",
+          "Committee evaluates the program using patient-centred outcomes and Ontario Health's Quintuple Aim framework",
+          "Committee must report recommendations to the Minister at least every four months",
+          "Minister must respond to the Committee within 90 days and inform the Legislature of actions taken"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-08",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 4488,
+          "sortie": 260
+        }
+      },
+      "fr": {
+        "puces": [
+          "Création d'un Comité consultatif des subventions aux résidents du Nord de l'Ontario pour frais de transport à des fins médicales, dans les 60 jours suivant l'entrée en vigueur",
+          "Le comité réunit des patients, anciens résidents, familles et soignants du Nord de l'Ontario ayant déjà voyagé pour des soins médicaux",
+          "Le ministre doit viser une composition reflétant la diversité géographique, culturelle et économique, incluant patients autochtones, francophones et ruraux",
+          "Le comité conseille le ministre sur les remboursements, l'hébergement, les paiements anticipés et le transport aérien pour raisons médicales",
+          "Le comité évalue le programme, propose des améliorations et consulte un large éventail d'organismes de santé et de communautés",
+          "Le comité doit remettre un rapport au ministre tous les quatre mois, et le ministre doit répondre dans les 90 jours suivants",
+          "Le ministre doit informer l'Assemblée législative des recommandations qu'il compte mettre en œuvre"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-08",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 6508,
+          "sortie": 392
+        }
+      }
+    },
+    "172": {
+      "en": {
+        "puces": [
+          "Amends the Taxation Act, 2007 to create a new physical activity tax credit",
+          "Lets Ontario residents claim a non-refundable credit for eligible fitness expenses",
+          "Covers registration fees for eligible physical activity programs or organization memberships",
+          "Also covers program costs like instruction, facility rental, uniforms or equipment",
+          "Credit equals 17.4 per cent of eligible expenses, up to $1,000 per year",
+          "Excludes costs like accommodation, travel, food, beverages from eligible expenses",
+          "Applies to taxation years ending after December 31, 2026, with Act in force January 1, 2028"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-08",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.939Z",
+        "jetons": {
+          "entree": 2314,
+          "sortie": 239
+        }
+      },
+      "fr": {
+        "puces": [
+          "Crée un crédit d'impôt non remboursable pour les dépenses liées aux activités physiques",
+          "Le crédit couvre les frais d'inscription à un programme d'activités physiques ou d'adhésion à une organisation admissible",
+          "Le crédit équivaut à 17,4 % des dépenses admissibles, jusqu'à concurrence de 1 000 $ par année",
+          "Les frais d'hébergement, de déplacement, de nourriture et de boissons ne sont pas admissibles",
+          "S'applique aux résidents de l'Ontario pour les années d'imposition se terminant après le 31 décembre 2026",
+          "La loi entre en vigueur le 1er janvier 2028"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-08",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 2945,
+          "sortie": 264
+        }
+      }
+    },
+    "173": {
+      "fr": {
+        "puces": [
+          "Proclame le 9 décembre de chaque année Journée de sensibilisation à la foresterie en Ontario",
+          "Vise à sensibiliser le public au rôle du secteur forestier dans l'économie, l'environnement et les collectivités",
+          "Cette date correspond à l'anniversaire de l'adoption de la Loi de 1994 sur la durabilité des forêts de la Couronne",
+          "La loi entre en vigueur dès qu'elle reçoit la sanction royale"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-09",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.939Z",
+        "jetons": {
+          "entree": 1869,
+          "sortie": 194
+        }
+      },
+      "en": {
+        "puces": [
+          "Proclaims December 9 each year as Forestry Awareness Day in Ontario",
+          "Date marks the anniversary of the Crown Forest Sustainability Act, 1994",
+          "Aims to promote public awareness of forestry's role in economy and environment",
+          "Act takes effect on the day it receives Royal Assent",
+          "Short title is the Forestry Awareness Day Act, 2026"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-09",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 1536,
+          "sortie": 159
+        }
+      }
+    },
+    "174": {
+      "fr": {
+        "puces": [
+          "Crée le poste d'intervenant en faveur des personnes âgées, un haut fonctionnaire indépendant de l'Assemblée législative",
+          "Son rôle est de défendre les intérêts des personnes âgées de 65 ans et plus et de leurs aidants naturels",
+          "Il surveille les services aux personnes âgées et conseille le ministre et les fournisseurs de services sur les défis systémiques",
+          "Il peut créer un conseil consultatif formé de personnes âgées et d'aidants naturels",
+          "Il peut exiger des renseignements des organismes qui financent ou fournissent des services aux personnes âgées",
+          "Il publie des rapports, dont un rapport annuel, pouvant contenir des recommandations",
+          "Interdit toute mesure de représailles contre une personne qui l'aide ou lui fournit des renseignements"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-10",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 5735,
+          "sortie": 314
+        }
+      },
+      "en": {
+        "puces": [
+          "Creates an independent Advocate for Older Adults as an officer of the Legislative Assembly",
+          "Advocate monitors services, analyzes policies, and advocates for people aged 65 and over and their caregivers",
+          "Advocate advises the Minister, officials and service providers on systemic challenges and solutions",
+          "Advocate can issue public reports and must publish an annual report laid before the Assembly",
+          "Advocate may set up an advisory council including older adults and caregivers, excluding service providers",
+          "Advocate can request information from service funders or providers, who must comply within reasonable time",
+          "Prohibits reprisals against anyone who assists or gives information to the Advocate"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-10",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.940Z",
+        "jetons": {
+          "entree": 4222,
+          "sortie": 245
         }
       }
     },
@@ -12136,22 +12714,21 @@
     "PR50": {
       "en": {
         "puces": [
-          "Revives Avant Assets Inc., a company dissolved voluntarily on March 22, 2024",
-          "Restores the corporation to its legal position as if it had never been dissolved",
-          "Company regains its property, rights, privileges and franchises from before dissolution",
-          "Company remains subject to all its previous liabilities, contracts, disabilities and debts",
-          "Revival respects any rights acquired by other people after the dissolution",
-          "Applicant Chun-Chih Lin was the sole director and sole shareholder of the company",
-          "Act takes effect on the day it receives Royal Assent"
+          "Revives the dissolved corporation Avant Assets Inc. under special legislation",
+          "The corporation was voluntarily dissolved on March 22, 2024 under the Business Corporations Act",
+          "Restores the company's property, rights, privileges and franchises as if never dissolved",
+          "The company also remains subject to its previous liabilities, contracts and debts",
+          "Revival respects any rights acquired by others after the dissolution date",
+          "The Act takes effect immediately upon receiving Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-05-27",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.947Z",
+        "genereLe": "2026-12-23T20:12:54.938Z",
         "jetons": {
-          "entree": 1569,
-          "sortie": 218
+          "entree": 2008,
+          "sortie": 192
         }
       }
     },
@@ -12200,21 +12777,22 @@
     "PR51": {
       "en": {
         "puces": [
-          "Revives the dissolved company 861282 Ontario Limited under special Ontario legislation",
-          "Company was voluntarily dissolved on June 25, 2024 under the Business Corporations Act",
-          "Applicant Tracy M. Schembri was a director, officer, and is estate trustee of the sole shareholder's estate",
-          "Revival aims to allow dealing with property held in the corporation's name at dissolution",
-          "Restores the corporation's legal position, property, rights, and liabilities as if never dissolved",
+          "Revives the dissolved corporation 861282 Ontario Limited by special legislation",
+          "Corporation was voluntarily dissolved under the Business Corporations Act on June 25, 2024",
+          "Applicant Tracy M. Schembri was a director, officer, and estate trustee connected to the corporation",
+          "Revival aims to allow dealing with property still held in the corporation's name",
+          "Corporation restored to its prior legal position, including property, rights, and liabilities as of dissolution date",
+          "Revival is subject to any rights acquired by others after the dissolution",
           "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-05-06",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.948Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 1631,
-          "sortie": 217
+          "entree": 2132,
+          "sortie": 233
         }
       }
     },
@@ -12244,42 +12822,42 @@
       "en": {
         "puces": [
           "Revives M E Investments Inc., a corporation dissolved on January 27, 2022",
-          "Applicant Rodney Lover was a director, shareholder and officer of the corporation",
-          "Revival requested to deal with property held in the corporation's name at dissolution",
-          "Corporation restored to its legal position as if it had never been dissolved",
-          "Restoration includes all property, rights, privileges and franchises, subject to existing liabilities and debts",
-          "Rights acquired by others after the dissolution remain protected"
+          "Restores the company's property, rights, privileges and franchises as if never dissolved",
+          "Company remains subject to its prior liabilities, contracts, disabilities and debts",
+          "Application made by Rodney Lover, a former director, shareholder and officer",
+          "Purpose is to let him deal with property held in the corporation's name",
+          "Revival respects any rights acquired by others after the dissolution",
+          "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-04-23",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.948Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
-          "entree": 1575,
-          "sortie": 194
+          "entree": 2020,
+          "sortie": 206
         }
       }
     },
     "PR53": {
       "en": {
         "puces": [
-          "Revives J.C.C. Corp., a company dissolved on May 8, 2015 for failing to file required corporate returns",
-          "Restores the corporation to its legal position as if it had never been dissolved",
-          "Company regains its property, rights, privileges and franchises from before dissolution",
-          "Company also becomes subject again to its former liabilities, contracts, debts and disabilities",
+          "Revives J.C.C. Corp., a company dissolved on May 8, 2015 for not filing required records",
+          "Restores the corporation's property, rights, privileges and franchises as if never dissolved",
+          "Also restores its liabilities, contracts, disabilities and debts from the dissolution date",
+          "Allows former director Catherine Varea to deal with outstanding tax matters for the company",
           "Revival does not affect rights acquired by others after the dissolution",
-          "Applicant Catherine Varea, a former director, sought revival to resolve outstanding tax matters",
-          "Act takes effect immediately upon receiving Royal Assent"
+          "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-06-02",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.948Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
-          "entree": 1568,
-          "sortie": 231
+          "entree": 2006,
+          "sortie": 199
         }
       }
     },
@@ -12350,22 +12928,21 @@
     "PR48": {
       "en": {
         "puces": [
-          "Revives CIJ Consulting Inc., a company dissolved on January 16, 2024",
-          "Application made by Renée Andrea Besson, executor of the estate of Cedric Ivan Jobe",
-          "Cedric Ivan Jobe was the sole shareholder of the corporation before dissolution",
-          "Revival aims to allow dealing with property still held in the corporation's name",
-          "Restores the corporation's property, rights, privileges and liabilities as if never dissolved",
-          "Any rights acquired by others after the dissolution remain protected",
-          "Act takes effect on the day it receives Royal Assent"
+          "Revives CIJ Consulting Inc., a corporation dissolved on January 16, 2024",
+          "Request made by Renée Andrea Besson, executor of the estate of former sole shareholder Cedric Ivan Jobe",
+          "Purpose is to allow dealing with property held in the corporation's name at dissolution",
+          "Restores the corporation's legal position, property, rights and liabilities as if never dissolved",
+          "Revival is subject to rights acquired by others after the dissolution",
+          "Act takes effect immediately upon receiving Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-05-27",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.949Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
-          "entree": 1610,
-          "sortie": 227
+          "entree": 2090,
+          "sortie": 211
         }
       }
     },
@@ -12499,21 +13076,22 @@
     "PR55": {
       "en": {
         "puces": [
-          "Revives London Hydro Holdings Inc., a company dissolved on February 1, 2002.",
-          "Restores the corporation's legal status as if it had never been dissolved.",
-          "Applicant Michael Schulthess represented the sole shareholder, the Corporation of the City of London.",
-          "Revival covers all property, rights, privileges, and liabilities as of the dissolution date.",
-          "Purpose is to let the corporation resume the business it conducted before dissolution.",
-          "Rights acquired by others after the dissolution remain protected."
+          "Revives London Hydro Holdings Inc., a corporation dissolved on February 1, 2002",
+          "Restores the company to its legal position as if it had never been dissolved",
+          "Keeps the company responsible for all its prior property, rights, privileges and franchises",
+          "Keeps the company subject to all its prior liabilities, contracts, disabilities and debts",
+          "Allows the company to resume the business it conducted before dissolution",
+          "Protects rights acquired by other people after the dissolution",
+          "Takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-06-01",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.950Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
-          "entree": 1611,
-          "sortie": 203
+          "entree": 2092,
+          "sortie": 207
         }
       }
     },
@@ -12758,21 +13336,20 @@
       "en": {
         "puces": [
           "Revives Ray Hunking Trucking Limited, a company dissolved on April 11, 2006",
-          "Applicant Metta Hunking was an officer and shareholder when the company was dissolved",
-          "Company is restored to its legal status as if it had never been dissolved",
-          "Revival lets the company deal with property still held in its name",
-          "Restoration includes its property, rights, privileges, and franchises, plus liabilities and debts",
-          "Rights acquired by others after the dissolution remain protected",
+          "The revival was requested by Metta Hunking, a former officer and shareholder",
+          "Purpose is to allow dealing with property still held in the corporation's name",
+          "Restores the corporation's property, rights, privileges and liabilities as if never dissolved",
+          "Revival is subject to any rights acquired by others after the dissolution",
           "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-06-02",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.967Z",
+        "genereLe": "2026-12-23T20:12:54.939Z",
         "jetons": {
-          "entree": 1594,
-          "sortie": 209
+          "entree": 2058,
+          "sortie": 190
         }
       }
     },
@@ -12799,21 +13376,21 @@
     "PR52": {
       "en": {
         "puces": [
-          "Revives Julian Pepper Capital Inc., a company dissolved on June 26, 2025",
-          "Restores the corporation to its legal status as if it had never been dissolved",
-          "Returns all its property, rights, privileges and franchises to the company",
-          "Reinstates the company's liabilities, contracts, disabilities and debts as of its dissolution date",
-          "Protects rights acquired by other people after the dissolution",
-          "Takes effect on the day it receives Royal Assent"
+          "Revives Julian Pepper Capital Inc., which was voluntarily dissolved on June 26, 2025",
+          "Applicant Justin Tuan Anh Nguyen was the corporation's sole director and shareholder",
+          "Restores the company's property, rights, privileges and franchises as if never dissolved",
+          "Company remains subject to its prior liabilities, contracts, disabilities and debts",
+          "Revival respects any rights acquired by others after the dissolution",
+          "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-05-05",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-09-24T23:25:24.967Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 1588,
-          "sortie": 184
+          "entree": 2046,
+          "sortie": 202
         }
       }
     },
@@ -13034,20 +13611,21 @@
       "en": {
         "puces": [
           "Revives Martin Farms Limited, a corporation dissolved on December 21, 2021",
-          "Allows the corporation to deal with property it held at the time of dissolution",
-          "Restores the company to its legal position, including property, rights and liabilities, as if never dissolved",
-          "Revival is subject to any rights acquired by others after the dissolution",
-          "Applies to a private special legislation request by Robert L. Martin, a former director",
-          "Takes effect on the day it receives Royal Assent"
+          "Application made by Robert L. Martin, a former director of the company",
+          "Purpose is to let the company deal with property held in its name at dissolution",
+          "Restores the corporation's property, rights, privileges and franchises as if never dissolved",
+          "Also restores its liabilities, contracts, disabilities and debts from the dissolution date",
+          "Revival does not affect rights acquired by others after the dissolution",
+          "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-03",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-11-16T21:39:57.603Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 1562,
-          "sortie": 187
+          "entree": 1994,
+          "sortie": 210
         }
       }
     },
@@ -13055,21 +13633,20 @@
       "en": {
         "puces": [
           "Revives Befana Investments Ltd., a corporation dissolved on May 14, 2024",
-          "Dissolution happened under the Business Corporations Act through articles of dissolution",
-          "Applicant Nicola Bavaro was a director when the corporation was dissolved",
-          "Revival aims to let him deal with real property held in the corporation's name",
-          "Corporation is restored to its legal position, including property, rights and liabilities, as if never dissolved",
-          "Restoration is subject to any rights acquired by others after the dissolution",
+          "Restores the corporation's property, rights, privileges and franchises as if never dissolved",
+          "Also restores its liabilities, contracts, disabilities and debts from the dissolution date",
+          "Revival is subject to any rights acquired by others after the dissolution",
+          "Allows former director Nicola Bavaro to deal with real property held in the corporation's name",
           "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-10-27",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-11-16T21:39:57.605Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 1572,
-          "sortie": 220
+          "entree": 2014,
+          "sortie": 197
         }
       }
     },
@@ -13077,42 +13654,42 @@
       "en": {
         "puces": [
           "Renames the Supply Chain Management Association Ontario as the National Institute of Supply Chain Leaders",
-          "Continues the organization as a corporation without share capital with existing board and officers staying in place",
-          "Grants qualifying members exclusive right to use designations NISCL, Certified Supply Chain Leader, NISCL-CSCL and CSCL",
-          "Lets the board set by-laws on membership, qualifications, fees, discipline, ethics and governance",
-          "Makes it an offence for non-members to use the protected designations or imply they are members",
-          "Allows the Superior Court to issue orders stopping unauthorized use of the designations",
-          "Repeals the Supply Chain Management Association Ontario Act, 2015"
+          "Repeals the Supply Chain Management Association Ontario Act, 2015 and replaces it with this new Act",
+          "Gives qualified members exclusive right to use designations NISCL, Certified Supply Chain Leader, NISCL-CSCL, or CSCL",
+          "Makes it an offence for non-members to use these designations or imply membership",
+          "Allows the Institute to seek a court order stopping unauthorized use of the designations",
+          "Lets members appeal refused membership, denied designations, or disciplinary sanctions to the Divisional Court",
+          "Requires surpluses to be used only for the Institute's objects, not distributed to members"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-11-02",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-11-16T21:39:57.606Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 6027,
-          "sortie": 265
+          "entree": 10924,
+          "sortie": 275
         }
       }
     },
     "PR58": {
       "en": {
         "puces": [
-          "Revives 5028833 Ontario Ltd., a company dissolved on August 29, 2024",
-          "Restores the corporation's legal status as if it had never been dissolved",
-          "Keeps all property, rights, privileges and liabilities as of the dissolution date",
-          "Allows the estate trustee to deal with unclaimed funds held in the company's name",
-          "Protects any rights acquired by other people after the dissolution",
-          "Takes effect on the day it receives Royal Assent"
+          "Revives the dissolved company 5028833 Ontario Ltd. under special legislation",
+          "Company was voluntarily dissolved under the Business Corporations Act on August 29, 2024",
+          "Application made by Kin Min Feng, estate trustee for the deceased sole director",
+          "Revival allows dealing with unclaimed funds held in the company's name at a financial institution",
+          "Company restored to its legal position, property, rights and liabilities as if never dissolved",
+          "Act takes effect on the day it receives Royal Assent"
         ],
         "sansContenu": false,
         "tronque": false,
-        "derniereActivite": "2026-10-27",
+        "derniereActivite": "2026-12-10",
         "modele": "claude-sonnet-5",
-        "genereLe": "2026-11-16T21:39:57.606Z",
+        "genereLe": "2026-12-23T20:12:54.940Z",
         "jetons": {
-          "entree": 1629,
-          "sortie": 184
+          "entree": 2128,
+          "sortie": 201
         }
       }
     },
@@ -13180,11 +13757,33 @@
           "sortie": 222
         }
       }
+    },
+    "PR62": {
+      "en": {
+        "puces": [
+          "Revives 2416493 Ontario Inc., a corporation dissolved on June 12, 2025",
+          "The corporation was dissolved voluntarily under the Business Corporations Act",
+          "Applicant Luc Imbeau was a director when the company was dissolved",
+          "Revival lets him deal with property still held in the corporation's name",
+          "Corporation is restored to its legal position, property, rights and liabilities as before dissolution",
+          "Any rights acquired by others after the dissolution are protected",
+          "Act takes effect on the day it receives Royal Assent"
+        ],
+        "sansContenu": false,
+        "tronque": false,
+        "derniereActivite": "2026-12-09",
+        "modele": "claude-sonnet-5",
+        "genereLe": "2026-12-23T20:12:54.938Z",
+        "jetons": {
+          "entree": 1579,
+          "sortie": 209
+        }
+      }
     }
   },
   "avertissementEn": "Written by AI from the official text published on ola.org, not from the law as amended since. Not an official document.",
   "avertissementFr": "Rédigé par une IA à partir du texte officiel publié sur ola.org, et non de la loi telle qu’amendée depuis. Ce n’est pas un document officiel.",
-  "maj": "2026-12-01T00:31:38.640Z",
-  "nombre": 220,
-  "coutCumule": 7.4606
+  "maj": "2026-12-23T20:12:54.942Z",
+  "nombre": 234,
+  "coutCumule": 8.0474
 }

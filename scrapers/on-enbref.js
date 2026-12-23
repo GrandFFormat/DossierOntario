@@ -151,6 +151,7 @@ async function main() {
   writeFileSync(FICHIER, JSON.stringify(faitsAvant, null, 0));
   const cout = (entree * 3 + sortie * 15) / 1e6;
   console.log(`\n${faits} phrases écrites${rates ? `, ${rates} sautées` : ''}, ${cout.toFixed(2)} $ US réellement dépensés.`);
+  if (rates) process.exitCode = 1; // les autres sont enregistrées ; l’alerte du robot le signale
 }
 
 function cleDepuisFichier() {

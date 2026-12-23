@@ -23,6 +23,7 @@
 //   node scrapers/resumes.js --dry-run          ce que ça coûterait, sans rien dépenser
 //   node scrapers/resumes.js --limit 10         un petit lot tout de suite (plein tarif)
 //   node scrapers/resumes.js --batch            tout ce qui manque, à moitié prix
+//   node scrapers/resumes.js --lot msgbatch_…   reprend un lot déjà payé, sans rien redemander
 //   node scrapers/resumes.js --langue en        une seule langue
 //   node scrapers/resumes.js --omnibus          relit tout, refait les lois omnibus annexe par annexe
 
@@ -274,15 +275,42 @@ const parametres = (item) => ({
   messages: [{ role: 'user', content: item.message }],
 });
 
+/**
+ * Le modèle rend parfois la liste des annexes en TEXTE (« [{…}],"apercu":[…]} ») au lieu d'une
+ * liste. Le 23 déc. 2026, deux réponses de ce genre sur 59 ont fait perdre tout le lot, déjà payé.
+ * Le contenu est complet : on le relit. S'il est illisible, seul ce résumé-là est écarté.
+ */
+function remettreEnListes(bloc) {
+  let b = bloc;
+  if (typeof b.annexes === 'string') {
+    for (const essai of [`{"annexes":${b.annexes}`, `{"annexes":${b.annexes}}`]) {
+      try { b = { ...b, ...JSON.parse(essai) }; break; } catch { /* l'autre forme */ }
+    }
+  }
+  for (const champ of ['annexes', 'apercu', 'puces']) {
+    if (b[champ] != null && !Array.isArray(b[champ])) throw new Error(`« ${champ} » n'est pas une liste`);
+  }
+  return b;
+}
+
+/** Range une réponse ; une réponse inutilisable est nommée et sautée, jamais fatale aux autres. */
+function ranger(cache, item, reponse) {
+  let motif = 'réponse vide';
+  try { if (rangerResume(cache, item, reponse, reponse.usage)) return true; } catch (err) { motif = err.message; }
+  console.warn(`  ${item.numero} (${item.langue}) : écarté — ${motif}`);
+  return false;
+}
+
 function rangerResume(cache, item, reponse, usage) {
-  const bloc = reponse?.content?.find((c) => c.type === 'tool_use')?.input ?? null;
-  if (!bloc) return false;
-  cache.resumes[item.numero] ??= {};
+  const brut = reponse?.content?.find((c) => c.type === 'tool_use')?.input ?? null;
+  if (!brut) return false;
+  const bloc = remettreEnListes(brut);
   if (item.omnibus) {
     const annexes = (bloc.annexes ?? [])
       .filter((a) => a?.puces?.length)
       .map((a) => ({ numero: a.numero, titre: a.titre, puces: a.puces.slice(0, MAX_PUCES_ANNEXE) }));
     if (!annexes.length) return false;
+    cache.resumes[item.numero] ??= {};
     cache.resumes[item.numero][item.langue] = {
       puces: (bloc.apercu ?? []).slice(0, 2),
       annexes,
@@ -297,6 +325,7 @@ function rangerResume(cache, item, reponse, usage) {
     };
     return true;
   }
+  cache.resumes[item.numero] ??= {};
   cache.resumes[item.numero][item.langue] = {
     puces: bloc.sansContenu ? [] : (bloc.puces ?? []).slice(0, MAX_PUCES),
     sansContenu: !!bloc.sansContenu,
@@ -318,7 +347,9 @@ async function main() {
 
   const langueDemandee = argument('langue');
   const langues = langueDemandee === 'en' || langueDemandee === 'fr' ? [langueDemandee] : ['en', 'fr'];
-  const batch = process.argv.includes('--batch');
+  const lotPaye = argument('lot');
+  if (lotPaye === true) throw new Error('--lot demande le numéro du lot (msgbatch_…).');
+  const batch = process.argv.includes('--batch') || !!lotPaye;
   const sec = process.argv.includes('--dry-run');
   const limite = Number(argument('limit', 0)) || Infinity;
 
@@ -360,12 +391,12 @@ async function main() {
   console.log(`${prets.length} texte(s) lus.`);
   if (!prets.length) return;
 
-  let jetonsEntree = 0, jetonsSortie = 0, ecrits = 0;
+  let jetonsEntree = 0, jetonsSortie = 0, ecrits = 0, perdus = 0;
 
   if (batch) {
     const requetes = prets.map((item) => ({ custom_id: `${item.numero}__${item.langue}`, params: parametres(item) }));
-    console.log(`Envoi d'un lot de ${requetes.length} demandes à l'API Batches…`);
-    const lot = await client.messages.batches.create({ requests: requetes });
+    console.log(lotPaye ? `Reprise du lot ${lotPaye}, déjà payé…` : `Envoi d'un lot de ${requetes.length} demandes à l'API Batches…`);
+    const lot = lotPaye ? await client.messages.batches.retrieve(lotPaye) : await client.messages.batches.create({ requests: requetes });
     console.log(`  lot ${lot.id} — on attend (ça peut prendre de quelques minutes à quelques heures).`);
     let etat = lot;
     while (etat.processing_status !== 'ended') {
@@ -378,18 +409,19 @@ async function main() {
     const parId = new Map(prets.map((x) => [`${x.numero}__${x.langue}`, x]));
     for await (const res of await client.messages.batches.results(lot.id)) {
       const item = parId.get(res.custom_id);
-      if (!item || res.result.type !== 'succeeded') { console.warn(`  ${res.custom_id} : ${res.result.type}`); continue; }
+      if (!item || res.result.type !== 'succeeded') { perdus++; console.warn(`  ${res.custom_id} : ${res.result.type}`); continue; }
       const m = res.result.message;
       jetonsEntree += m.usage.input_tokens; jetonsSortie += m.usage.output_tokens;
-      if (rangerResume(cache, item, m, m.usage)) ecrits++;
+      if (ranger(cache, item, m)) ecrits++; else perdus++;
     }
   } else {
     for (const [i, item] of prets.entries()) {
       try {
         const m = await client.messages.create(parametres(item));
         jetonsEntree += m.usage.input_tokens; jetonsSortie += m.usage.output_tokens;
-        if (rangerResume(cache, item, m, m.usage)) ecrits++;
+        if (ranger(cache, item, m)) ecrits++; else perdus++;
       } catch (err) {
+        perdus++;
         console.warn(`  ${item.numero} (${item.langue}) : ${err.message}`);
       }
       if ((i + 1) % 10 === 0) console.log(`  ${i + 1}/${prets.length}`);
@@ -413,6 +445,8 @@ async function main() {
       `${jetonsEntree.toLocaleString('fr-CA')} jetons d'entrée, ${jetonsSortie.toLocaleString('fr-CA')} de sortie ` +
       `→ ${cout.toFixed(2)} $ US cette fois, ${cache.coutCumule.toFixed(2)} $ en tout.`
   );
+  // Les bons résumés sont déjà enregistrés ici ; on échoue pour que l'alerte du robot le dise.
+  if (perdus) throw new Error(`${perdus} résumé(s) manqué(s), nommés plus haut. Les autres sont enregistrés.`);
 }
 
 main().catch((err) => {
