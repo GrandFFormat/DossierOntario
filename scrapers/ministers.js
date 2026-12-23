@@ -42,8 +42,23 @@ async function lireOntarioCa(url) {
   if (new URL(url).pathname.startsWith('/api/')) {
     throw new Error(`robots.txt de data.ontario.ca : « Disallow: /api/ » — ${url}`);
   }
-  const res = await fetch(url, { headers: { 'User-Agent': UA_ONTARIO } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} sur ${url}`);
+  // Trois essais sur une erreur de leur serveur (5xx) ou du réseau : le 21 déc. 2026, un seul 502
+  // a arrêté tout le robot. Une minute de patience entre deux, bien au-delà de leur délai de 10 s.
+  let res;
+  for (let essai = 1; ; essai++) {
+    let panne;
+    try {
+      res = await fetch(url, { headers: { 'User-Agent': UA_ONTARIO } });
+      if (res.ok) break;
+      panne = `HTTP ${res.status} sur ${url}`;
+    } catch (err) {
+      panne = `Échec réseau sur ${url} : ${err.message}`;
+    }
+    if (essai >= 3 || (res && res.status < 500)) throw new Error(panne);
+    console.warn(`  ${panne} — nouvel essai dans une minute`);
+    res = undefined;
+    await dormir(60000);
+  }
   const contenu = await res.text();
   await dormir(CRAWL_DELAY_MS);
   return contenu;

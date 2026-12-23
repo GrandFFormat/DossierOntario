@@ -42,37 +42,61 @@ jobs:
 
       - run: npm ci
 
+      # Une source en panne ne bloque plus les autres (23 déc. 2026). Le 21 décembre, un HTTP 502 de
+      # data.ontario.ca à la lecture des ministres a fait perdre tout le passage. Chaque lecteur
+      # n'écrit son fichier qu'à la toute fin : s'il échoue, les données d'avant restent en place.
+      # La dernière étape, après la publication, fait rougir le travail et nomme ce qui a manqué.
       - name: Lire la liste des projets de loi
+        id: bills
+        continue-on-error: true
         run: npm run scrape:bills
 
       - name: Lire les jours de séance
+        id: calendrier
+        continue-on-error: true
         run: npm run scrape:calendrier
 
       - name: Lire la fiche de chaque projet
+        id: bill-details
+        continue-on-error: true
         run: npm run scrape:bill-details
 
       - name: Lire les votes nominatifs
+        id: votes
+        continue-on-error: true
         run: npm run scrape:votes
 
       - name: Lire les votes dont l'Assemblée ne publie que le compte
+        id: votes-sans-noms
+        continue-on-error: true
         run: npm run scrape:votes-sans-noms
 
       - name: Lire les comités
+        id: comites
+        continue-on-error: true
         run: npm run scrape:comites
 
       # De quoi parle chaque séance de comité. Une transcription ne change plus : seules
       # les nouvelles sont lues.
       - name: Lire les sujets des séances de comité
+        id: seances
+        continue-on-error: true
         run: npm run scrape:seances
 
       # Les pétitions : l'index de la greffière (sur papier en Ontario, une seule page).
       - name: Lire les pétitions présentées
+        id: petitions
+        continue-on-error: true
         run: npm run scrape:petitions
 
       - name: Lire les député·e·s
+        id: members
+        continue-on-error: true
         run: npm run scrape:members
 
       - name: Lire le Conseil des ministres
+        id: ministers
+        continue-on-error: true
         run: npm run scrape:ministers
 
       # Le contrôle compare notre récolte aux procès-verbaux officiels. Un écart ne doit
@@ -124,3 +148,27 @@ jobs:
               git commit -m "Données de l'Assemblée au $(date -u +%Y-%m-%d)" && git push
             fi
           fi
+
+      # Le site est déjà publié ici. On échoue exprès pour que GitHub envoie son courriel.
+      - name: Signaler les sources en panne
+        env:
+          bills: ${{ steps.bills.outcome }}
+          calendrier: ${{ steps.calendrier.outcome }}
+          bill_details: ${{ steps.bill-details.outcome }}
+          votes: ${{ steps.votes.outcome }}
+          votes_sans_noms: ${{ steps.votes-sans-noms.outcome }}
+          comites: ${{ steps.comites.outcome }}
+          seances: ${{ steps.seances.outcome }}
+          petitions: ${{ steps.petitions.outcome }}
+          members: ${{ steps.members.outcome }}
+          ministers: ${{ steps.ministers.outcome }}
+        run: |
+          manque=''
+          for source in bills calendrier bill_details votes votes_sans_noms comites seances petitions members ministers; do
+            if [ "${!source}" = 'failure' ]; then manque="$manque $source"; fi
+          done
+          if [ -n "$manque" ]; then
+            echo "::error::Le reste est publié, mais ces lectures ont échoué (anciennes données gardées) :$manque"
+            exit 1
+          fi
+          echo 'Toutes les sources ont répondu.'
