@@ -1411,6 +1411,14 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
 /* En thème sombre, --gold reste le même rouge qu’en clair (choix de la charte) : sur fond noir
    il tombe à 2,4 contre 1. L’étiquette prend donc un rouge pâle, bien lisible (23 déc. 2026). */
 :root[data-theme="dark"] .enbref-tag{color:#f9817f;}
+/* Les petits titres rouges prennent le même rouge pâle, pour la même raison (23 déc. 2026).
+   Dans les comités, seul celui dont la teinte est le rouge est touché : les autres gardent la leur. */
+:root[data-theme="dark"] :is(.sur-titre, .date-neuf, .carte-projet .sous-titre, .carte-projet .projet-detail > summary,
+  .teinte-comite-0 .comite-soustitre, .teinte-comite-0 .comite-pli > summary){color:#f9817f;}
+:root[data-theme="dark"] :is(.carte-projet .projet-detail, .comite-pli) > summary::before{color:#f9817f;}
+/* Les liens rouges et la fonction sous le nom des ministres aussi. */
+:root[data-theme="dark"] :is(.lien-source, .lien-rouge, .depute-courriel, .depute-role, .carte-elu .role, .fil a, .pied-col a,
+  .regles-suite a, .avis-reprise a, .bandeau-archive a, .archive-carte .lien-source, .pieces-ottawa a, .lien-mini, .eb-votes-plus, .eb-tout){color:#f9817f;}
 .carte-titre.carte-enbref{font-size:19px; line-height:1.3;}
 .defi-carte-titre.defi-enbref{font-size:17px; line-height:1.32;}
 /* Sur la carte des projets défiés, la place manque : le titre officiel tient en deux lignes. */
