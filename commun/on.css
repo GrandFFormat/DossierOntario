@@ -1411,22 +1411,17 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
 :root[data-theme="dark"] .enbref-tag{color:var(--ink);}
 .carte-titre.carte-enbref{font-size:19px; line-height:1.3;}
 .defi-carte-titre.defi-enbref{font-size:17px; line-height:1.32;}
-.titre-officiel-court{
-  margin:4px 0 0; font-size:12.5px; line-height:1.35; font-weight:400; color:var(--slate);
-}
-.titre-officiel-court b{
-  font-family:'Archivo Narrow',sans-serif; font-weight:700; text-transform:uppercase;
-  font-size:.92em; letter-spacing:.03em; color:var(--slate);
-}
 /* Sur la carte des projets défiés, la place manque : le titre officiel tient en deux lignes. */
-.defi-carte .titre-officiel-court{
+.defi-carte .sur-titre-officiel{
+  margin-bottom:4px;
   display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
 }
-/* Dans la liste de l’accueil, la phrase suit le numéro sur la même ligne : pas de titre dessous,
-   pas de retrait à corriger. */
+/* Dans la liste de l’accueil, le titre officiel prend sa ligne au-dessus de la phrase. */
+.titres-recents .sur-titre-officiel{display:block; margin-bottom:2px; font-size:12.5px;}
 @media (max-width:560px){
   .carte-titre.carte-enbref{font-size:17px;}
-  .titre-officiel-court{
-    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
-  }
 }
+
+/* « Bill 60 — titre officiel » en petit, la phrase claire tout de suite dessous. */
+.sur-titre-officiel{margin:0; font-size:13.5px; line-height:1.35; font-weight:400; letter-spacing:0; text-transform:none; color:var(--slate);}
+.sur-titre-officiel b{font-weight:800; color:var(--ink);}

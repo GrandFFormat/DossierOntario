@@ -691,14 +691,11 @@
   // titre officiel partout où un projet paraît. Un projet sans phrase, faute de résumé, garde
   // son titre. L’étiquette se décide projet par projet : seuls 174 titres français sont officiels.
   const enBrefDe = (p) => (p && p.enBref ? selonLangue(p.enBref.en, p.enBref.fr) : null);
-  const titreOfficielDe = (p) => ({
-    etiquette: mot(langue === 'fr' && !p.titreFr ? 'projet.titreOfficielEn' : 'projet.titreOfficiel'),
-    titre: selonLangue(p.titreEn, p.titreFr),
-  });
-  const sousTitreOfficiel = (p, balise = 'p') => {
-    const { etiquette, titre } = titreOfficielDe(p);
-    return `<${balise} class="titre-officiel-court"><b>${echapper(etiquette)}</b> ${echapper(titre)}</${balise}>`;
-  };
+  const titreOfficiel = (p) => echapper(selonLangue(p.titreEn, p.titreFr))
+    + (langue === 'fr' && !p.titreFr ? ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>' : '');
+  // « Bill 60 — titre officiel » en petit, au-dessus de la phrase claire.
+  const surTitreOfficiel = (p, balise = 'p') =>
+    `<${balise} class="sur-titre-officiel"><b>${mot('defis.numero', echapper(p.numero))}</b> — ${titreOfficiel(p)}</${balise}>`;
 
   const date = (iso) => {
     if (!iso) return null;
@@ -1216,7 +1213,7 @@
         .sort((a, b) => (b.derniereActivite ?? '').localeCompare(a.derniereActivite ?? ''))
         .slice(0, 4)
         // Martin, 16 nov. 2026 : les titres seulement ; la carte complète est sur la page des projets.
-        .map((p) => `<li><a href="/bill/${encodeURIComponent(String(p.numero).toLowerCase())}"><b>${mot('defis.numero', p.numero)}</b> — ${(() => { const c = enBrefDe(p); return c ? `<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}` : echapper(selonLangue(p.titreEn ?? p.titre, p.titreFr ?? p.titre)); })()}</a>${p.derniereActivite ? ` <span class="legende">· ${date(p.derniereActivite)}</span>` : ''}</li>`)
+        .map((p) => `<li><a href="/bill/${encodeURIComponent(String(p.numero).toLowerCase())}">${(() => { const c = enBrefDe(p); return c ? `${surTitreOfficiel(p, 'span')}<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}` : `<b>${mot('defis.numero', p.numero)}</b> — ${echapper(selonLangue(p.titreEn ?? p.titre, p.titreFr ?? p.titre))}`; })()}</a>${p.derniereActivite ? ` <span class="legende">· ${date(p.derniereActivite)}</span>` : ''}</li>`)
         .join('');
     };
     dessiner();
@@ -1279,8 +1276,8 @@
               ${(() => {
                 const c = enBrefDe(p);
                 if (!c) return `<h3 class="defi-carte-titre">${echapper(selonLangue(p.titreEn, p.titreFr))}</h3>`;
-                return `<h3 class="defi-carte-titre defi-enbref"><span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}</h3>`
-                  + sousTitreOfficiel(p, 'div');
+                return `<div class="sur-titre-officiel">${titreOfficiel(p)}</div>`
+                  + `<h3 class="defi-carte-titre defi-enbref"><span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}</h3>`;
               })()}
               <p class="defi-etape">${echapper(etape)}</p>
               ${
@@ -1329,7 +1326,7 @@
   // ---------------------------------------------------------------- la carte d'un projet
   // Partagée par la page des projets et l'accueil (« Recently active bills ») : une seule carte,
   // pas deux copies qui divergent.
-  function carteProjet(p, recent = false) {
+  function carteProjet(p, recent = false, surPage = false) {
     const court = enBrefDe(p);
     const titre = court || selonLangue(p.titreEn, p.titreFr);
     // Sur la pastille, du langage clair (la charte l'exige) ; l'état officiel, mot
@@ -1367,8 +1364,8 @@
       <div class="projet-tete">
         <a class="numero" href="${echapper(lienProjet(p))}" title="${mot('projet.lienPage')}">${echapper(p.numero)}</a>
         <div class="projet-tete-texte">
+          ${court ? surTitreOfficiel(p, surPage ? 'h1' : 'p') : ''}
           <h3 class="carte-titre${court ? ' carte-enbref' : ''}"><a class="lien-titre" href="${echapper(lienProjet(p))}">${court ? `<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>` : ''}${echapper(titre)}</a></h3>
-          ${court ? sousTitreOfficiel(p) : ''}
           <p class="legende">${mot('projet.parraine')} ${echapper(p.parrains.join(', '))}${
             // En mode « activité récente », la date est ce qu'on vient voir : elle monte dans
             // la tête de la carte au lieu d'attendre qu'on l'ouvre.
@@ -1866,7 +1863,7 @@
     const titre = document.querySelector('[data-i18n-numero]');
     if (titre) titre.textContent = mot('defis.numero', p.numero);
     const dessiner = () => {
-      cible.innerHTML = `<div class="liste-projets">${carteProjet(p, true)}</div>`;
+      cible.innerHTML = `<div class="liste-projets">${carteProjet(p, true, true)}</div>`;
       const d = cible.querySelector('.projet-detail');
       if (d) d.open = true;
     };

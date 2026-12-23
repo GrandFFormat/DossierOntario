@@ -609,8 +609,7 @@ for (const p of projetsSite) {
   const titre = `Bill ${p.numero} — ${p.titreEn}`;
   const description = (puces[0] ?? `${p.titreEn}: sponsor, stage reached and recorded votes, from the Legislative Assembly of Ontario.`).slice(0, 300);
   const contenu = `  <p class="fil"><a href="/bills" data-i18n="projet.retour">← All bills</a></p>
-  <h1 class="titre-vue titre-projet"><span data-i18n-numero="${echapperHtml(p.numero)}">Bill ${echapperHtml(p.numero)}</span></h1>
-  <section data-vue="projet" data-numero="${echapperHtml(p.numero)}">
+${enbref[p.numero]?.en ? '' : `  <h1 class="titre-vue titre-projet"><span data-i18n-numero="${echapperHtml(p.numero)}">Bill ${echapperHtml(p.numero)}</span></h1>\n`}  <section data-vue="projet" data-numero="${echapperHtml(p.numero)}">
     <article class="carte carte-projet">
       ${(() => {
         // « En bref » dans le HTML SERVI (19 déc. 2026) : commun/on.js dessine déjà la phrase
@@ -618,8 +617,8 @@ for (const p of projetsSite) {
         // portait le titre officiel seul. Ces pages sont en anglais, comme les autres prérendues.
         const court = enbref[p.numero] && enbref[p.numero].en;
         if (!court) return `<h2 class="carte-titre">${echapperHtml(p.titreEn)}</h2>`;
-        return `<h2 class="carte-titre carte-enbref"><span class="enbref-tag">In short · </span>${echapperHtml(court)}</h2>`
-          + `<p class="titre-officiel-court"><b>Official title:</b> ${echapperHtml(p.titreEn)}</p>`;
+        return `<h1 class="sur-titre-officiel"><b>Bill ${echapperHtml(p.numero)}</b> — ${echapperHtml(p.titreEn)}</h1>`
+          + `<h2 class="carte-titre carte-enbref"><span class="enbref-tag">In short · </span>${echapperHtml(court)}</h2>`;
       })()}
       <p class="legende">Sponsored by ${echapperHtml(p.parrains.join(', '))}${p.statutEn ? ` · ${echapperHtml(p.statutEn)}` : ''}</p>
       ${puces.length ? `<ul class="resume">${puces.map((x) => `<li>${echapperHtml(x)}</li>`).join('')}</ul>` : ''}
