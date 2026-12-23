@@ -2,11 +2,11 @@
   "source": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/",
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-15T14:08:48.161Z",
+  "lus": "2026-12-23T18:39:14.751Z",
   "nombreJours": 105,
   "premiereSeance": "2025-04-14",
   "derniereSeance": "2026-12-10",
   "prochaineSeance": "2027-03-30",
-  "enRelache": false,
-  "joursDepuisDerniereSeance": 5
+  "enRelache": true,
+  "joursDepuisDerniereSeance": 13
 }

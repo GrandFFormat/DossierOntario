@@ -6,7 +6,7 @@
   },
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-15T15:06:33.601Z",
+  "lus": "2026-12-23T18:55:47.908Z",
   "totalSieges": 124,
   "etatPartis": [
     {
@@ -3825,7 +3825,7 @@
         },
         {
           "type": "Constituency office",
-          "adresse": "Suite 105B, 345 8th Street E",
+          "adresse": "Suite 201, 345 8th Street E",
           "ville": "Owen Sound",
           "codePostal": "N4K 1L3",
           "telephone": "519-371-2421",

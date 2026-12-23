@@ -2,7 +2,7 @@
   "source": "https://www.ola.org/en/legislative-business/committees",
   "legislature": 44,
   "session": 1,
-  "lus": "2026-12-15T15:05:57.148Z",
+  "lus": "2026-12-23T18:55:40.167Z",
   "nombre": 8,
   "comites": [
     {
@@ -71,6 +71,16 @@
         }
       ],
       "transcriptions": [
+        {
+          "date": "2026-12-17",
+          "libelle": "Committee Transcript 2026-Dec-17",
+          "url": "https://www.ola.org/en/legislative-business/committees/finance-economic-affairs/parliament-44/transcripts/committee-transcript-2026-dec-17"
+        },
+        {
+          "date": "2026-12-16",
+          "libelle": "Committee Transcript 2026-Dec-16",
+          "url": "https://www.ola.org/en/legislative-business/committees/finance-economic-affairs/parliament-44/transcripts/committee-transcript-2026-dec-16"
+        },
         {
           "date": "2026-12-01",
           "libelle": "Committee Transcript 2026-Dec-01",
