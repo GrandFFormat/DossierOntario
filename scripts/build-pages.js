@@ -647,6 +647,48 @@ for (const page of PAGES_PROJETS) {
 }
 console.log(`${PAGES_PROJETS.length} pages de projets de loi dans bill/`);
 
+// Les mêmes pages en français, dans fr/bill/ (Martin, 23 déc. 2026) : Facebook, LinkedIn et les
+// messageries lisent l'aperçu sans exécuter on.js, et une adresse n'a qu'un aperçu. Elles ne servent
+// qu'au partage : hors du plan du site, adresse canonique sur /bill/… ; à l'ouverture, le petit
+// script met le site en français et remet l'adresse habituelle.
+const resumesFr = existsSync('data/site/resumes-fr.json') ? JSON.parse(readFileSync('data/site/resumes-fr.json', 'utf8')) : {};
+mkdirSync('fr/bill', { recursive: true });
+for (const vieux of readdirSync('fr/bill')) if (vieux.endsWith('.html')) unlinkSync(`fr/bill/${vieux}`);
+for (const p of projetsSite) {
+  const s = slug(p.numero);
+  const titreFr = p.titreFr || p.titreEn;
+  const phrase = enbref[p.numero]?.fr;
+  const r = resumesFr[p.numero];
+  const puces = r ? [...(r.p ?? []), ...(r.a ?? []).flatMap((a) => a.p)].slice(0, 8) : [];
+  const titre = echapperHtml(`Projet de loi ${p.numero} — ${titreFr} — DossierOntario`);
+  const apercu = echapperHtml((phrase ? `En bref : ${phrase}` : puces[0] ?? `${titreFr} : parrainage, étape atteinte et votes nominatifs, à l’Assemblée législative de l’Ontario.`).slice(0, 300));
+  const contenu = `<section data-vue="projet" data-numero="${echapperHtml(p.numero)}">
+    <article class="carte carte-projet">
+      <h1 class="sur-titre-officiel"><b>Projet ${echapperHtml(p.numero)}</b> — ${echapperHtml(titreFr)}</h1>
+      ${phrase ? `<h2 class="carte-titre carte-enbref"><span class="enbref-tag">En bref · </span>${echapperHtml(phrase)}</h2>` : ''}
+      ${puces.length ? `<ul class="resume">${puces.map((x) => `<li>${echapperHtml(x)}</li>`).join('')}</ul>` : ''}
+    </article>
+  </section>`;
+  const echange = (html, motif, neuf) => {
+    if (!motif.test(html)) throw new Error(`fr/bill/${s} : ${motif} introuvable dans la page anglaise`);
+    return html.replace(motif, () => neuf);
+  };
+  let html = readFileSync(`bill/${s}.html`, 'utf8');
+  html = echange(html, /<html lang="en"/, '<html lang="fr"');
+  html = echange(html, /<meta charset="utf-8">/, `<meta charset="utf-8">\n<script>try{localStorage.setItem('dossier:langue','fr')}catch(e){}history.replaceState(null,'','/bill/${encodeURIComponent(s)}'+location.search+location.hash);</script>`);
+  html = echange(html, /<title>[^<]*<\/title>/, `<title>${titre}</title>`);
+  html = echange(html, /<meta name="description" content="[^"]*">/, `<meta name="description" content="${apercu}">`);
+  html = echange(html, /<link rel="alternate" hreflang="en"[^>]*>\r?\n/, '');
+  html = echange(html, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${titre}">`);
+  html = echange(html, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${apercu}">`);
+  html = echange(html, /<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="https://dossierontario.ca/fr/bill/${encodeURIComponent(s)}">`);
+  html = echange(html, /<meta property="og:image:alt" content="[^"]*">/, '<meta property="og:image:alt" content="DossierOntario — ce que fait l’Assemblée législative de l’Ontario">');
+  html = echange(html, /<meta property="og:locale" content="en_CA">/, '<meta property="og:locale" content="fr_CA">');
+  html = echange(html, /<section data-vue="projet"[\s\S]*?<\/section>/, contenu);
+  writeFileSync(`fr/bill/${s}.html`, html);
+}
+console.log(`${projetsSite.length} pages françaises de partage dans fr/bill/`);
+
 // ---------------------------------------------------------------- une fiche par député·e
 // /minister/<id>, /leader/<id> et /mpp/<id> (19 nov. 2026) : même gabarit que la fiche de ministre de
 // DossierQuébec (scripts/build-minister-pages.js là-bas) : bandeau avec photo et réseaux, étiquette

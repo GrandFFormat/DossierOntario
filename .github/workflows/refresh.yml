@@ -107,7 +107,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add -A data *.html bill sitemap.xml llms.txt
+          git add -A data *.html bill fr sitemap.xml llms.txt
           if git diff --staged --quiet; then
             echo 'Rien de neuf du côté de l’Assemblée.'
           else
@@ -120,7 +120,7 @@ jobs:
               git fetch origin master && git reset --hard origin/master
               cp -r /tmp/data-robot/. data/
               npm run build
-              git add -A data *.html bill sitemap.xml llms.txt
+              git add -A data *.html bill fr sitemap.xml llms.txt
               git commit -m "Données de l'Assemblée au $(date -u +%Y-%m-%d)" && git push
             fi
           fi

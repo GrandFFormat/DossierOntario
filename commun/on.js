@@ -1016,7 +1016,8 @@
     return complet.length <= place ? complet : `${mot('partage.numero', numero)} — ${phrase}`;
   }
   function partager(numero, titre, ou, bouton, p) {
-    const url = `https://dossierontario.ca/bill/${encodeURIComponent(String(numero).toLowerCase())}`;
+    // En français, l'adresse /fr/bill/… : son aperçu est en français (build-pages.js).
+    const url = `https://dossierontario.ca/${langue === 'fr' ? 'fr/' : ''}bill/${encodeURIComponent(String(numero).toLowerCase())}`;
     const texte = textePartage(numero, titre, p, ou, url);
     if (ou === 'x') {
       window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(texte)}&url=${encodeURIComponent(url)}`, '_blank', 'noopener,width=600,height=520');
