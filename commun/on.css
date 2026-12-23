@@ -1406,9 +1406,8 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
   text-transform:uppercase; letter-spacing:.06em; color:var(--gold);
 }
 /* En thème sombre, --gold reste le même rouge qu’en clair (choix de la charte) : sur fond noir
-   il tombe à 2,4 contre 1, sous le seuil de 3 pour 1. L’étiquette passe donc à la couleur du
-   texte, et reste distincte par sa graisse, ses majuscules et sa taille. */
-:root[data-theme="dark"] .enbref-tag{color:var(--ink);}
+   il tombe à 2,4 contre 1. L’étiquette prend donc un rouge pâle, bien lisible (23 déc. 2026). */
+:root[data-theme="dark"] .enbref-tag{color:#f9817f;}
 .carte-titre.carte-enbref{font-size:19px; line-height:1.3;}
 .defi-carte-titre.defi-enbref{font-size:17px; line-height:1.32;}
 /* Sur la carte des projets défiés, la place manque : le titre officiel tient en deux lignes. */
