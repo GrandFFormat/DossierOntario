@@ -625,11 +625,14 @@ ${enbref[p.numero]?.en ? '' : `  <h1 class="titre-vue titre-projet"><span data-i
       <a class="bouton-source" href="${echapperHtml(p.url)}">Read the bill on ola.org →</a>
     </article>
   </section>`;
-  PAGES_PROJETS.push({ fichier, vue: 'projet', donnees: 'bills', titre, description, contenu, actif: 'projets' });
+  // L'aperçu du lien partagé montre la phrase claire, avec son étiquette (23 déc. 2026).
+  const apercuPartage = enbref[p.numero]?.en ? `In short: ${enbref[p.numero].en}` : description;
+  PAGES_PROJETS.push({ fichier, vue: 'projet', donnees: 'bills', titre, description, apercuPartage, contenu, actif: 'projets' });
 }
 for (const page of PAGES_PROJETS) {
   let html = modele
     .replace(/\{\{TITRE\}\}/g, () => echapperHtml(page.titre))
+    .replace('<meta property="og:description" content="{{DESCRIPTION}}">', () => `<meta property="og:description" content="${echapperHtml(page.apercuPartage)}">`)
     .replace(/\{\{DESCRIPTION\}\}/g, () => echapperHtml(page.description))
     .replace(/\{\{FICHIER\}\}/g, adressePropre(page.fichier))
     .replace(/\{\{VUE\}\}/g, page.vue)

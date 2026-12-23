@@ -293,7 +293,7 @@
       'defi.lienEnvoye': 'Link sent — check your inbox (and your spam folder).',
       'defi.erreurLien': 'The link could not be sent. Check the address and try again.',
       'partage.titre': 'Share:', 'partage.copier': 'Copy the link', 'partage.sur': (r) => `Share on ${r}`,
-      'partage.texte': (num, titre) => `Bill ${num} — ${titre}`,
+      'partage.texte': (num, titre) => `Bill ${num} — ${titre}`, 'partage.numero': (num) => `Bill ${num}`,
       'projets.compte': (n) => `${n} bill${n > 1 ? 's' : ''}`,
       'etape.1': '1st reading', 'etape.2': '2nd reading', 'etape.3': 'Committee',
       'etape.4': '3rd reading', 'etape.5': 'Royal assent',
@@ -614,7 +614,7 @@
       'defi.lienEnvoye': 'Lien envoyé — vérifiez votre boîte de réception (et les indésirables).',
       'defi.erreurLien': 'Le lien n’a pas pu être envoyé. Vérifiez l’adresse et réessayez.',
       'partage.titre': 'Partager :', 'partage.copier': 'Copier le lien', 'partage.sur': (r) => `Partager sur ${r}`,
-      'partage.texte': (num, titre) => `Projet de loi ${num} — ${titre}`,
+      'partage.texte': (num, titre) => `Projet de loi ${num} — ${titre}`, 'partage.numero': (num) => `Projet de loi ${num}`,
       'projets.compte': (n) => `${n} projet${n > 1 ? 's' : ''} de loi`,
       'etape.1': '1re lecture', 'etape.2': '2e lecture', 'etape.3': 'Comité',
       'etape.4': '3e lecture', 'etape.5': 'Sanction royale',
@@ -1004,9 +1004,20 @@
     ).join('') + `<button class="bouton-partage" type="button" data-partage="copie" aria-label="${mot('partage.copier')}" title="${mot('partage.copier')}">⧉</button>`;
 
   // Partager un projet : un lien vers SA page (/bill/9).
-  function partager(numero, titre, ou, bouton) {
+  // Le « En bref » voyage avec le lien (Martin, 23 déc. 2026). Certains réseaux coupent ou refusent
+  // un texte trop long : le titre officiel saute alors, le numéro et la phrase claire restent.
+  function textePartage(numero, titre, p, ou, url) {
+    const court = enBrefDe(p);
+    if (!court) return mot('partage.texte', numero, titre);
+    const phrase = `${mot('projet.enBref')}${langue === 'fr' ? ' :' : ':'} ${court}`;
+    const complet = `${mot('partage.texte', numero, titre)}${ou === 'reddit' ? ' · ' : '\n'}${phrase}`;
+    // X compte tout lien pour 23 signes, plus l'espace ; Bluesky compte l'adresse au complet.
+    const place = { x: 280 - 24, bsky: 300 - url.length - 1, reddit: 300 }[ou] ?? Infinity;
+    return complet.length <= place ? complet : `${mot('partage.numero', numero)} — ${phrase}`;
+  }
+  function partager(numero, titre, ou, bouton, p) {
     const url = `https://dossierontario.ca/bill/${encodeURIComponent(String(numero).toLowerCase())}`;
-    const texte = mot('partage.texte', numero, titre);
+    const texte = textePartage(numero, titre, p, ou, url);
     if (ou === 'x') {
       window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(texte)}&url=${encodeURIComponent(url)}`, '_blank', 'noopener,width=600,height=520');
     } else if (ou === 'fb') {
@@ -1021,13 +1032,13 @@
       window.open(`https://bsky.app/intent/compose?text=${encodeURIComponent(texte + ' ' + url)}`, '_blank', 'noopener,width=600,height=640');
     } else {
       // Accusé de réception SUR le bouton, pas une fenêtre à fermer (leçon de DQ).
-      (navigator.clipboard ? navigator.clipboard.writeText(`${texte} ${url}`) : Promise.reject())
+      (navigator.clipboard ? navigator.clipboard.writeText(`${texte}${texte.includes('\n') ? '\n' : ' '}${url}`) : Promise.reject())
         .then(() => {
           const avant = bouton.textContent;
           bouton.textContent = '✓';
           setTimeout(() => { bouton.textContent = avant; }, 1500);
         })
-        .catch(() => prompt(mot('partage.copier'), `${texte} ${url}`));
+        .catch(() => prompt(mot('partage.copier'), `${texte.replace('\n', ' ')} ${url}`));
     }
   }
 
@@ -1316,7 +1327,7 @@
       }
       if (b.dataset.partage && numero) {
         const p = (await chargerProjets())?.find((x) => String(x.numero) === numero);
-        partager(numero, selonLangue(p?.titreEn, p?.titreFr) ?? '', b.dataset.partage, b);
+        partager(numero, selonLangue(p?.titreEn, p?.titreFr) ?? '', b.dataset.partage, b, p);
       }
     });
 
@@ -1615,7 +1626,7 @@
           if (numero) rouvrir(numero);
         } else if (b.dataset.partage && numero) {
           const p = projets.find((x) => String(x.numero) === numero);
-          partager(numero, selonLangue(p?.titreEn, p?.titreFr) ?? '', b.dataset.partage, b);
+          partager(numero, selonLangue(p?.titreEn, p?.titreFr) ?? '', b.dataset.partage, b, p);
         }
       });
     }
