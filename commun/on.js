@@ -1690,6 +1690,10 @@
         ? (DEFI.comptes.get(String(p.numero)) ?? 0) > 0
         : f === 'sanctionne' ? p.etape === 5 : f === 'encours' ? p.etape < 5 : p.typeProjet === f);
 
+    // Les résumés de la langue affichée, demandés à la première vraie recherche.
+    let resumesCherches = null;
+    const texteResume = (r) => (r == null ? '' : typeof r === 'object' ? Object.values(r).map(texteResume).join(' ') : String(r));
+
     const dessinerBase = () => {
       // Le compte du filtre « 🔥 Challenged » suit les demandes qu'on ajoute ou retire.
       const puceDefis = cible.querySelector('[data-filtre="defis"]');
@@ -1699,9 +1703,14 @@
         const b = cible.querySelector(`[data-statut="${s}"] .compte`);
         if (b) b.textContent = projets.filter((p) => retenu(p, filtre) && retenu(p, s)).length;
       }
+      // « bill 12 », « bill no. 12 », « pl 12 », « projet de loi n° 12 » : le projet 12 et rien d'autre.
+      const numCherche = (/^(?:(?:bill|pl|projet de loi)\s*(?:n[°ºo]?\.?\s*)?|n[°ºo]\.?\s*)((?:pr)?\d+)$/.exec(recherche) ?? [])[1] ?? null;
       const visibles = projets.filter((p) => {
-        const texte = `${p.numero} ${p.titreEn} ${p.titreFr ?? ''}`.toLowerCase();
-        const cherche = parrain ? p.parrains.some((n) => cleNom(n) === parrain) : !recherche || texte.includes(recherche);
+        const texte = recherche && !numCherche
+          ? `${p.numero} ${p.titreEn} ${p.titreFr ?? ''} ${p.enBref?.en ?? ''} ${p.enBref?.fr ?? ''} ${texteResume(resumesCherches?.[p.numero])}`.toLowerCase()
+          : '';
+        const cherche = parrain ? p.parrains.some((n) => cleNom(n) === parrain)
+          : !recherche || (numCherche ? String(p.numero).toLowerCase() === numCherche : texte.includes(recherche));
         return retenu(p, filtre) && (!statut || retenu(p, statut)) && cherche;
       });
       cible.querySelector('[data-role="compte"]').textContent = mot('projets.compte', visibles.length);
@@ -1826,6 +1835,9 @@
       recherche = e.target.value.trim().toLowerCase();
       parrain = '';
       dessiner();
+      if (recherche && !resumesCherches) chargerResumes(langue).then((d) => {
+        if (d && !resumesCherches) { resumesCherches = d; if (recherche) dessiner(); }
+      });
     });
     if (parrain) {
       const champ = cible.querySelector('[data-role="recherche"]');
