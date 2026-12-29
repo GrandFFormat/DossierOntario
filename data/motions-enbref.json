@@ -1,0 +1,313 @@
+{
+ "note": "Écrit à la main à partir du texte officiel des motions (pages « Status of business » d’ola.org), relu avant publication. Clé : l’adresse du vote. Une phrase ne s’affiche que si le décompte concorde.",
+ "votes": {
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-moved-without-notice-vote-motion-moved-hon-steve-clark-3": {
+   "date": "2026-12-10",
+   "pour": 64,
+   "contre": 22,
+   "fr": "Suspend les travaux de la Chambre jusqu’au 30 mars 2027, avec une autre pause du 15 au 26 avril 2027.",
+   "en": "Adjourns the House until March 30, 2027, with another break from April 15 to 26, 2027."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-20-vote-motion-moved-hon-michael-s-kerzner": {
+   "date": "2026-12-02",
+   "pour": 72,
+   "contre": 41,
+   "fr": "Demande à Ottawa de poursuivre dans la voie de l’Ontario sur les drogues et la sécurité publique : peines et cautionnements plus stricts, plus de ressources policières fédérales et de contrôles à la frontière, refus de décriminaliser la possession de drogues illicites ou d’en fournir. L’argent irait plutôt au traitement et au logement avec soutien.",
+   "en": "Asks Ottawa to build on Ontario’s approach to drugs and public safety: stricter sentencing and bail, more federal policing and border enforcement and no decriminalizing possession of illicit drugs or supplying them. Funding would go to treatment and supportive housing instead."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-21-vote-motion-moved-hon-steve-clark": {
+   "date": "2026-11-26",
+   "pour": 70,
+   "contre": 42,
+   "fr": "Renvoie le projet de loi 105 en comité et fixe des dates limites pour l’étude des projets 105, 140 et 148.",
+   "en": "Sends Bill 105 back to committee and sets deadlines for the study of Bills 105, 140 and 148."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-3-vote-motion-moved-marit-stiles-1": {
+   "date": "2026-11-23",
+   "pour": 37,
+   "contre": 65,
+   "fr": "Demande de suspendre partout en Ontario les mises à pied et les suppressions de postes en santé et de combler ce que la motion décrit comme un manque de financement, pour éviter que les attentes s’allongent.",
+   "en": "Calls for a province-wide halt to health care layoffs and job cuts and for closing what the motion describes as a funding gap, to keep wait times from growing."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-2-vote-motion-moved-tyler-watt-0": {
+   "date": "2026-11-16",
+   "pour": 26,
+   "contre": 64,
+   "fr": "Demande une vérification officielle de la surveillance de l’aide aux études (RAFEO) et des collèges privés d’enseignement professionnel, la publication des rapports de KPMG, le déblocage de l’aide suspendue pour les personnes admissibles et le retour des bourses à 85 % de l’aide.",
+   "en": "Calls for an Auditor General audit of the oversight of student aid (OSAP) and career colleges, the release of KPMG’s reports, the release of paused aid to eligible students and a return to grants making up 85% of aid."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-20-vote-motion-moved-wayne-gates": {
+   "date": "2026-11-04",
+   "pour": 38,
+   "contre": 74,
+   "fr": "Demande une prestation versée directement aux personnes proches aidantes non rémunérées.",
+   "en": "Calls for a benefit paid directly to unpaid caregivers."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-1-vote-motion-moved-marit-stiles-2": {
+   "date": "2026-11-02",
+   "pour": 38,
+   "contre": 68,
+   "fr": "Demande un plan, dans les 14 jours, pour aider tout de suite les étudiantes et étudiants touchés par ce que la motion décrit comme un manque de surveillance des collèges privés d’enseignement professionnel.",
+   "en": "Calls for a plan, within 14 days, for immediate relief for students affected by what the motion describes as a failure of oversight of private career colleges."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-72-vote-motion-moved-silvia-gualtieri": {
+   "date": "2026-10-28",
+   "pour": 116,
+   "contre": 0,
+   "fr": "Demande des mesures pour que le public sache quand l’intelligence artificielle a servi à créer, à modifier ou à diffuser une publicité ou la présentation d’un produit.",
+   "en": "Calls for measures so consumers know when artificial intelligence was used to create, alter or deliver an ad or a product representation."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-moved-without-notice-vote-motion-moved-hon-steve-clark-2": {
+   "date": "2026-06-02",
+   "pour": 61,
+   "contre": 28,
+   "fr": "Suspend les travaux de la Chambre jusqu’au 27 octobre 2026 et permet à des comités de siéger pendant la pause.",
+   "en": "Adjourns the House until October 27, 2026 and lets certain committees meet during the break."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-18-vote-motion-moved-hon-steve-clark": {
+   "date": "2026-05-12",
+   "pour": 74,
+   "contre": 24,
+   "fr": "Limite le débat sur le projet de loi 114 (crédits et paiements liés à la taxe de vente sur l’habitation) et fixe le moment des votes.",
+   "en": "Limits debate on Bill 114 (credits and payments related to sales tax on residential property) and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-5-vote-motion-moved-marit-stiles": {
+   "date": "2026-05-11",
+   "pour": 34,
+   "contre": 62,
+   "fr": "Demande un programme d’emplois d’été pour que toute personne de moins de 30 ans qui veut travailler ait accès à un emploi payé ou à une formation dans sa communauté.",
+   "en": "Calls for a summer jobs program so that everyone under 30 who wants to work can access paid work or training in their community."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-70-vote-motion-moved-jessica-bell": {
+   "date": "2026-05-07",
+   "pour": 37,
+   "contre": 59,
+   "fr": "Demande de geler les loyers en 2027 et en 2028 pour tous les logements à loyer contrôlé.",
+   "en": "Calls for a rent freeze in 2027 and 2028 on all rent-controlled homes."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-4-vote-motion-moved-stephanie-smyth": {
+   "date": "2026-05-04",
+   "pour": 31,
+   "contre": 59,
+   "fr": "Demande de préserver la loi sur l’accès à l’information, pour qu’elle s’applique aux documents ministériels et aux appareils personnels.",
+   "en": "Calls for preserving the freedom of information law so that it covers ministerial records and private devices."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-16-vote-motion-moved-hon-steve-clark": {
+   "date": "2026-04-21",
+   "pour": 67,
+   "contre": 36,
+   "fr": "Envoie le projet de loi budgétaire 97 directement en troisième lecture et fixe le calendrier d’étude des projets 98 et 101.",
+   "en": "Sends budget Bill 97 straight to third reading and sets the schedule for the study of Bills 98 and 101."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-14-vote-motion-moved-hon-peter-bethlenfalvy": {
+   "date": "2026-04-20",
+   "pour": 63,
+   "contre": 39,
+   "fr": "Approuve de façon générale la politique budgétaire du gouvernement (vote sur le budget de 2026).",
+   "en": "Approves in general the government’s budgetary policy (vote on the 2026 budget)."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-3-vote-motion-moved-marit-stiles-0": {
+   "date": "2026-04-20",
+   "pour": 35,
+   "contre": 58,
+   "fr": "Demande d’interdire la tarification par surveillance, c’est-à-dire l’usage de données personnelles pour demander des prix différents selon la personne.",
+   "en": "Calls for a ban on surveillance pricing: using personal data to charge different people different prices."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-2-vote-motion-moved-tyler-watt": {
+   "date": "2026-04-15",
+   "pour": 28,
+   "contre": 58,
+   "fr": "Demande la gratuité des droits de scolarité postsecondaires pour les familles à plus faible revenu et un délai de deux ans avant que les personnes diplômées commencent à rembourser leurs prêts d’études.",
+   "en": "Calls for free tuition for lower-income families and a two-year grace period before graduates start repaying their student loans."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-53-vote-motion-moved-monica-ciriello": {
+   "date": "2026-04-13",
+   "pour": 109,
+   "contre": 0,
+   "fr": "Demande de moderniser et de renforcer le système des ordonnances de ne pas faire.",
+   "en": "Calls for modernizing and strengthening Ontario’s restraining order system."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-1-vote-motion-moved-marit-stiles-1": {
+   "date": "2026-03-31",
+   "pour": 40,
+   "contre": 60,
+   "fr": "Demande de ramener la part maximale des bourses à 85 % de l’aide aux études (RAFEO) et d’enlever les intérêts sur tous les prêts du régime.",
+   "en": "Calls for restoring the maximum share of grants in student aid (OSAP) to 85% and removing interest from all OSAP loans."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-moved-without-notice-vote-motion-moved-hon-steve-clark": {
+   "date": "2025-12-11",
+   "pour": 48,
+   "contre": 10,
+   "fr": "Suspend les travaux de la Chambre jusqu’au 23 mars 2026, avec une autre pause du 23 avril au 4 mai 2026.",
+   "en": "Adjourns the House until March 23, 2026, with another break from April 23 to May 4, 2026."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-43-vote-motion-moved-natalie-pierre": {
+   "date": "2025-12-10",
+   "pour": 96,
+   "contre": 0,
+   "fr": "Demande d’étudier des façons d’exiger que les droits d’aménagement municipaux soient affichés à part dans les contrats de vente d’habitations neuves.",
+   "en": "Calls for exploring ways to require that municipal development charges be shown as a separate line in new home purchase agreements."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-12-vote-motion-moved-hon-steve-clark": {
+   "date": "2025-12-08",
+   "pour": 69,
+   "contre": 37,
+   "fr": "Limite le débat sur les projets de loi 45, 72 et 76 et fixe le moment des votes.",
+   "en": "Limits debate on Bills 45, 72 and 76 and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-40-vote-motion-moved-alexa-gilmour": {
+   "date": "2025-11-27",
+   "pour": 40,
+   "contre": 60,
+   "fr": "Demande d’appliquer les recommandations du plan « Women in the Workforce » de l’opposition officielle pour combattre la violence fondée sur le genre : infrastructures sociales, sécurité économique des femmes et meilleurs services.",
+   "en": "Calls for adopting the recommendations of the Official Opposition’s Women in the Workforce Plan to combat gender-based violence: social infrastructure, women’s economic security and better services."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-11-vote-motion-moved-hon-steve-clark": {
+   "date": "2025-11-24",
+   "pour": 71,
+   "contre": 43,
+   "fr": "Limite le débat sur les projets de loi 68, 27 et 46 et fixe le moment des votes.",
+   "en": "Limits debate on Bills 68, 27 and 46 and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-3-vote-motion-moved-catherine-mckenney": {
+   "date": "2025-11-24",
+   "pour": 39,
+   "contre": 70,
+   "fr": "Demande d’annuler le projet de loi 60, de rétablir le contrôle des loyers (même entre deux locataires) et de mettre fin aux évictions de mauvaise foi.",
+   "en": "Calls for reversing Bill 60, restoring rent control (including between tenants) and ending bad-faith evictions."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-32-vote-motion-moved-dawn-gallagher-murphy": {
+   "date": "2025-11-19",
+   "pour": 114,
+   "contre": 0,
+   "fr": "Demande de continuer à simplifier la mise en place de réseaux d’eau et d’égout partagés ou hors réseau dans les petites communautés et en milieu rural.",
+   "en": "Calls for continuing to simplify the development of communal and off-grid water and wastewater systems in small and rural communities."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-2-vote-motion-moved-stephanie-bowman": {
+   "date": "2025-11-17",
+   "pour": 29,
+   "contre": 67,
+   "fr": "Demande un programme de subventions salariales pour créer des emplois pour les jeunes.",
+   "en": "Calls for a youth wage subsidy program to create jobs for young people."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-9-vote-motion-moved-hon-steve-clark": {
+   "date": "2025-11-06",
+   "pour": 65,
+   "contre": 35,
+   "fr": "Limite le débat sur les projets de loi 60, 33 et 40 et fixe le moment des votes.",
+   "en": "Limits debate on Bills 60, 33 and 40 and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-1-vote-motion-moved-marit-stiles": {
+   "date": "2025-11-03",
+   "pour": 25,
+   "contre": 60,
+   "fr": "Demande que les contrats publics aillent en priorité à des entreprises de l’Ontario et du Canada qui offrent des emplois locaux et d’en exclure les entreprises américaines jusqu’à la fin de la guerre commerciale.",
+   "en": "Calls for giving priority in public contracts to Ontario and Canadian businesses that can offer local jobs and barring U.S. companies until the trade war is over."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-15-vote-motion-moved-dave-smith": {
+   "date": "2025-10-30",
+   "pour": 108,
+   "contre": 0,
+   "fr": "Propose que l’Ontario demande à Anciens Combattants Canada d’assumer les erreurs du monument « Presence in Absence » et de s’excuser auprès des vétérans et des familles touchées.",
+   "en": "Calls on Ontario to ask Veterans Affairs Canada to take responsibility for mistakes on the “Presence in Absence” memorial and apologize to the veterans and families affected."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-7-vote-motion-moved-hon-steve-clark": {
+   "date": "2025-10-29",
+   "pour": 69,
+   "contre": 41,
+   "fr": "Limite le débat sur les projets de loi 30, 56 et 25 et fixe le moment des votes.",
+   "en": "Limits debate on Bills 30, 56 and 25 and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-moved-without-notice-vote-motion-moved-hon-steve-clark-1": {
+   "date": "2025-06-05",
+   "pour": 63,
+   "contre": 26,
+   "fr": "Suspend les travaux de la Chambre jusqu’au 20 octobre 2025.",
+   "en": "Adjourns the House until October 20, 2025."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-8-vote-motion-moved-jeff-burch": {
+   "date": "2025-06-05",
+   "pour": 43,
+   "contre": 70,
+   "fr": "Demande d’éliminer les frais de stationnement dans les hôpitaux et de bien financer les hôpitaux publics.",
+   "en": "Calls for eliminating hospital parking fees and adequately funding public hospitals."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-5-vote-motion-moved-teresa-j-armstrong": {
+   "date": "2025-06-04",
+   "pour": 29,
+   "contre": 73,
+   "fr": "Demande de porter la garantie des régimes de retraite à 4 500 $ par mois et d’indexer les rentes à l’inflation.",
+   "en": "Calls for raising the pension guarantee to $4,500 a month and indexing the pension benefit to inflation."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-5-vote-motion-moved-hon-steve-clark": {
+   "date": "2025-06-03",
+   "pour": 71,
+   "contre": 42,
+   "fr": "Limite l’étude en comité et le débat sur le projet de loi 5 (zones économiques spéciales, espèces en péril et autres lois) et fixe le moment des votes.",
+   "en": "Limits committee study and debate on Bill 5 (special economic zones, endangered species and other laws) and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-4-vote-motion-moved-anthony-leardi": {
+   "date": "2025-06-02",
+   "pour": 70,
+   "contre": 42,
+   "fr": "Limite le débat sur les projets de loi 6 et 17 et fixe le moment des votes.",
+   "en": "Limits debate on Bills 6 and 17 and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-2-vote-motion-moved-hon-peter-bethlenfalvy": {
+   "date": "2025-06-02",
+   "pour": 70,
+   "contre": 42,
+   "fr": "Approuve de façon générale la politique budgétaire du gouvernement (vote sur le budget de 2025).",
+   "en": "Approves in general the government’s budgetary policy (vote on the 2025 budget)."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-3-vote-motion-moved-hon-steve-clark": {
+   "date": "2025-05-29",
+   "pour": 71,
+   "contre": 38,
+   "fr": "Limite le débat sur les projets de loi 24, 10, 11 et 13 et fixe le moment des votes.",
+   "en": "Limits debate on Bills 24, 10, 11 and 13 and sets when the votes are held."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-4-vote-motion-moved-sandy-shaw": {
+   "date": "2025-05-29",
+   "pour": 26,
+   "contre": 84,
+   "fr": "Demande de créer « Homes Ontario », une agence publique chargée de bâtir des logements abordables et sans but lucratif.",
+   "en": "Calls for creating Homes Ontario, a public agency that would deliver new affordable and non-profit homes."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/private-members-motion-2-vote-motion-moved-robin-lennox": {
+   "date": "2025-05-28",
+   "pour": 41,
+   "contre": 70,
+   "fr": "Demande que le régime public d’assurance-médicaments couvre toute la population de l’Ontario.",
+   "en": "Calls for extending the public drug plan to cover all Ontarians."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/government-motion-moved-without-notice-vote-motion-moved-hon-steve-clark-0": {
+   "date": "2025-05-12",
+   "pour": 70,
+   "contre": 40,
+   "fr": "Remercie la lieutenante-gouverneure pour le discours du Trône qui a ouvert la session.",
+   "en": "Thanks the Lieutenant Governor for the Throne Speech that opened the session."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-3-vote-motion-moved-marit-stiles": {
+   "date": "2025-05-12",
+   "pour": 40,
+   "contre": 69,
+   "fr": "Demande de financer dans le budget de 2025 de nouveaux hôpitaux, dont un à Brampton, des agrandissements, la réouverture de l’hôpital de Minden et le retour des urgences jour et nuit, notamment à Welland.",
+   "en": "Calls for the 2025 budget to fund new hospitals, including one in Brampton, expansions, the reopening of Minden Hospital and the return of 24/7 emergency services, including in Welland."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-2-vote-motion-moved-john-fraser": {
+   "date": "2025-05-05",
+   "pour": 14,
+   "contre": 78,
+   "fr": "Demande de baisser l’impôt de la deuxième tranche de revenu à 7,15 %, d’enlever la part provinciale de la TVH sur le chauffage et l’électricité et de réduire de moitié l’impôt des petites entreprises.",
+   "en": "Calls for cutting the second income tax bracket to 7.15%, removing the provincial part of the HST on home heating and hydro bills and halving the small business tax rate."
+  },
+  "https://www.ola.org/en/legislative-business/votes-search/parliament-44/session-1/opposition-days-1-vote-motion-moved-marit-stiles-0": {
+   "date": "2025-04-30",
+   "pour": 35,
+   "contre": 68,
+   "fr": "Demande que les grandes surfaces indiquent clairement les hausses de prix de plus de 2 % en deux semaines, les produits importés des États-Unis et ceux faits en Ontario ou au Canada.",
+   "en": "Calls for big box stores to clearly identify price increases of more than 2% within two weeks, products imported from the U.S. and products made in Ontario or Canada."
+  }
+ }
+}

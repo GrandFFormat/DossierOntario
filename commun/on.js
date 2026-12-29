@@ -255,7 +255,7 @@
       'recents.indice': '↓ Click anywhere in a card to read what the bill does ↓',
       'recents.tous': 'See all →', 'recents.avant': 'Previous bills', 'recents.apres': 'Next bills', 'recents.rang': (a, b, n) => `${a} to ${b} of ${n}`, 'recents.activite': 'Last activity', 'kicker.projets': 'Bills', 'motions.kicker': 'Journal',
       'neuf.titre': 'What’s new', 'neuf.sous': 'The latest real activity at the Legislature',
-      'motions.titre': 'What actually happened', 'motions.sous': 'Recorded votes on motions, newest first. The Assembly publishes the number and who moved it; the full text is on ola.org.', 'motions.par': (n) => `moved by ${n}`, 'motions.plus': '5 more', 'motions.pour': (p, c) => `${p} for, ${c} against`, 'motions.lire': 'Read on ola.org ↗',
+      'motions.titre': 'What actually happened', 'motions.sous': 'Recorded votes on motions, newest first. “In short” is our plain-language summary. The official record is on ola.org.', 'motions.par': (n) => `moved by ${n}`, 'motions.plus': '5 more', 'motions.pour': (p, c) => `${p} for, ${c} against`, 'motions.lire': 'Read on ola.org ↗',
       'neuf.relache': (fin, retour) => `The House has not sat since ${fin}; it returns on ${retour}. That is normal — committees can still sit in the meantime, and their work is below.`,
       'neuf.relacheSansRetour': (fin) => `The House has not sat since ${fin}, and no return date has been announced. Committees can still sit in the meantime; their work is below.`,
       'neuf.normal': 'The latest days on which a bill moved or a committee sat, from the official record.',
@@ -557,7 +557,7 @@
       'recents.indice': '↓ Cliquez n’importe où dans une carte pour voir ce que fait le projet ↓',
       'recents.tous': 'Voir tout →', 'recents.avant': 'Projets précédents', 'recents.apres': 'Projets suivants', 'recents.rang': (a, b, n) => `${a} à ${b} sur ${n}`, 'recents.activite': 'Dernière activité', 'kicker.projets': 'Projets de loi', 'motions.kicker': 'Journal',
       'neuf.titre': 'Quoi de neuf', 'neuf.sous': 'Les dernières activités réelles à l’Assemblée',
-      'motions.titre': 'Ce qui s’est vraiment passé', 'motions.sous': 'Les votes nominatifs sur des motions, du plus récent au plus ancien. L’Assemblée publie le numéro et qui l’a proposée ; le texte complet est sur ola.org.', 'motions.par': (n) => `proposée par ${n}`, 'motions.plus': '5 de plus', 'motions.pour': (p, c) => `${p} pour, ${c} contre`, 'motions.lire': 'Lire sur ola.org ↗',
+      'motions.titre': 'Ce qui s’est vraiment passé', 'motions.sous': 'Les votes nominatifs sur des motions, du plus récent au plus ancien. « En bref » est notre résumé en langage clair. La version officielle est sur ola.org.', 'motions.par': (n) => `proposée par ${n}`, 'motions.plus': '5 de plus', 'motions.pour': (p, c) => `${p} pour, ${c} contre`, 'motions.lire': 'Lire sur ola.org ↗',
       'neuf.relache': (fin, retour) => `La Chambre n’a pas siégé depuis le ${fin} ; elle reprend le ${retour}. C’est normal — les comités peuvent siéger entre-temps, et leur travail est ci-dessous.`,
       'neuf.relacheSansRetour': (fin) => `La Chambre n’a pas siégé depuis le ${fin}, et aucune date de reprise n’est annoncée. Les comités peuvent siéger entre-temps ; leur travail est ci-dessous.`,
       'neuf.normal': 'Les dernières journées où un projet a bougé ou un comité a siégé, d’après le compte rendu officiel.',
@@ -1101,7 +1101,8 @@
     const ligneMotion = (m) => {
       const adoptee = /carried/i.test(m.resultatEn ?? '');
       return `<div class="nb-vote"><p class="nb-vote-tete"><span class="nb-resultat nb-resultat-${adoptee ? 'oui' : 'non'}">${echapper(selonLangue(m.resultatEn, m.resultatFr).toLowerCase())}</span> ${mot('motions.pour', m.pour, m.contre)}</p>
-        <p class="nb-vote-sujet">${echapper(selonLangue(m.sujetEn, m.sujetFr))} · ${mot('motions.par', echapper(selonLangue(m.parEn, m.parFr)))}</p>
+        ${m.brefEn ? `<p class="nb-vote-sujet"><span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(selonLangue(m.brefEn, m.brefFr))}</p>` : ''}
+        <p class="${m.brefEn ? 'nb-vote-officiel' : 'nb-vote-sujet'}">${echapper(selonLangue(m.sujetEn, m.sujetFr))} · ${mot('motions.par', echapper(selonLangue(m.parEn, m.parFr)))}</p>
         <a class="lien-source" href="${echapper(selonLangue(m.url, m.urlFr ?? m.url))}" target="_blank" rel="noopener">${mot('motions.lire')}</a></div>`;
     };
     const dessinerMotions = () => {

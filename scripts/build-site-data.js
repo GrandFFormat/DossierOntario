@@ -552,13 +552,21 @@ function main() {
     };
   }
 
+  const phrasesMotions = lireJson('data/motions-enbref.json')?.votes ?? {};
+  const enBrefMotion = (v) => {
+    const x = phrasesMotions[v.url];
+    return x && x.pour === v.pour && x.contre === v.contre ? { brefEn: x.en, brefFr: x.fr } : null;
+  };
   ecrire('apercu', {
     maj: details?.lus ?? bills.lus,
     quoiDeNeuf,
     // Les dernières motions mises aux voix (Martin, 19 nov. 2026) : remplacent « Quoi de neuf » à
     // l'accueil. Un vote nominatif sans projet de loi dont le type est « Vote on motion… ».
-    // L'Assemblée ne publie que le numéro et l'auteur·e, pas le texte : on n'invente rien.
-    motions: votesSite.filter((v) => !v.projet && /^Vote on motion/i.test(v.typeEn ?? '')).slice(0, 40).map((v) => ({
+    // Le texte de la motion est sur les pages « Status of business » d'ola.org : la phrase « En bref »
+    // en est tirée à la main (data/motions-enbref.json, clé = adresse du vote) et ne s'affiche que si le
+    // décompte concorde. Une motion plus récente paraît sans phrase, avec son numéro et son lien.
+    motions: votesSite.filter((v) => !v.projet && /^Vote on motion/i.test(v.typeEn ?? '')).slice(0, 60).map((v) => ({
+      ...(enBrefMotion(v) ?? {}),
       date: v.date, sujetEn: v.sujetEn, sujetFr: v.sujetFr,
       parEn: (v.typeEn ?? '').replace(/^Vote on motion moved by\s*/i, '').replace(/^Hon\.\s*/, ''),
       parFr: (v.typeFr ?? '').replace(/^Vote de la motion proposée par\s*/i, '').replace(/^L.hon\.\s*/i, ''),

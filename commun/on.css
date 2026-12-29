@@ -1638,6 +1638,8 @@ html[lang="fr"] .pied::before{background:linear-gradient(90deg,#00613c 0 33.333%
 .nb-vote p{margin:0;}
 .nb-vote .nb-vote-tete{margin-bottom:3px; font-size:15px; color:var(--slate);}
 .nb-vote .nb-vote-sujet{font-size:18px; line-height:1.5; color:var(--ink);}
+.nb-vote .nb-vote-officiel{margin-top:3px; font-size:14.5px; line-height:1.5; color:var(--slate);}
+.nb-vote .enbref-tag{font-size:15px;}
 .nb-vote .lien-source{font-size:14.5px;}
 /* Le résultat en pastille : le mot reste écrit, la couleur seule ne dit rien à qui ne la voit pas. */
 .nb-resultat{display:inline-block; margin-right:4px; padding:1px 7px; font-size:14px; font-weight:700; line-height:1.45;}
