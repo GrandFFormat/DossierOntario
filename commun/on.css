@@ -1540,7 +1540,7 @@ html[lang="fr"] .aff-titre::after{width:122px; height:177px; background:url(/com
 .aff-chiffres b{font-family:var(--nb-titre); font-weight:600; font-size:64px; line-height:1;}
 .aff-chiffres span{font-size:13px; letter-spacing:.08em; text-transform:uppercase; margin-top:4px;}
 /* Français : le côté blanc du drapeau, chiffres verts, le trille en bas à droite. */
-html[lang="fr"] .aff-chiffres{background:url(/commun/trille.svg) right 26px bottom 26px / 150px no-repeat #fff; color:#00613c; border:1px solid var(--nb-filet); border-left:0;}
+html[lang="fr"] .aff-chiffres{background:url(/commun/trille-franco-ontarien.svg) right 26px bottom 26px / 150px no-repeat #fff; color:#00613c; border:1px solid var(--nb-filet); border-left:0;}
 html[lang="fr"] .aff-chiffres > div + div{border-top-color:rgba(0,97,60,.25);}
 html[lang="fr"] .aff-chiffres > div:last-child{padding-right:150px;}
 .etat{display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin:36px 0 0; padding:14px 20px; background:var(--gold-soft); color:var(--ink); font-size:14px;}
