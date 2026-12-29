@@ -36,8 +36,8 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#C8102E">
-<link rel="stylesheet" href="/commun/on.css?v=01f0de2262">
-<script src="/commun/on.js?v=1e2739bfcc" defer></script>
+<link rel="stylesheet" href="/commun/on.css?v=2dd910e741">
+<script src="/commun/on.js?v=7d1404685b" defer></script>
 <script src="/commun/audiences.js" defer></script>
 <script src="/commun/seances.js" defer></script>
 </head>
@@ -67,6 +67,7 @@
         </details>
         <script>(function(){var m=document.getElementById('villesMenu');if(!m)return;document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false;});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus();}});})();</script>
     </div>
+    <button type="button" class="bouton-menu" data-action="menu" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
     <nav class="onglets" aria-label="Sections">
       <a href="/" data-i18n="nav.accueil" class="actif">Home</a>
       <a href="/bills" data-i18n="nav.projets" class="">Bills</a>
@@ -88,7 +89,7 @@
         <svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
       </button>
-      <button type="button" data-action="langue" data-i18n="entete.langue">Français</button>
+      <button type="button" data-action="langue">Français</button>
     </div>
   </div>
 </header>
@@ -103,33 +104,30 @@
   </div>
 </div>
 <main class="colonne">
-  <section class="grille-2 cases une">
-    <div class="case">
-      <p class="sur-titre" data-role="legislature"></p>
+  <section class="affiche">
+    <div class="aff-titre">
+      <p class="aff-session" data-role="legislature"></p>
       <h1 class="titre-une">
         <span data-i18n="accueil.titre1">WHAT THE</span>
         <span data-i18n="accueil.titre2">LEGISLATURE</span>
         <span data-i18n="accueil.titre3">IS DOING</span>
       </h1>
+    </div>
+    <div class="aff-texte">
       <p class="chapo" data-i18n="accueil.chapo">Ontario's 124 MPPs pass the laws that shape schools, housing,
         health care and mining.</p>
       <div class="boutons-une">
         <a class="bouton-plein" href="/bills"><span data-i18n="accueil.tousProjets">All bills</span> <span aria-hidden="true">→</span></a>
-        <a class="bouton-trait" href="/votes"><span data-i18n="accueil.votes">Recorded votes</span> <span aria-hidden="true">→</span></a>
+        <a class="bouton-trait" href="/votes"><span data-i18n="accueil.votes">Recorded votes</span></a>
       </div>
     </div>
-    <div class="case" data-role="sieges"></div>
+    <div class="aff-chiffres" data-role="chiffres"></div>
   </section>
+  <div class="etat"><span data-role="etat"></span><a data-role="drapeau" href="https://en.wikipedia.org/wiki/Flag_of_Ontario" target="_blank" rel="noopener">The flag of Ontario ↗</a></div>
   <section data-vue="accueil"></section>
 </main>
 
-<div class="colonne recents-accueil" data-role="recents" hidden>
-  <h2 class="titre-case" data-i18n="recents.titre">Recently active bills</h2>
-  <ul class="titres-recents" data-role="recents-liste"></ul>
-  <a class="lien-source" href="/bills" data-i18n="recents.tous">All bills →</a>
-</div>
 <div class="colonne">
-  <!-- Comme l'encadré des pétitions de DossierBC (15 nov. 2026) : au-dessus des projets challengés (Martin, 16 nov.) ; remplace le bloc des pétitions et la mission en double avec la bande rouge. -->
   <p class="encadre-petitions" data-i18n-html="petitions.papier"></p>
 </div>
 <div class="bande bande-defis" data-role="defis" hidden>
@@ -140,9 +138,23 @@
     <div data-role="defis-liste"></div>
   </div>
 </div>
-<!-- Votes et Quoi de neuf entre la bande des projets challengés et la bande rouge (Martin, 16 nov. 2026). -->
-<div class="colonne">
-  <!-- « Derniers votes nominatifs » retiré (doublon, Martin, 16 nov. 2026) : Quoi de neuf prend toute la largeur. -->
+<div class="colonne nb-recents">
+  <section class="recents-accueil" data-role="recents" hidden>
+    <h2 class="titre-case" data-i18n="recents.titre">Recently active bills</h2>
+    <div data-role="recents-liste"></div>
+    <a class="lien-source" href="/bills" data-i18n="recents.tous">All bills →</a>
+  </section>
+  <div class="nb-recents-cote">
+    <div class="boite-sieges" data-role="sieges"></div>
+    <div class="nb-boite nb-commandite">
+      <p class="promo-sur" data-i18n="commandite.sur">Sponsorship</p>
+      <h2 data-i18n="commandite.h">Sponsor your city</h2>
+      <p class="promo-texte" data-i18n="commandite.p">Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.</p>
+      <a class="hero-cta" href="/represente-ta-ville" data-i18n="commandite.cta">Sponsor →</a>
+    </div>
+  </div>
+</div>
+<div class="bande-motions"><div class="colonne">
   <section class="cases">
     <div class="case" data-role="nouvelles" hidden>
       <h2 class="titre-case" data-i18n="motions.titre">Latest motions</h2>
@@ -150,7 +162,7 @@
       <div data-role="neuf"></div>
     </div>
   </section>
-</div>
+</div></div>
 
 <!-- La bande rouge de fin, sur toutes les pages (refonte éditoriale du 30 sept. 2026). -->
 <section class="bande-rouge">

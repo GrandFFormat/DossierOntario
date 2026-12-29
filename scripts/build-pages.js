@@ -46,13 +46,9 @@ const PAGES = [
     // filets, une grille. Tous les chiffres sont LUS (apercu.json), jamais illustratifs ; le
     // bloc « What the bills are about » de la maquette n'existe pas ici : aucune source ne
     // classe les projets par sujet.
-    bandesBas: `<div class="colonne recents-accueil" data-role="recents" hidden>
-  <h2 class="titre-case" data-i18n="recents.titre">Recently active bills</h2>
-  <ul class="titres-recents" data-role="recents-liste"></ul>
-  <a class="lien-source" href="/bills" data-i18n="recents.tous">All bills →</a>
-</div>
-<div class="colonne">
-  <!-- Comme l'encadré des pétitions de DossierBC (15 nov. 2026) : au-dessus des projets challengés (Martin, 16 nov.) ; remplace le bloc des pétitions et la mission en double avec la bande rouge. -->
+    // Le design de DossierNBrunswick (Martin, 28 déc. 2026) : projets challengés, projets récents
+    // (2/3) avec les sièges et la commandite (1/3), motions en bande de couleur.
+    bandesBas: `<div class="colonne">
   <p class="encadre-petitions" data-i18n-html="petitions.papier"></p>
 </div>
 <div class="bande bande-defis" data-role="defis" hidden>
@@ -63,9 +59,23 @@ const PAGES = [
     <div data-role="defis-liste"></div>
   </div>
 </div>
-<!-- Votes et Quoi de neuf entre la bande des projets challengés et la bande rouge (Martin, 16 nov. 2026). -->
-<div class="colonne">
-  <!-- « Derniers votes nominatifs » retiré (doublon, Martin, 16 nov. 2026) : Quoi de neuf prend toute la largeur. -->
+<div class="colonne nb-recents">
+  <section class="recents-accueil" data-role="recents" hidden>
+    <h2 class="titre-case" data-i18n="recents.titre">Recently active bills</h2>
+    <div data-role="recents-liste"></div>
+    <a class="lien-source" href="/bills" data-i18n="recents.tous">All bills →</a>
+  </section>
+  <div class="nb-recents-cote">
+    <div class="boite-sieges" data-role="sieges"></div>
+    <div class="nb-boite nb-commandite">
+      <p class="promo-sur" data-i18n="commandite.sur">Sponsorship</p>
+      <h2 data-i18n="commandite.h">Sponsor your city</h2>
+      <p class="promo-texte" data-i18n="commandite.p">Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.</p>
+      <a class="hero-cta" href="/represente-ta-ville" data-i18n="commandite.cta">Sponsor →</a>
+    </div>
+  </div>
+</div>
+<div class="bande-motions"><div class="colonne">
   <section class="cases">
     <div class="case" data-role="nouvelles" hidden>
       <h2 class="titre-case" data-i18n="motions.titre">Latest motions</h2>
@@ -73,24 +83,27 @@ const PAGES = [
       <div data-role="neuf"></div>
     </div>
   </section>
-</div>`,
-    contenu: `  <section class="grille-2 cases une">
-    <div class="case">
-      <p class="sur-titre" data-role="legislature"></p>
+</div></div>`,
+    contenu: `  <section class="affiche">
+    <div class="aff-titre">
+      <p class="aff-session" data-role="legislature"></p>
       <h1 class="titre-une">
         <span data-i18n="accueil.titre1">WHAT THE</span>
         <span data-i18n="accueil.titre2">LEGISLATURE</span>
         <span data-i18n="accueil.titre3">IS DOING</span>
       </h1>
+    </div>
+    <div class="aff-texte">
       <p class="chapo" data-i18n="accueil.chapo">Ontario's 124 MPPs pass the laws that shape schools, housing,
         health care and mining.</p>
       <div class="boutons-une">
         <a class="bouton-plein" href="/bills"><span data-i18n="accueil.tousProjets">All bills</span> <span aria-hidden="true">→</span></a>
-        <a class="bouton-trait" href="/votes"><span data-i18n="accueil.votes">Recorded votes</span> <span aria-hidden="true">→</span></a>
+        <a class="bouton-trait" href="/votes"><span data-i18n="accueil.votes">Recorded votes</span></a>
       </div>
     </div>
-    <div class="case" data-role="sieges"></div>
+    <div class="aff-chiffres" data-role="chiffres"></div>
   </section>
+  <div class="etat"><span data-role="etat"></span><a data-role="drapeau" href="https://en.wikipedia.org/wiki/Flag_of_Ontario" target="_blank" rel="noopener">The flag of Ontario ↗</a></div>
   <section data-vue="accueil"></section>`,
   },
   {

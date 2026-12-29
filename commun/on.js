@@ -338,6 +338,9 @@
       'presence.sansTxt': (j) => `under ${j} %`, 'presence.etendue': (n, a, b, m) => `Across the ${n} members counted: ${a} % to ${b} %; half are at ${m} % or more. Recalculated every morning from the Legislature's division records.`,
       'cabinet.titre': 'Cabinet',
       'accueil.chapo': "Ontario's 124 MPPs pass the laws that shape schools, housing, health care and mining. DossierOntario follows every bill, every recorded vote and every member — from the official record, with a link back to it on each item.",
+      'commandite.sur': 'Sponsorship', 'commandite.h': 'Sponsor your city', 'commandite.cta': 'Sponsor →',
+      'commandite.p': "Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.",
+      'etat.maj': (d) => `Updated ${d} from the official record at ola.org`, 'etat.drapeau': 'The flag of Ontario ↗', 'recents.fiche': 'Open the bill →', 'recents.clair': 'Plain language',
       'accueil.titre1': 'WHAT THE', 'accueil.titre2': 'LEGISLATURE', 'accueil.titre3': 'IS DOING',
       'intro.projets': '<b>44th Parliament, 1st session.</b> A bill goes through first reading, second reading, committee, third reading and royal assent. Most bills introduced by members never leave first reading — that is not a failure of this site, it is what the record shows.',
       'intro.votes': 'A recorded division happens when five or more MPPs stand to ask for one. Only then are individual names recorded. MPPs who were absent are not listed — the Assembly does not publish absences, so neither do we.',
@@ -660,6 +663,9 @@
       'presence.sansTxt': (j) => `moins de ${j} %`, 'presence.etendue': (n, a, b, m) => `Chez les ${n} élu·e·s compté·e·s : de ${a} % à ${b} % ; la moitié est à ${m} % ou plus. Recalculé chaque matin à partir du registre des votes de l’Assemblée.`,
       'cabinet.titre': 'Conseil des ministres',
       'accueil.chapo': "Les 124 député·e·s de l'Ontario adoptent les lois qui touchent les écoles, le logement, les soins et les mines. DossierOntario suit chaque projet de loi, chaque vote nominatif et chaque élu·e — à partir du compte rendu officiel, avec un lien vers lui sur chaque élément.",
+      'commandite.sur': 'Commandite', 'commandite.h': 'Commanditez votre ville', 'commandite.cta': 'Commanditer →',
+      'commandite.p': "Ouvrez le suivi du conseil municipal de votre ville : ordres du jour, votes et résolutions en langage clair. Une commandite locale finance la couverture d'une ville.",
+      'etat.maj': (d) => `Mis à jour le ${d} à partir du compte rendu officiel d’ola.org`, 'etat.drapeau': 'Le drapeau franco-ontarien ↗', 'recents.fiche': 'Ouvrir la fiche →', 'recents.clair': 'En clair',
       'accueil.titre1': 'CE QUE', 'accueil.titre2': 'L’ASSEMBLÉE', 'accueil.titre3': 'FAIT',
       'intro.projets': '<b>44e législature, 1re session.</b> Un projet de loi passe par la première lecture, la deuxième lecture, le comité, la troisième lecture et la sanction royale. La plupart des projets déposés par des député·e·s ne dépassent jamais la première lecture — ce n’est pas un trou dans ce site, c’est ce que dit le compte rendu.',
       'intro.votes': 'Il y a vote nominatif quand cinq député·e·s ou plus se lèvent pour le demander. Les noms ne sont consignés qu’à ce moment-là. Les absent·e·s n’apparaissent pas : l’Assemblée ne publie pas les absences, et nous n’en déduisons rien.',
@@ -777,8 +783,21 @@
   }
   window.addEventListener('resize', ajusterBarre, { passive: true });
 
+  // La bascule montre le drapeau de l'AUTRE langue, comme DossierNBrunswick : EN = Ontario,
+  // FR = franco-ontarien. Dessins simplifiés, à cette taille.
+  const DRAPEAUX = {
+    en: '<svg class="lg-drapeau" viewBox="0 0 28 14" aria-hidden="true"><path fill="#c8102e" d="M0 0h28v14H0z"/><path fill="#012169" d="M0 0h14v7H0z"/><path stroke="#fff" stroke-width="1.6" d="M0 0l14 7M14 0L0 7"/><path stroke="#c8102e" stroke-width=".6" d="M0 0l14 7M14 0L0 7"/><path stroke="#fff" stroke-width="2.400" d="M7 0v7M0 3.500h14"/><path stroke="#c8102e" stroke-width="1.300" d="M7 0v7M0 3.500h14"/><path fill="#00613c" d="M18 3h6v5q0 2-3 3-3-1-3-3z"/><path fill="#fff" d="M18 3h6v2.400h-6z"/><path stroke="#c8102e" stroke-width=".8" d="M21 3v2.400M18 4.200h6"/></svg>',
+    fr: '<svg class="lg-drapeau" viewBox="0 0 28 14" aria-hidden="true"><path fill="#fff" d="M0 0h28v14H0z"/><path fill="#00613c" d="M0 0h14v14H0z"/><image href="/commun/lys.png" x="3" y="1" width="8" height="12"/><g fill="#00613c" transform="translate(21 7.500)"><path id="t" d="M0 0q-2.600-2.400 0-5 2.600 2.600 0 5z"/><path transform="rotate(120)" d="M0 0q-2.600-2.400 0-5 2.600 2.600 0 5z"/><path transform="rotate(240)" d="M0 0q-2.600-2.400 0-5 2.600 2.600 0 5z"/></g></svg>'.replace(' id="t"', ''),
+  };
   function appliquerLangue() {
     document.documentElement.lang = langue;
+    const autre = langue === 'fr' ? 'en' : 'fr';
+    const bascule = document.querySelector('[data-action="langue"]');
+    if (bascule) {
+      bascule.innerHTML = `${DRAPEAUX[autre]}<b lang="${autre}">${autre.toUpperCase()}</b>`;
+      bascule.title = autre === 'en' ? 'English version' : 'Version française';
+      bascule.setAttribute('aria-label', bascule.title);
+    }
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       el.textContent = mot(el.getAttribute('data-i18n'));
     });
@@ -798,6 +817,11 @@
   function poserEntete() {
     const theme = lire(CLE_THEME) === 'dark' ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', theme);
+
+    document.querySelector('[data-action="menu"]')?.addEventListener('click', (e) => {
+      const ouvert = document.querySelector('.entete').classList.toggle('menu-ouvert');
+      e.currentTarget.setAttribute('aria-expanded', String(ouvert));
+    });
 
     document.querySelector('[data-action="theme"]')?.addEventListener('click', () => {
       const nouveau = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
@@ -1139,7 +1163,7 @@
     // --- Qui siège : 124 cases, une par siège, colonne par colonne, dans l'ordre des partis.
     // Teintes de la maquette (noir, rouge, rose, gris) : on lit la PLACE, pas le parti — la
     // légende nomme chaque parti en clair.
-    const TEINTES = ['var(--ink)', 'var(--rouge)', '#F4A08F', '#9A9A9A', '#D4D4D4'];
+    const TEINTES = ['var(--ink)', 'var(--rouge)', 'var(--teinte-3, #F4A08F)', '#9A9A9A', '#D4D4D4'];
     const sieges = (a.sieges ?? []).map((s, i) => ({ ...s, teinte: TEINTES[i] ?? '#D4D4D4' }));
     const total = sieges.reduce((n, s) => n + s.sieges, 0);
     const majorite = Math.floor(total / 2) + 1;
@@ -1164,10 +1188,18 @@
     ];
     const etapes = a.etapes ?? {};
     const totalEtapes = [1, 2, 3, 4, 5].reduce((n, k) => n + (etapes[k] ?? 0), 0);
+    // Les quatre chiffres vont dans le bloc de couleur de l'affiche.
+    const blocChiffres = document.querySelector('[data-role="chiffres"]');
+    if (blocChiffres) blocChiffres.innerHTML = chiffres
+      .map(([n, cle, sous]) => `<div title="${echapper(mot(sous))}"><b>${n ?? '—'}</b><span>${mot(cle)}</span></div>`).join('');
+    const etat = document.querySelector('[data-role="etat"]');
+    if (etat && a.maj) etat.textContent = mot('etat.maj', date(a.maj.slice(0, 10)));
+    const drapeau = document.querySelector('[data-role="drapeau"]');
+    if (drapeau) {
+      drapeau.textContent = mot('etat.drapeau');
+      drapeau.href = selonLangue('https://en.wikipedia.org/wiki/Flag_of_Ontario', 'https://fr.wikipedia.org/wiki/Drapeau_franco-ontarien');
+    }
     cible.innerHTML = `
-      <div class="cases rangee-chiffres">${chiffres
-        .map(([n, cle, sous], i) => `<div class="case"><b class="${i === 3 ? '' : ''}">${n ?? '—'}</b><span>${mot(cle)}</span><small>${mot(sous)}</small></div>`)
-        .join('')}</div>
       ${totalEtapes ? `<div class="cases case-etapes"><div class="case">
         <h2 class="titre-case">${mot('une.etapesTitre', totalEtapes)}</h2>
         <div class="barre-etapes">${[1, 2, 3, 4, 5]
@@ -1304,9 +1336,35 @@
       liste.innerHTML = [...projets]
         .sort((a, b) => (b.derniereActivite ?? '').localeCompare(a.derniereActivite ?? ''))
         .slice(0, 4)
-        // Martin, 16 nov. 2026 : les titres seulement ; la carte complète est sur la page des projets.
-        .map((p) => `<li><a href="/bill/${encodeURIComponent(String(p.numero).toLowerCase())}">${(() => { const c = enBrefDe(p); return c ? `${surTitreOfficiel(p, 'span')}<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}` : `<b>${mot('defis.numero', p.numero)}</b> — ${echapper(selonLangue(p.titreEn ?? p.titre, p.titreFr ?? p.titre))}`; })()}</a>${p.derniereActivite ? ` <span class="legende">· ${date(p.derniereActivite)}</span>` : ''}</li>`)
+        // 28 déc. 2026 (Martin) : les rangées de DossierNBrunswick, qui se déplient sur place ;
+        // la première est ouverte, une seule à la fois.
+        .map((p, i) => `<details class="nb-ligne" data-numero="${echapper(p.numero)}"${i === 0 ? ' open' : ''}>
+          <summary><span class="nb-ligne-num">${selonLangue('No.', 'N°')} ${echapper(p.numero)}</span>
+            <span class="nb-ligne-titre">${enBrefDe(p) ? `<span class="sur-titre-officiel">${titreOfficiel(p)}</span><span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(enBrefDe(p))}` : titreOfficiel(p)}</span>
+            <span class="nb-ligne-etape${p.etape === 5 ? ' nb-ligne-sanctionne' : ''}">${mot(`etape.${p.etape || 1}`)}</span>
+            <svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+          <div class="nb-ligne-corps"><div><div class="nb-ligne-sur">${mot('recents.clair')}</div><div data-role="points"></div></div>
+            <div class="nb-ligne-meta">${p.derniereActivite ? `<div>${date(p.derniereActivite)}</div>` : ''}<a href="${echapper(lienProjet(p))}">${mot('recents.fiche')}</a></div></div>
+        </details>`)
         .join('');
+      const remplir = async (d) => {
+        const z = d.querySelector('[data-role="points"]');
+        if (z.dataset.rempli) return;
+        z.dataset.rempli = '1';
+        const n = d.dataset.numero;
+        const r = (await chargerResumes(langue))?.[n] ?? (langue === 'fr' ? (await chargerResumes('en'))?.[n] : null);
+        const points = r ? (r.p?.length ? r.p : (r.a ?? []).map((x) => x.t)) : [];
+        z.innerHTML = points.length ? `<ul>${points.slice(0, 3).map((x) => `<li>${echapper(x)}</li>`).join('')}</ul>` : `<p>${mot('projet.sansResume')}</p>`;
+      };
+      const lignes = [...liste.querySelectorAll('details')];
+      lignes.forEach((d) => {
+        if (d.open) remplir(d);
+        d.addEventListener('toggle', () => {
+          if (!d.open || !d.isConnected) return;
+          remplir(d);
+          lignes.forEach((x) => { if (x !== d) x.open = false; });
+        });
+      });
     };
     dessiner();
     zone.hidden = false;
