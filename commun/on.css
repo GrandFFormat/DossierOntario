@@ -1590,8 +1590,9 @@ h1,h2,h3,.titre-vue,.grand-titre,.titre-groupe,.titre-case,.titre-lex,.defis-tit
 @media (max-width:640px){
   .bouton-menu{display:grid; place-items:center; width:44px; height:44px; margin-left:auto; padding:0; border:1px solid var(--nb-filet); background:none; color:var(--ink); cursor:pointer;}
   .bouton-menu svg{width:22px; height:22px;}
-  .entete-rang{padding-top:8px; padding-bottom:8px; gap:10px;}
-  .entete-rang > .onglets,.entete-rang > .controles{display:none;}
+  .entete-rang:has(.bouton-menu){padding-top:8px; padding-bottom:8px; gap:10px;}
+  /* seulement là où le bouton existe : ottawa/ancien n'en a pas */
+  .bouton-menu ~ .onglets,.bouton-menu ~ .controles{display:none;}
   .entete.menu-ouvert .entete-rang > .onglets{display:flex; flex-direction:column; align-items:center; flex-basis:100%; order:3; margin:0 !important;}
   .entete.menu-ouvert .entete-rang > .onglets a{font-size:18px; padding:9px 12px;}
   .entete.menu-ouvert .entete-rang > .controles{display:flex; order:4; flex-basis:100%; justify-content:center; padding:12px 0; border-top:1px solid var(--nb-filet);}
