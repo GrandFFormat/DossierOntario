@@ -124,7 +124,7 @@ jobs:
         continue-on-error: true
         run: node scrapers/on-enbref.js
 
-      # Les séances de la Chambre ont leur propre petit travail quotidien : seances.yml.
+      # Les séances de la Chambre : seances.yml, arrêté le 29 déc. 2026 (à la main seulement).
 
       - name: Préparer les données du site et les pages
         run: npm run build

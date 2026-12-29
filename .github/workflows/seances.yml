@@ -3,13 +3,12 @@
 # Le grand rafraîchissement (refresh.yml) ne passe que le lundi et prend 50 minutes. Ce petit travail
 # ne lit que la liste des séances et les nouvelles transcriptions (scrapers/hansard-resumes.js), résume
 # chaque séance UNE fois (environ 0,20 $ US) et ne publie que data/site/hansard-resumes.json, lu
-# directement par commun/seances.js. Un jour sans séance : rien à résumer, rien ne coûte.
+# par la fenêtre « À l'Assemblée » de l'accueil, retirée le 29 déc. 2026. ARRÊTÉ ce jour-là (Martin) :
+# plus d'horaire, plus de frais. Il se relance à la main (workflow_dispatch) si la fenêtre revient.
 
 name: Séances de la Chambre
 
 on:
-  schedule:
-    - cron: '45 11 * * *' # 7 h 45 (heure de l'Est), chaque jour
   workflow_dispatch:
 
 permissions:
