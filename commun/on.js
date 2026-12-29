@@ -251,11 +251,11 @@
       'projets.prive': 'Private', 'projets.sanctionne': 'Became law', 'projets.encours': 'In progress',
       'projets.aucun': 'No bill matches.',
       'projets.recent': 'Recent activity', 'projets.sansDate': 'No known activity date',
-      'recents.titre': 'Also active recently',
+      'recents.titre': 'Recently active in the Legislature',
       'recents.indice': '↓ Click anywhere in a card to read what the bill does ↓',
-      'recents.tous': 'See more on the bills page →',
+      'recents.tous': 'See all →', 'recents.avant': 'Previous bills', 'recents.apres': 'Next bills', 'recents.rang': (a, b, n) => `${a} to ${b} of ${n}`, 'recents.activite': 'Last activity', 'kicker.projets': 'Bills', 'motions.kicker': 'Journal',
       'neuf.titre': 'What’s new', 'neuf.sous': 'The latest real activity at the Legislature',
-      'motions.titre': 'Latest motions', 'motions.sous': 'Recorded votes on motions, newest first. The Assembly publishes the number and who moved it; the full text is on ola.org.', 'motions.par': (n) => `moved by ${n}`, 'motions.plus': '5 more', 'motions.pour': (p, c) => `${p} for, ${c} against`, 'motions.lire': 'Read on ola.org ↗',
+      'motions.titre': 'What actually happened', 'motions.sous': 'Recorded votes on motions, newest first. The Assembly publishes the number and who moved it; the full text is on ola.org.', 'motions.par': (n) => `moved by ${n}`, 'motions.plus': '5 more', 'motions.pour': (p, c) => `${p} for, ${c} against`, 'motions.lire': 'Read on ola.org ↗',
       'neuf.relache': (fin, retour) => `The House has not sat since ${fin}; it returns on ${retour}. That is normal — committees can still sit in the meantime, and their work is below.`,
       'neuf.relacheSansRetour': (fin) => `The House has not sat since ${fin}, and no return date has been announced. Committees can still sit in the meantime; their work is below.`,
       'neuf.normal': 'The latest days on which a bill moved or a committee sat, from the official record.',
@@ -269,9 +269,6 @@
       'petitions.anglais': 'The Assembly publishes this index in English only.',
       'petitions.bouton': 'How to petition — on ola.org', 'petitions.index': 'The full index on ola.org',
       'projet.numero': (n) => `Bill ${n}`,
-      'actifs.titre': 'Most active bills', 'actifs.plus': 'See more',
-      'actifs.sous': 'Ranked by the number of days with recorded activity this session, from the official record at ola.org.',
-      'actifs.jours': (n) => `${n} day${n > 1 ? 's' : ''} of activity`,
       'partage.titre': 'Share:', 'partage.copier': 'Copy the link', 'partage.sur': (r) => `Share on ${r}`,
       'partage.texte': (num, titre) => `Bill ${num} — ${titre}`, 'partage.numero': (num) => `Bill ${num}`,
       'projets.compte': (n) => `${n} bill${n > 1 ? 's' : ''}`,
@@ -556,11 +553,11 @@
       'projets.prive': "D'intérêt privé", 'projets.sanctionne': 'Devenu loi', 'projets.encours': 'En cours',
       'projets.aucun': 'Aucun projet ne correspond.',
       'projets.recent': 'Activité récente', 'projets.sansDate': 'Aucune date d’activité connue',
-      'recents.titre': 'Aussi actifs récemment',
+      'recents.titre': 'Récemment actifs à l’Assemblée',
       'recents.indice': '↓ Cliquez n’importe où dans une carte pour voir ce que fait le projet ↓',
-      'recents.tous': 'Voir plus dans la page des projets de loi →',
+      'recents.tous': 'Voir tout →', 'recents.avant': 'Projets précédents', 'recents.apres': 'Projets suivants', 'recents.rang': (a, b, n) => `${a} à ${b} sur ${n}`, 'recents.activite': 'Dernière activité', 'kicker.projets': 'Projets de loi', 'motions.kicker': 'Journal',
       'neuf.titre': 'Quoi de neuf', 'neuf.sous': 'Les dernières activités réelles à l’Assemblée',
-      'motions.titre': 'Dernières motions', 'motions.sous': 'Les votes nominatifs sur des motions, du plus récent au plus ancien. L’Assemblée publie le numéro et qui l’a proposée ; le texte complet est sur ola.org.', 'motions.par': (n) => `proposée par ${n}`, 'motions.plus': '5 de plus', 'motions.pour': (p, c) => `${p} pour, ${c} contre`, 'motions.lire': 'Lire sur ola.org ↗',
+      'motions.titre': 'Ce qui s’est vraiment passé', 'motions.sous': 'Les votes nominatifs sur des motions, du plus récent au plus ancien. L’Assemblée publie le numéro et qui l’a proposée ; le texte complet est sur ola.org.', 'motions.par': (n) => `proposée par ${n}`, 'motions.plus': '5 de plus', 'motions.pour': (p, c) => `${p} pour, ${c} contre`, 'motions.lire': 'Lire sur ola.org ↗',
       'neuf.relache': (fin, retour) => `La Chambre n’a pas siégé depuis le ${fin} ; elle reprend le ${retour}. C’est normal — les comités peuvent siéger entre-temps, et leur travail est ci-dessous.`,
       'neuf.relacheSansRetour': (fin) => `La Chambre n’a pas siégé depuis le ${fin}, et aucune date de reprise n’est annoncée. Les comités peuvent siéger entre-temps ; leur travail est ci-dessous.`,
       'neuf.normal': 'Les dernières journées où un projet a bougé ou un comité a siégé, d’après le compte rendu officiel.',
@@ -574,9 +571,6 @@
       'petitions.anglais': 'L’Assemblée publie cet index en anglais seulement.',
       'petitions.bouton': 'Comment présenter une pétition — sur ola.org', 'petitions.index': 'L’index complet sur ola.org',
       'projet.numero': (n) => `Projet ${n}`,
-      'actifs.titre': 'Projets de loi les plus actifs', 'actifs.plus': 'Voir plus',
-      'actifs.sous': 'Classés selon le nombre de jours d’activité consignés cette session au registre officiel d’ola.org.',
-      'actifs.jours': (n) => `${n} jour${n > 1 ? 's' : ''} d’activité`,
       'partage.titre': 'Partager :', 'partage.copier': 'Copier le lien', 'partage.sur': (r) => `Partager sur ${r}`,
       'partage.texte': (num, titre) => `Projet de loi ${num} — ${titre}`, 'partage.numero': (num) => `Projet de loi ${num}`,
       'projets.compte': (n) => `${n} projet${n > 1 ? 's' : ''} de loi`,
@@ -1075,7 +1069,7 @@
           .join('')}</div></div>`;
     }
 
-    bandeActifs().then(recentsAccueil, recentsAccueil);
+    recentsAccueil();
     nouvellesAccueil(a);
   };
 
@@ -1106,14 +1100,18 @@
     let montrees = 5;
     const ligneMotion = (m) => {
       const adoptee = /carried/i.test(m.resultatEn ?? '');
-      return `<li><b>${echapper(selonLangue(m.sujetEn, m.sujetFr))}</b> <span class="legende">· ${mot('motions.par', echapper(selonLangue(m.parEn, m.parFr)))}</span><br>
-        <span class="motion-res ${adoptee ? 'motion-adoptee' : 'motion-rejetee'}">${echapper(selonLangue(m.resultatEn, m.resultatFr))}</span>
-        <span class="legende">${mot('motions.pour', m.pour, m.contre)} · ${date(m.date)}</span>
-        <a class="lien-source" href="${echapper(selonLangue(m.url, m.urlFr ?? m.url))}" target="_blank" rel="noopener">${mot('motions.lire')}</a></li>`;
+      return `<div class="nb-vote"><p class="nb-vote-tete"><span class="nb-resultat nb-resultat-${adoptee ? 'oui' : 'non'}">${echapper(selonLangue(m.resultatEn, m.resultatFr).toLowerCase())}</span> ${mot('motions.pour', m.pour, m.contre)}</p>
+        <p class="nb-vote-sujet">${echapper(selonLangue(m.sujetEn, m.sujetFr))} · ${mot('motions.par', echapper(selonLangue(m.parEn, m.parFr)))}</p>
+        <a class="lien-source" href="${echapper(selonLangue(m.url, m.urlFr ?? m.url))}" target="_blank" rel="noopener">${mot('motions.lire')}</a></div>`;
     };
     const dessinerMotions = () => {
       const z = zone.querySelector('[data-role="neuf"]');
-      z.innerHTML = `<ul class="liste-neuf liste-motions">${motions.slice(0, montrees).map(ligneMotion).join('')}</ul>
+      const jours = [];
+      for (const m of motions.slice(0, montrees)) {
+        const d = jours[jours.length - 1];
+        if (d?.date === m.date) d.items.push(m); else jours.push({ date: m.date, items: [m] });
+      }
+      z.innerHTML = `${jours.map((j) => `<div class="nb-jour"><p class="nb-jour-date">${date(j.date)}</p>${j.items.map(ligneMotion).join('')}</div>`).join('')}
         ${montrees < motions.length ? `<button type="button" class="bouton-trait motions-plus" data-mesure="on-motions-plus"><span>${mot('motions.plus')}</span> <span aria-hidden="true">↓</span></button>` : ''}`;
       z.querySelector('.motions-plus')?.addEventListener('click', () => { montrees += 5; dessinerMotions(); });
     };
@@ -1147,105 +1145,84 @@
     zone.hidden = false;
   }
 
-  // Sous la bande jaune, comme sur DossierQuébec : les quatre projets qui ont bougé le plus
-  // récemment, avec EXACTEMENT la carte de la page des projets (carteProjet) — elle s'ouvre
-  // d'un clic, montre le résumé en clair et le partage.
+  // La carte de l'accueil (norme de DossierAlberta, 28 déc. 2026). coin : ce qui va en haut à droite.
+  function carteAccueil(p, coin) {
+    const c = enBrefDe(p);
+    return `<article class="actif-carte" data-numero="${echapper(p.numero)}">
+      <div class="actif-tete"><span class="actif-numero">${mot('projet.numero', echapper(p.numero))}</span>${coin}</div>
+      ${c ? `<div class="sur-titre-officiel">${titreOfficiel(p)}</div>` : ''}
+      <h3 class="actif-titre"><a href="${echapper(lienProjet(p))}">${c ? `<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}` : titreOfficiel(p)}</a></h3>
+      <p class="actif-etape">${echapper(p.etape === 5 ? mot('projets.sanctionne') : mot(`groupe.${p.etape}`))}${p.derniereActivite ? ` · ${date(p.derniereActivite)}` : ''}</p>
+      <div class="partage">${boutonsPartage()}</div>
+    </article>`;
+  }
+
+  // Trois cartes à la fois. La hauteur du plus long texte de la liste est réservée dans chaque carte :
+  // rien n'est coupé et la boîte ne saute pas d'une page à l'autre. Remesuré si la largeur change.
+  function grilleCartes(grille, cartes, coin) {
+    let page = 0, largeur = 0;
+    const pages = Math.max(1, Math.ceil(cartes.length / 3));
+    const dessiner = () => {
+      if (grille.clientWidth) {
+        largeur = grille.clientWidth;
+        grille.innerHTML = cartes.map((p) => carteAccueil(p, coin(p))).join('');
+        for (const [jeton, sel] of [['--carte-officiel', '.sur-titre-officiel'], ['--carte-titre', '.actif-titre']]) {
+          grille.style.setProperty(jeton, '0px');
+          const max = Math.max(0, ...[...grille.querySelectorAll(sel)].map((x) => x.getBoundingClientRect().height));
+          grille.style.setProperty(jeton, `${Math.ceil(max)}px`);
+        }
+      }
+      grille.innerHTML = cartes.slice(page * 3, page * 3 + 3).map((p) => carteAccueil(p, coin(p))).join('');
+    };
+    // onclick : la vue est redessinée à chaque changement de langue, l'écouteur ne doit pas s'empiler.
+    grille.onclick = (e) => {
+      const b = e.target.closest('button');
+      const numero = e.target.closest('.actif-carte')?.dataset.numero;
+      const p = cartes.find((x) => String(x.numero) === numero);
+      if (!p) return;
+      if (b?.dataset.partage) partager(numero, selonLangue(p.titreEn, p.titreFr) ?? '', b.dataset.partage, b, p);
+      else if (!b && !e.target.closest('a')) location.href = lienProjet(p);
+    };
+    grille._observateur?.disconnect();
+    if (window.ResizeObserver) {
+      grille._observateur = new ResizeObserver(() => { if (grille.clientWidth && grille.clientWidth !== largeur) dessiner(); });
+      grille._observateur.observe(grille);
+    }
+    // La police arrive parfois après le premier rendu : les lignes ne se coupent plus au même endroit.
+    if (document.fonts && document.fonts.status !== 'loaded') document.fonts.ready.then(dessiner);
+    dessiner();
+    return { pages, tourner: (pas) => { page = (page + pas + pages) % pages; dessiner(); return page; } };
+  }
+
+  // Les neuf projets qui ont bougé le plus récemment ; les flèches montrent les suivants.
   async function recentsAccueil() {
     const zone = document.querySelector('[data-role="recents"]');
     if (!zone) return;
     const projets = DONNEES.bills?.projets ?? (await chargerProjets());
     if (!projets) return;
-    const liste = zone.querySelector('[data-role="recents-liste"]');
-    const dessiner = () => {
-      // Les trois projets déjà montrés au-dessus ne sont pas répétés.
-      const dessus = new Set(plusActifs(projets).slice(0, 3).map((p) => p.numero));
-      liste.innerHTML = projets
-        .filter((p) => !dessus.has(p.numero))
-        .sort((a, b) => (b.derniereActivite ?? '').localeCompare(a.derniereActivite ?? ''))
-        .slice(0, 4)
-        // 28 déc. 2026 (Martin) : les rangées de DossierNBrunswick, qui se déplient sur place ;
-        // la première est ouverte, une seule à la fois.
-        .map((p, i) => `<details class="nb-ligne" data-numero="${echapper(p.numero)}"${i === 0 ? ' open' : ''}>
-          <summary><span class="nb-ligne-num">${selonLangue('No.', 'N°')} ${echapper(p.numero)}</span>
-            <span class="nb-ligne-titre">${enBrefDe(p) ? `<span class="sur-titre-officiel">${titreOfficiel(p)}</span><span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(enBrefDe(p))}` : titreOfficiel(p)}</span>
-            <span class="nb-ligne-etape${p.etape === 5 ? ' nb-ligne-sanctionne' : ''}">${mot(`etape.${p.etape || 1}`)}</span>
-            <svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
-          <div class="nb-ligne-corps"><div><div class="nb-ligne-sur">${mot('recents.clair')}</div><div data-role="points"></div></div>
-            <div class="nb-ligne-meta">${p.derniereActivite ? `<div>${date(p.derniereActivite)}</div>` : ''}<a href="${echapper(lienProjet(p))}">${mot('recents.fiche')}</a></div></div>
-        </details>`)
-        .join('');
-      const remplir = async (d) => {
-        const z = d.querySelector('[data-role="points"]');
-        if (z.dataset.rempli) return;
-        z.dataset.rempli = '1';
-        const n = d.dataset.numero;
-        const r = (await chargerResumes(langue))?.[n] ?? (langue === 'fr' ? (await chargerResumes('en'))?.[n] : null);
-        const points = r ? (r.p?.length ? r.p : (r.a ?? []).map((x) => x.t)) : [];
-        z.innerHTML = points.length ? `<ul>${points.slice(0, 3).map((x) => `<li>${echapper(x)}</li>`).join('')}</ul>` : `<p>${mot('projet.sansResume')}</p>`;
-      };
-      const lignes = [...liste.querySelectorAll('details')];
-      lignes.forEach((d) => {
-        if (d.open) remplir(d);
-        d.addEventListener('toggle', () => {
-          if (!d.open || !d.isConnected) return;
-          remplir(d);
-          lignes.forEach((x) => { if (x !== d) x.open = false; });
-        });
-      });
-    };
-    dessiner();
+    const cartes = [...projets]
+      .sort((a, b) => (b.derniereActivite ?? '').localeCompare(a.derniereActivite ?? ''))
+      .slice(0, 9);
+    const court = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString(langue === 'fr' ? 'fr-CA' : 'en-CA', { day: 'numeric', month: 'short' });
     zone.hidden = false;
+    const g = grilleCartes(zone.querySelector('[data-role="recents-liste"]'), cartes,
+      (p) => (p.derniereActivite ? `<span class="actif-date" title="${mot('recents.activite')}">${court(p.derniereActivite)}</span>` : ''));
+    const pager = zone.querySelector('[data-role="recents-pager"]');
+    const rang = (page) => { zone.querySelector('[data-role="recents-rang"]').textContent = mot('recents.rang', page * 3 + 1, Math.min(cartes.length, page * 3 + 3), cartes.length); };
+    pager.hidden = g.pages < 2;
+    pager.querySelectorAll('button').forEach((b) => {
+      b.setAttribute('aria-label', mot(b.dataset.pas === '1' ? 'recents.apres' : 'recents.avant'));
+      b.onclick = () => rang(g.tourner(Number(b.dataset.pas)));
+    });
+    rang(0);
   }
 
-  // ---------------------------------------------------------------- les projets les plus actifs
-  // Remplace la bande des projets challengés (Martin, 28 déc. 2026). Trois à la fois, neuf en tout.
   let _projetsP = null;
   const chargerProjets = () =>
     (_projetsP ??= fetch('/data/site/bills.json')
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null)
       .then((d) => { if (!d) _projetsP = null; return d?.projets ?? null; }));
-
-  const plusActifs = (projets) => [...projets]
-    .filter((p) => p.jours > 0)
-    .sort((a, b) => b.jours - a.jours || b.evenements - a.evenements || String(a.numero).localeCompare(String(b.numero), 'en', { numeric: true }))
-    .slice(0, 9);
-
-  async function bandeActifs() {
-    const bande = document.querySelector('[data-role="actifs"]');
-    if (!bande) return;
-    const projets = await chargerProjets();
-    if (!projets) return;
-    const liste = bande.querySelector('[data-role="actifs-liste"]');
-    const cartes = plusActifs(projets);
-    const pages = Math.ceil(cartes.length / 3);
-    let page = 0;
-    const dessiner = () => {
-      liste.innerHTML = `<div class="actifs-grille">${cartes.slice(page * 3, page * 3 + 3).map((p) => {
-        const c = enBrefDe(p);
-        return `<article class="actif-carte" data-numero="${echapper(p.numero)}">
-          <div class="actif-tete"><span class="actif-numero">${mot('projet.numero', echapper(p.numero))}</span>
-            <span class="pastille">${mot('actifs.jours', p.jours)}</span></div>
-          ${c ? `<div class="sur-titre-officiel">${titreOfficiel(p)}</div>` : ''}
-          <h3 class="actif-titre"><a href="${echapper(lienProjet(p))}">${c ? `<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}` : titreOfficiel(p)}</a></h3>
-          <p class="actif-etape">${echapper(p.etape === 5 ? mot('projets.sanctionne') : mot(`groupe.${p.etape}`))}${p.derniereActivite ? ` · ${date(p.derniereActivite)}` : ''}</p>
-          <div class="partage">${boutonsPartage()}</div>
-        </article>`;
-      }).join('')}</div>${pages > 1 ? `<button type="button" class="filtre actifs-plus" data-role="actifs-plus">${mot('actifs.plus')} →</button>` : ''}`;
-    };
-    // onclick : la vue est redessinée à chaque changement de langue, l'écouteur ne doit pas s'empiler.
-    liste.onclick = (e) => {
-      const b = e.target.closest('button');
-      const numero = e.target.closest('.actif-carte')?.dataset.numero;
-      if (b?.dataset.role === 'actifs-plus') { page = (page + 1) % pages; dessiner(); return; }
-      const p = cartes.find((x) => String(x.numero) === numero);
-      if (!p) return;
-      if (b?.dataset.partage) partager(numero, selonLangue(p.titreEn, p.titreFr) ?? '', b.dataset.partage, b, p);
-      else if (!b && !e.target.closest('a')) location.href = lienProjet(p);
-    };
-    dessiner();
-    bande.hidden = false;
-  }
 
   // ---------------------------------------------------------------- la carte d'un projet
   // Partagée par la page des projets et l'accueil (« Recently active bills ») : une seule carte,

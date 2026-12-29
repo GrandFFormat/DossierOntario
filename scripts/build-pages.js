@@ -40,40 +40,40 @@ const PAGES = [
     </div>
   </div>
 </div>`,
-    // Le design de DossierNBrunswick (Martin, 28 déc. 2026) : projets les plus actifs, projets récents
-    // (2/3) avec les sièges et la commandite (1/3), motions en bande de couleur.
-    bandesBas: `<div class="bande bande-actifs" data-role="actifs" hidden>
-  <div class="colonne">
-    <h2 class="titre-case" data-i18n="actifs.titre">Most active bills</h2>
-    <p class="actifs-sous" data-i18n="actifs.sous">Ranked by the number of days with recorded activity this session, from the official record at ola.org.</p>
-    <div data-role="actifs-liste"></div>
-  </div>
-</div>
-<div class="colonne nb-recents">
+    // Le design de DossierAlberta (Martin, 28 déc. 2026) : projets récents en
+    // trois cartes, le Journal des motions en frise, puis les sièges et la commandite côte à côte.
+    bandesBas: `<div class="colonne nb-cartes">
   <section class="recents-accueil" data-role="recents" hidden>
-    <h2 class="titre-case" data-i18n="recents.titre">Also active recently</h2>
-    <div data-role="recents-liste"></div>
-    <a class="lien-source" href="/bills" data-i18n="recents.tous">All bills →</a>
-  </section>
-  <div class="nb-recents-cote">
-    <div class="boite-sieges" data-role="sieges"></div>
-    <div class="nb-boite nb-commandite">
-      <p class="promo-sur" data-i18n="commandite.sur">Sponsorship</p>
-      <h2 data-i18n="commandite.h">Sponsor your city</h2>
-      <p class="promo-texte" data-i18n="commandite.p">Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.</p>
-      <a class="hero-cta" href="/represente-ta-ville" data-i18n="commandite.cta">Sponsor →</a>
+    <div class="nb-tete">
+      <div><p class="nb-kicker" data-i18n="kicker.projets">Bills</p>
+        <h2 class="titre-case" data-i18n="recents.titre">Recently active in the Legislature</h2></div>
+      <div class="nb-outils">
+        <div class="nb-pager" data-role="recents-pager" hidden><span data-role="recents-rang" aria-live="polite"></span>
+          <button type="button" data-pas="-1" aria-label="Previous bills">‹</button>
+          <button type="button" data-pas="1" aria-label="Next bills">›</button></div>
+        <a class="lien-source" href="/bills" data-i18n="recents.tous">See all →</a>
+      </div>
     </div>
-  </div>
+    <div class="actifs-grille" data-role="recents-liste"></div>
+  </section>
 </div>
-<div class="bande-motions"><div class="colonne">
-  <section class="cases">
-    <div class="case" data-role="nouvelles" hidden>
-      <h2 class="titre-case" data-i18n="motions.titre">Latest motions</h2>
-      <p class="legende" data-i18n="motions.sous">Recorded votes on motions, newest first.</p>
-      <div data-role="neuf"></div>
-    </div>
-  </section>
-</div></div>`,
+<div class="colonne nb-journal" data-role="nouvelles" hidden>
+  <div>
+    <p class="nb-kicker" data-i18n="motions.kicker">Journal</p>
+    <h2 class="titre-case" data-i18n="motions.titre">What actually happened</h2>
+    <p class="nb-fil" data-i18n="motions.sous">Recorded votes on motions, newest first.</p>
+  </div>
+  <div class="nb-frise" data-role="neuf"></div>
+</div>
+<div class="colonne nb-boites">
+  <div class="boite-sieges" data-role="sieges"></div>
+  <div class="nb-boite nb-commandite">
+    <p class="promo-sur" data-i18n="commandite.sur">Sponsorship</p>
+    <h2 data-i18n="commandite.h">Sponsor your city</h2>
+    <p class="promo-texte" data-i18n="commandite.p">Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.</p>
+    <a class="hero-cta" href="/represente-ta-ville" data-i18n="commandite.cta">Sponsor →</a>
+  </div>
+</div>`,
     contenu: `  <section class="affiche">
     <div class="aff-titre">
       <p class="aff-session" data-role="legislature"></p>

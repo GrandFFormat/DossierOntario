@@ -37,8 +37,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#C8102E">
 <script>/* langue et thème avant le premier affichage : pas d'éclair rouge en français */try{var h=document.documentElement,l=localStorage.getItem("dossier:langue"),m=localStorage.getItem("dossier:theme");if(l==="fr"||l==="en")h.lang=l;if(m==="dark"||m==="light")h.dataset.theme=m;}catch(e){}</script>
-<link rel="stylesheet" href="/commun/on.css?v=73d032c29e">
-<script src="/commun/on.js?v=f39a1e2592" defer></script>
+<link rel="stylesheet" href="/commun/on.css?v=2e68c879d8">
+<script src="/commun/on.js?v=13651700f1" defer></script>
 <script src="/commun/audiences.js" defer></script>
 <script src="/commun/seances.js" defer></script>
 </head>
@@ -128,38 +128,38 @@
   <section data-vue="accueil"></section>
 </main>
 
-<div class="bande bande-actifs" data-role="actifs" hidden>
-  <div class="colonne">
-    <h2 class="titre-case" data-i18n="actifs.titre">Most active bills</h2>
-    <p class="actifs-sous" data-i18n="actifs.sous">Ranked by the number of days with recorded activity this session, from the official record at ola.org.</p>
-    <div data-role="actifs-liste"></div>
-  </div>
-</div>
-<div class="colonne nb-recents">
+<div class="colonne nb-cartes">
   <section class="recents-accueil" data-role="recents" hidden>
-    <h2 class="titre-case" data-i18n="recents.titre">Also active recently</h2>
-    <div data-role="recents-liste"></div>
-    <a class="lien-source" href="/bills" data-i18n="recents.tous">All bills →</a>
-  </section>
-  <div class="nb-recents-cote">
-    <div class="boite-sieges" data-role="sieges"></div>
-    <div class="nb-boite nb-commandite">
-      <p class="promo-sur" data-i18n="commandite.sur">Sponsorship</p>
-      <h2 data-i18n="commandite.h">Sponsor your city</h2>
-      <p class="promo-texte" data-i18n="commandite.p">Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.</p>
-      <a class="hero-cta" href="/represente-ta-ville" data-i18n="commandite.cta">Sponsor →</a>
+    <div class="nb-tete">
+      <div><p class="nb-kicker" data-i18n="kicker.projets">Bills</p>
+        <h2 class="titre-case" data-i18n="recents.titre">Recently active in the Legislature</h2></div>
+      <div class="nb-outils">
+        <div class="nb-pager" data-role="recents-pager" hidden><span data-role="recents-rang" aria-live="polite"></span>
+          <button type="button" data-pas="-1" aria-label="Previous bills">‹</button>
+          <button type="button" data-pas="1" aria-label="Next bills">›</button></div>
+        <a class="lien-source" href="/bills" data-i18n="recents.tous">See all →</a>
+      </div>
     </div>
+    <div class="actifs-grille" data-role="recents-liste"></div>
+  </section>
+</div>
+<div class="colonne nb-journal" data-role="nouvelles" hidden>
+  <div>
+    <p class="nb-kicker" data-i18n="motions.kicker">Journal</p>
+    <h2 class="titre-case" data-i18n="motions.titre">What actually happened</h2>
+    <p class="nb-fil" data-i18n="motions.sous">Recorded votes on motions, newest first.</p>
+  </div>
+  <div class="nb-frise" data-role="neuf"></div>
+</div>
+<div class="colonne nb-boites">
+  <div class="boite-sieges" data-role="sieges"></div>
+  <div class="nb-boite nb-commandite">
+    <p class="promo-sur" data-i18n="commandite.sur">Sponsorship</p>
+    <h2 data-i18n="commandite.h">Sponsor your city</h2>
+    <p class="promo-texte" data-i18n="commandite.p">Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.</p>
+    <a class="hero-cta" href="/represente-ta-ville" data-i18n="commandite.cta">Sponsor →</a>
   </div>
 </div>
-<div class="bande-motions"><div class="colonne">
-  <section class="cases">
-    <div class="case" data-role="nouvelles" hidden>
-      <h2 class="titre-case" data-i18n="motions.titre">Latest motions</h2>
-      <p class="legende" data-i18n="motions.sous">Recorded votes on motions, newest first.</p>
-      <div data-role="neuf"></div>
-    </div>
-  </section>
-</div></div>
 
 <!-- La bande rouge de fin, sur toutes les pages (refonte éditoriale du 30 sept. 2026). -->
 <section class="bande-rouge">
