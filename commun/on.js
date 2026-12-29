@@ -740,7 +740,7 @@
   // FR = franco-ontarien. Dessins simplifiés, à cette taille.
   const DRAPEAUX = {
     en: '<svg class="lg-drapeau" viewBox="0 0 28 14" aria-hidden="true"><path fill="#c8102e" d="M0 0h28v14H0z"/><path fill="#012169" d="M0 0h14v7H0z"/><path stroke="#fff" stroke-width="1.6" d="M0 0l14 7M14 0L0 7"/><path stroke="#c8102e" stroke-width=".6" d="M0 0l14 7M14 0L0 7"/><path stroke="#fff" stroke-width="2.400" d="M7 0v7M0 3.500h14"/><path stroke="#c8102e" stroke-width="1.300" d="M7 0v7M0 3.500h14"/><path fill="#00613c" d="M18 3h6v5q0 2-3 3-3-1-3-3z"/><path fill="#fff" d="M18 3h6v2.400h-6z"/><path stroke="#c8102e" stroke-width=".8" d="M21 3v2.400M18 4.200h6"/></svg>',
-    fr: '<svg class="lg-drapeau" viewBox="0 0 28 14" aria-hidden="true"><path fill="#fff" d="M0 0h28v14H0z"/><path fill="#00613c" d="M0 0h14v14H0z"/><image href="/commun/lys.png" x="3" y="1" width="8" height="12"/><g fill="#00613c" transform="translate(21 7.500)"><path id="t" d="M0 0q-2.600-2.400 0-5 2.600 2.600 0 5z"/><path transform="rotate(120)" d="M0 0q-2.600-2.400 0-5 2.600 2.600 0 5z"/><path transform="rotate(240)" d="M0 0q-2.600-2.400 0-5 2.600 2.600 0 5z"/></g></svg>'.replace(' id="t"', ''),
+    fr: '<svg class="lg-drapeau" viewBox="0 0 28 14" aria-hidden="true"><path fill="#fff" d="M0 0h28v14H0z"/><path fill="#00613c" d="M0 0h14v14H0z"/><image href="/commun/lys.svg" x="3" y="1.700" width="8" height="10.600"/><image href="/commun/trille.svg" x="16" y="2.700" width="10" height="9.130"/></svg>',
   };
   function appliquerLangue() {
     document.documentElement.lang = langue;

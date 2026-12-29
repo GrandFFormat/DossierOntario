@@ -1530,7 +1530,7 @@ main.colonne > .affiche{display:grid; grid-template-columns:repeat(3,minmax(0,1f
 .aff-session{margin:0 0 14px; font-family:var(--nb-titre); font-weight:600; font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:#fff;}
 .affiche .titre-une{position:relative; z-index:1; margin:0; font-size:clamp(40px,5vw,66px); line-height:.98; color:#fff;}
 .aff-titre::after{content:''; position:absolute; right:26px; bottom:26px; width:132px; height:162px; background:url(/commun/ecusson.svg) center / contain no-repeat;}
-html[lang="fr"] .aff-titre::after{width:122px; height:177px; background:url(/commun/lys.png) center / contain no-repeat;}
+html[lang="fr"] .aff-titre::after{width:122px; height:177px; background:url(/commun/lys.svg) center / contain no-repeat;}
 .aff-texte{display:flex; flex-direction:column; justify-content:space-between; gap:32px; padding:56px 40px; background:var(--paper);}
 .affiche .chapo{margin:0; font-size:20px; line-height:1.45;}
 .affiche .boutons-une{margin:0;}
