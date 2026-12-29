@@ -531,17 +531,6 @@ body:not(.pret) main.colonne{min-height:100vh;}
 /* ---------- Challenger et partager (page des projets de loi) ----------
    Mêmes gestes et même allure que sur DossierQuébec : un bouton plein pour le geste, trois
    petits carrés pour le partage, et le compteur en pastille noire et jaune dans la tête. */
-.pastille-defi{background:#131313; border-color:#fff; color:#FFD24D;} /* Fixe : en sombre, --yellow devient #262624 et le chiffre disparaissait (Martin, 19 nov. 2026). */
-.defi{display:flex; flex-direction:column; gap:8px; border-top:2px dashed var(--line-soft); padding-top:12px;}
-.defi-indice{text-transform:none; letter-spacing:0; line-height:1.4;}
-.bouton-defi{
-  background:var(--card); color:var(--ink); border:3px solid var(--line); box-shadow:var(--shadow);
-  padding:10px 14px; cursor:pointer; font-family:'Archivo Narrow',sans-serif; font-weight:800;
-  font-size:12.5px; text-transform:uppercase; letter-spacing:.06em;
-}
-.bouton-defi:hover{background:var(--yellow); color:#131313;}
-.bouton-defi.actif{background:var(--yellow); color:#131313;}
-.bouton-defi:disabled{opacity:.6; cursor:wait;}
 .lien-mini{
   background:none; border:0; padding:0; cursor:pointer; color:var(--gold); font:inherit;
   text-decoration:underline; text-underline-offset:2px;
@@ -562,33 +551,9 @@ body:not(.pret) main.colonne{min-height:100vh;}
 
 /* ---------- La bande des projets challengés (accueil) ----------
    Même bande jaune que DossierQuébec : grand titre, trois cartes blanches à ombre dure. */
-.bande-defis{background:var(--yellow); color:#131313; border-top:3px solid #131313; border-bottom:3px solid #131313; padding:46px 0 50px;}
-.defis-titre{margin:0; font-weight:900; font-size:clamp(26px,3.6vw,42px); line-height:1.05; text-transform:uppercase; letter-spacing:-.01em;}
-.defis-sous{margin:8px 0 22px; font-size:14px; font-weight:600;}
-.defis-plus{margin:0 0 18px; background:#FFFFFF; color:#131313; border-color:#131313;}
-.defis-grille{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px;}
-.defi-carte{
-  background:#FFFFFF; color:#131313; border:3px solid #131313; box-shadow:6px 6px 0 #131313;
-  padding:18px 20px; display:flex; flex-direction:column; gap:10px; cursor:pointer;
-}
-.defi-carte-tete{display:flex; justify-content:space-between; align-items:center; gap:10px;}
-.defi-numero{font-weight:900; color:#C8102E; font-size:15px;}
-.defi-carte-titre{margin:0; font-weight:700; font-size:17px; line-height:1.3; flex:1;}
-.defi-etape{
-  margin:0; padding-top:10px; border-top:2px solid #131313; font-family:'Archivo Narrow',sans-serif;
-  font-weight:700; font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:#555550;
-}
-.defi-carte .bouton-defi{background:#FFFFFF; color:#131313; border-color:#131313;}
-.defi-carte .bouton-defi.actif{background:#131313; color:var(--yellow);}
-.defi-carte .bouton-partage{background:#FFFFFF; color:#131313; border-color:#131313;}
 .partage-gauche{justify-content:flex-start;}
-.defis-vide{background:#FFFFFF; border:2px dashed #131313; padding:22px; text-align:center; display:flex; flex-direction:column; align-items:center; gap:14px;}
-.defis-vide .bouton-defi{text-decoration:none; background:#FFFFFF; color:#131313; border-color:#131313;}
-@media (max-width:900px){ .defis-grille{grid-template-columns:1fr;} }
 /* « .bande .colonne » est en flex (l'icône à côté du texte de l'alerte) : la bande des
    projets challengés s'empile, titre au-dessus des cartes. Même spécificité, écrite après. */
-.bande-defis .colonne{display:block;}
-.bande-defis{margin:0;}
 
 /* Les projets récemment actifs, sous la bande jaune de l'accueil (mêmes cartes que /bills). */
 .recents-accueil{display:flex; flex-direction:column; gap:12px; padding-top:40px; padding-bottom:44px;}
@@ -850,7 +815,7 @@ body{font-size:15px;}
 .legende{color:var(--slate);}
 
 /* --- Cartes, encadrés, plis : des traits fins, pas d'ombre */
-.carte, .encadre, .createur, .section-pli > summary, .defi-carte, .titre-lex, .num-lex, .titre-lex .compte{
+.carte, .encadre, .createur, .section-pli > summary, .titre-lex, .num-lex, .titre-lex .compte{
   border:1px solid var(--line) !important; background:var(--paper) !important;}
 .encadre{background:var(--paper-2) !important;}
 .section-pli > summary{padding:16px 18px;}
@@ -858,10 +823,10 @@ body{font-size:15px;}
 .section-pli > summary .grand-titre::before{color:var(--rouge);}
 
 /* --- Boutons et filtres */
-.filtre, .bouton-source, .bouton-defi, .plus-projets, .bouton-partage{border:1px solid var(--line) !important; background:var(--paper) !important;
+.filtre, .bouton-source, .plus-projets, .bouton-partage{border:1px solid var(--line) !important; background:var(--paper) !important;
   color:var(--ink) !important; text-transform:none; font-family:'Archivo',sans-serif; font-weight:600;}
-.filtre:hover, .bouton-source:hover, .bouton-defi:hover, .plus-projets:hover, .bouton-partage:hover{background:var(--paper-2) !important; color:var(--rouge) !important;}
-.filtre.actif, .bouton-defi.actif{background:var(--ink) !important; color:var(--paper) !important;}
+.filtre:hover, .bouton-source:hover, .plus-projets:hover, .bouton-partage:hover{background:var(--paper-2) !important; color:var(--rouge) !important;}
+.filtre.actif{background:var(--ink) !important; color:var(--paper) !important;}
 .filtre-mode{color:var(--rouge) !important;}
 .bouton-plein, .bouton-trait{display:inline-flex; justify-content:space-between; align-items:center; gap:28px; min-width:190px;
   padding:9px 14px; font-weight:700; font-size:13.5px; text-decoration:none; border:1px solid var(--rouge);}
@@ -881,8 +846,6 @@ body{font-size:15px;}
 
 /* --- Bandes : plus de couleur pleine, des filets */
 .bande{border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-.bande-defis{background:var(--paper) !important; color:var(--ink) !important; border-top:1px solid var(--line) !important; border-bottom:1px solid var(--line) !important; margin-top:28px !important;}
-.defis-titre{font-weight:800 !important; text-transform:none !important; font-size:clamp(22px,2.4vw,30px) !important;}
 .bande-alerte{background:var(--paper-2); color:inherit; --ink:inherit; --paper:inherit; --card:inherit; --slate:inherit; --line:inherit; --gold:var(--rouge);}
 :root .bande-alerte{color:var(--ink);}
 
@@ -925,17 +888,6 @@ main.colonne > .une{margin-top:28px;}
 .rangee-chiffres span{display:block; font-weight:700; font-size:13.5px; margin-top:10px;}
 .rangee-chiffres small{display:block; color:var(--slate); font-size:12px; line-height:1.45; margin-top:3px;}
 
-.barre-etapes{display:flex; height:42px; margin:8px 0 14px;}
-.barre-etapes span{display:flex; align-items:flex-end; padding:0 0 7px 8px; font-weight:800; font-size:13px; min-width:28px;}
-.barre-etapes .etape-1{background:#D9D9D5; color:#161616;}
-.barre-etapes .etape-2{background:#A8A8A3; color:#161616;}
-.barre-etapes .etape-3{background:#555551; color:#fff;}
-.barre-etapes .etape-4{background:#1A1A1A; color:#fff;}
-.barre-etapes .etape-5{background:var(--rouge); color:#fff;}
-.noms-etapes{list-style:none; margin:0; padding:10px 0 0; border-top:1px solid var(--line-soft); display:grid; grid-template-columns:repeat(5,1fr); gap:10px;}
-.noms-etapes li{font-size:13px; font-weight:600;}
-.noms-etapes b{color:var(--rouge); font-size:11px; margin-right:4px;}
-.noms-etapes small{display:block; color:var(--slate); font-weight:400; font-size:11.5px; margin-top:2px;}
 
 .cles-votes{display:flex; align-items:center; gap:6px; font-size:12px; margin:-6px 0 12px;}
 .cle-pour, .cle-contre{width:10px; height:10px; display:inline-block;}
@@ -987,7 +939,6 @@ main.colonne > .une{margin-top:28px;}
   .rangee-chiffres, .grille-4, .pied-grille{grid-template-columns:1fr 1fr;}
   .rangee-chiffres .case:nth-child(3){border-left:0;}
   .rangee-chiffres .case:nth-child(n+3){border-top:1px solid var(--line);}
-  .noms-etapes{grid-template-columns:1fr 1fr;}
 }
 @media (max-width:520px){
   .rangee-chiffres, .grille-4, .pied-grille{grid-template-columns:1fr;}
@@ -1041,14 +992,7 @@ body:not([data-vue="accueil"]) .mission-rouge{display:none;}
 [data-role="nouvelles"] [data-role="neuf"] > .bouton-trait{margin-top:auto;}
 [data-role="nouvelles"] [data-role="neuf"] > .jour-neuf:last-of-type{margin-bottom:18px;}
 .vote-ligne{padding:16px 0 18px;}
-.bande-defis{padding:52px 0 58px !important; margin-top:40px !important;}
-.bande-defis .defis-sous{margin:8px 0 0;}
-.bande-defis [data-role="defis-liste"]{margin-top:26px;}
 /* Cartes challengées : suivre le thème (les titres disparaissaient en mode sombre). */
-.defi-carte{color:var(--ink) !important; border-color:var(--line) !important;}
-.defi-etape{border-top-color:var(--line-soft) !important;}
-.defi-numero{color:var(--rouge) !important;}
-.defi-carte .bouton-defi, .defi-carte .bouton-partage, .defis-plus{background:var(--paper) !important; color:var(--ink) !important; border-color:var(--line) !important;}
 [hidden]{display:none !important;}
 .barre-filtres .champ{min-width:min(100%,420px);}
 .aide-recherche{margin:0; font-size:13px; align-self:center;} .aide-recherche b{color:var(--rouge); font-weight:800;}
@@ -1322,14 +1266,7 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
 .plus-loin .sous-titre{margin-top:22px;}
 
 /* L'encadré des pétitions, comme sur DossierBC : fond jaune pâle, filet jaune à gauche. */
-.encadre-petitions{margin:28px 0; padding:14px 20px; background:#f7e9b4; color:#17202b; border-left:6px solid #FFD24D; font-size:15px; line-height:1.6;}
-.encadre-petitions a{color:#17202b; font-weight:600; text-decoration:underline;}
-.encadre-petitions a:last-child{white-space:nowrap;}
-:root[data-theme="dark"] .encadre-petitions{background:rgba(227,181,40,.14); color:var(--ink);}
-:root[data-theme="dark"] .encadre-petitions b, :root[data-theme="dark"] .encadre-petitions a{color:#F2CC5B;}
 /* Projets challengés : fond rouge, comme la bande rouge de fin (Martin, 16 nov. 2026). */
-.bande-defis{background:#A3221A !important; color:#fff !important; border-color:#A3221A !important;}
-.bande-defis > .colonne > :not([data-role="defis-liste"]), .bande-defis > .colonne > :not([data-role="defis-liste"]) *{color:#fff !important;}
 
 /* Projets récemment actifs sur l'accueil : les titres seulement (16 nov. 2026). */
 .titres-recents{list-style:none; margin:14px 0 16px; padding:0;}
@@ -1340,8 +1277,6 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
 /* De l’espace entre la bande des projets challengés et Quoi de neuf (Martin, 16 nov. 2026). */
 .cases:has(> [data-role="nouvelles"]){margin-top:48px;}
 /* L’encadré des pétitions collé à la fenêtre des séances, comme sur DossierBC (Martin, 16 nov. 2026). */
-.encadre-petitions:has(+ #seances){margin-bottom:0;}
-.encadre-petitions + #seances{margin-top:0;}
 
 /* Fiches de député·e·s (19 nov. 2026) : copie de la fiche de ministre de DossierQuébec
    (dq.css : .min-hero, .min-photo, .hero-sujet, .hero-h1-md, .min-fiche h2, .presence-pastille). */
@@ -1415,7 +1350,7 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
 
 /* « En bref » (19 déc. 2026, repris de DossierAlberta) : la phrase claire prend la place du
    titre officiel, qui passe dessous en petit. L’Ontario a ses propres classes : la carte est
-   .carte-titre et non .bill h3, et les projets défiés ont .defi-carte-titre. */
+   .carte-titre et non .bill h3, et les plus actifs ont .actif-titre. */
 .enbref-tag{
   font-family:'Archivo Narrow',sans-serif; font-weight:700; font-size:.72em;
   text-transform:uppercase; letter-spacing:.06em; color:var(--gold);
@@ -1432,9 +1367,8 @@ a.carte-lien:hover .carte-titre{color:var(--rouge);}
 :root[data-theme="dark"] :is(.lien-source, .lien-rouge, .depute-courriel, .depute-role, .carte-elu .role, .fil a, .pied-col a,
   .regles-suite a, .avis-reprise a, .bandeau-archive a, .archive-carte .lien-source, .pieces-ottawa a, .lien-mini, .eb-votes-plus, .eb-tout){color:#f9817f;}
 .carte-titre.carte-enbref{font-size:19px; line-height:1.3;}
-.defi-carte-titre.defi-enbref{font-size:17px; line-height:1.32;}
-/* Sur la carte des projets défiés, la place manque : le titre officiel tient en deux lignes. */
-.defi-carte .sur-titre-officiel{
+/* Sur la carte des projets les plus actifs, la place manque : le titre officiel tient en deux lignes. */
+.actif-carte .sur-titre-officiel{
   margin-bottom:4px;
   display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
 }
@@ -1512,15 +1446,15 @@ html[lang="fr"]{
 html[lang="fr"][data-theme="dark"]{--nb-rouge-encre:#7fd3a6; --gold:#7fd3a6; --gold-bg:#00613c; --gold-soft:#173d2b; --rouge:#00613c; --paper:#0d1b14; --paper-2:#11231a; --card:#162b20; --line-soft:#294536;}
 body{font-size:16px; line-height:1.5;}
 ::selection{background:var(--nb-jaune); color:#1d1f20;}
-h1,h2,h3,.titre-vue,.grand-titre,.titre-groupe,.titre-case,.titre-lex,.defis-titre,.regle-titre,.nl-carte h3,.comite-nom{font-family:var(--nb-titre) !important; font-weight:600 !important; letter-spacing:.01em !important;}
-.titre-vue,.grand-titre,.titre-groupe,.titre-case,.defis-titre{text-transform:uppercase !important; line-height:1.05 !important;}
+h1,h2,h3,.titre-vue,.grand-titre,.titre-groupe,.titre-case,.titre-lex,.regle-titre,.nl-carte h3,.comite-nom{font-family:var(--nb-titre) !important; font-weight:600 !important; letter-spacing:.01em !important;}
+.titre-vue,.grand-titre,.titre-groupe,.titre-case{text-transform:uppercase !important; line-height:1.05 !important;}
 .titre-vue{font-size:clamp(30px,3.6vw,44px); border-bottom:2px solid var(--nb-bleu); padding-bottom:10px;}
-.grand-titre,.titre-case,.defis-titre{font-size:28px !important;}
+.grand-titre,.titre-case{font-size:28px !important;}
 :root[data-theme="dark"] .titre-vue{border-bottom-color:var(--gold);}
-.carte-titre,.carte-titre.carte-enbref,.defi-carte-titre,.eb-carte h3{font-family:'Barlow',system-ui,sans-serif !important; font-weight:500 !important; letter-spacing:0 !important;}
+.carte-titre,.carte-titre.carte-enbref,.eb-carte h3{font-family:'Barlow',system-ui,sans-serif !important; font-weight:500 !important; letter-spacing:0 !important;}
 .legende,.sous-titre,.pastille,.etape,.depute-role{letter-spacing:.04em;}
 
-/* En-tête : le nom en Barlow Condensed, la province en couleur, les onglets numérotés. */
+/* En-tête : le nom en Barlow Condensed, la province en couleur, les onglets en capitales. */
 .ticker{background:var(--nb-bleu-fonce); color:#fff;}
 .ticker .ticker-piste{letter-spacing:.06em;}
 .ticker .ticker-piste *{color:#fff !important;}
@@ -1531,9 +1465,7 @@ h1,h2,h3,.titre-vue,.grand-titre,.titre-groupe,.titre-case,.titre-lex,.defis-tit
 .erable svg{width:24px; height:24px;}
 .erable{color:var(--nb-jaune);}
 .erable.est-rouge{color:var(--erable-rouge);}
-.onglets:not(.onglets-ville){counter-reset:onglet;}
 .entete-rang > .onglets a,.onglets a{font-family:var(--nb-titre); font-weight:600; font-size:14px; letter-spacing:.04em; text-transform:uppercase; border-bottom:0;}
-.onglets:not(.onglets-ville) a::before{counter-increment:onglet; content:counter(onglet,decimal-leading-zero); font-weight:400; font-size:11px; color:var(--nb-rouge-encre); margin-right:4px;}
 .onglets a.actif,:root[data-theme="dark"] .onglets a.actif{color:var(--gold);}
 .onglets a:hover:not(.actif){color:var(--nb-rouge-encre);}
 .controles{gap:8px !important;}
@@ -1548,7 +1480,7 @@ h1,h2,h3,.titre-vue,.grand-titre,.titre-groupe,.titre-case,.titre-lex,.defis-tit
 .marque .villes-menu ul{background:var(--card); border-color:var(--nb-filet); box-shadow:var(--shadow-lg) !important;}
 
 /* Cartes, encadrés, boutons : fond blanc, ombre douce, filet de couleur au survol. */
-.carte,.section-pli > summary,.defi-carte,.titre-lex,.comite,.archive-carte,.nl-carte,.regle,.createur,.dialogue,.introuvable{border:1px solid var(--nb-filet) !important; background:var(--card) !important; box-shadow:var(--shadow) !important;}
+.carte,.section-pli > summary,.titre-lex,.comite,.archive-carte,.nl-carte,.regle,.createur,.dialogue,.introuvable{border:1px solid var(--nb-filet) !important; background:var(--card) !important; box-shadow:var(--shadow) !important;}
 .encadre,.bill-lois,.bill-votes,.boite-activite{border:1px solid var(--nb-filet) !important; background:var(--paper-2) !important;}
 .carte-projet{border:0 !important; border-left:6px solid transparent !important;}
 .carte-projet:hover,.carte-projet:has(.projet-detail[open]){border-left-color:var(--nb-bleu) !important; box-shadow:var(--shadow-lg) !important; background:var(--card) !important;}
@@ -1557,11 +1489,11 @@ h1,h2,h3,.titre-vue,.grand-titre,.titre-groupe,.titre-case,.titre-lex,.defis-tit
 .titre-lex{border-left:6px solid var(--t) !important;}
 .numero{font-family:var(--nb-titre); font-weight:600; background:transparent; color:var(--gold);}
 .projet-tete .numero{font-size:24px; padding:0; line-height:1.2;}
-.projet-detail,.carte-projet .projet-detail,.comite-pli,.defi{border-top:1px solid var(--line-soft) !important;}
+.projet-detail,.carte-projet .projet-detail,.comite-pli{border-top:1px solid var(--line-soft) !important;}
 .pastille{border-width:1px;}
-.filtre,.bouton-source,.bouton-defi,.plus-projets,.bouton-partage,.champ,.raccourcis a,.nl-mois a{border:1px solid var(--nb-filet) !important; background:var(--card) !important; box-shadow:none !important;}
-.filtre,.bouton-source,.bouton-defi,.plus-projets{font-family:var(--nb-titre); font-weight:600; font-size:14px; letter-spacing:.04em; text-transform:uppercase;}
-.filtre.actif,.bouton-defi.actif{background:var(--nb-bleu) !important; color:#fff !important; border-color:var(--nb-bleu) !important;}
+.filtre,.bouton-source,.plus-projets,.bouton-partage,.champ,.raccourcis a,.nl-mois a{border:1px solid var(--nb-filet) !important; background:var(--card) !important; box-shadow:none !important;}
+.filtre,.bouton-source,.plus-projets{font-family:var(--nb-titre); font-weight:600; font-size:14px; letter-spacing:.04em; text-transform:uppercase;}
+.filtre.actif{background:var(--nb-bleu) !important; color:#fff !important; border-color:var(--nb-bleu) !important;}
 .bouton-source{background:var(--nb-jaune) !important; color:#1d1f20 !important; border-color:var(--nb-jaune) !important;}
 .bouton-source:hover{background:var(--nb-bleu) !important; color:#fff !important;}
 .bouton-partage[data-reseau="x"],.bouton-partage[data-reseau="threads"]{background:#000 !important;}
@@ -1623,8 +1555,6 @@ html[lang="fr"] .aff-chiffres > div:last-child{padding-right:150px;}
 .etat a{margin-left:auto; text-underline-offset:3px;}
 section[data-vue="accueil"]{margin-top:36px;}
 .cases{border:1px solid var(--nb-filet); background:var(--card);}
-.barre-etapes .etape-4{background:var(--nb-rouge);}
-.barre-etapes .etape-5{background:var(--nb-bleu);}
 @media (max-width:900px){
   main.colonne > .affiche{grid-template-columns:1fr; min-height:0; margin:0 calc(-1 * var(--gouttiere));}
   .aff-titre{padding:32px 20px 36px;} .affiche .titre-une{font-size:42px;}
@@ -1637,12 +1567,20 @@ section[data-vue="accueil"]{margin-top:36px;}
 @media (max-width:340px){ .affiche .titre-une{font-size:36px;} }
 
 /* ---------- Sous l'affiche ---------- */
-.bande-defis,.bande-defis > .colonne > :not([data-role="defis-liste"]),.bande-defis > .colonne > :not([data-role="defis-liste"]) *{color:var(--ink) !important;}
-.bande-defis{background:transparent !important; border:0 !important; padding:44px 0 0 !important; margin:0 !important;}
-.defis-titre{border-bottom:2px solid var(--nb-bleu); padding-bottom:8px;}
-.defis-vide{background:var(--card); border:1px dashed var(--slate); color:var(--ink);}
-.defi-carte{border-left:6px solid var(--nb-bleu) !important;}
-.encadre-petitions{border-left-color:var(--nb-jaune);}
+.bande.bande-actifs{padding:44px 0 0; border:0 !important; background:transparent !important;}
+.bande.bande-actifs > .colonne{display:block;}
+.bande-actifs .titre-case{border-bottom:2px solid var(--nb-bleu); padding-bottom:8px;}
+.actifs-sous{margin:8px 0 20px; font-size:14px; color:var(--ink-2);}
+.actifs-grille{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px;}
+.actif-carte{display:flex; flex-direction:column; gap:10px; padding:18px 20px; background:var(--card); border:1px solid var(--nb-filet); border-left:6px solid var(--nb-bleu); box-shadow:var(--shadow) !important; cursor:pointer;}
+.actif-carte:hover{box-shadow:var(--shadow-lg) !important;}
+.actif-tete{display:flex; justify-content:space-between; align-items:center; gap:10px;}
+.actif-numero{font-family:var(--nb-titre); font-weight:600; font-size:22px; color:var(--gold);}
+.actif-titre{margin:0; flex:1; font-family:'Barlow',system-ui,sans-serif !important; font-weight:500 !important; font-size:17px; line-height:1.35; letter-spacing:0 !important;}
+.actif-titre a{color:inherit; text-decoration:none;} .actif-titre a:hover{text-decoration:underline;}
+.actif-etape{margin:0; padding-top:10px; border-top:1px solid var(--line-soft); font-size:13px; font-weight:600; color:var(--ink-2);}
+.actifs-plus{margin-top:18px;}
+@media (max-width:900px){ .actifs-grille{grid-template-columns:1fr;} }
 .nb-recents{display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:48px; align-items:start; padding:48px 0 56px;}
 .nb-recents-cote{display:grid; gap:16px;}
 @media (max-width:900px){ .nb-recents{grid-template-columns:1fr; gap:32px;} }

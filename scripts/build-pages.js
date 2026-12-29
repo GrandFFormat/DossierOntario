@@ -40,28 +40,18 @@ const PAGES = [
     </div>
   </div>
 </div>`,
-    // La bande jaune des projets challengés, comme sur DossierQuébec. Cachée jusqu'à ce que
-    // commun/on.js ait lu les totaux : si la table n'existe pas, elle ne s'affiche jamais.
-    // Accueil éditorial (30 sept. 2026, maquette de Martin) : des cases séparées par des
-    // filets, une grille. Tous les chiffres sont LUS (apercu.json), jamais illustratifs ; le
-    // bloc « What the bills are about » de la maquette n'existe pas ici : aucune source ne
-    // classe les projets par sujet.
-    // Le design de DossierNBrunswick (Martin, 28 déc. 2026) : projets challengés, projets récents
+    // Le design de DossierNBrunswick (Martin, 28 déc. 2026) : projets les plus actifs, projets récents
     // (2/3) avec les sièges et la commandite (1/3), motions en bande de couleur.
-    bandesBas: `<div class="colonne">
-  <p class="encadre-petitions" data-i18n-html="petitions.papier"></p>
-</div>
-<div class="bande bande-defis" data-role="defis" hidden>
+    bandesBas: `<div class="bande bande-actifs" data-role="actifs" hidden>
   <div class="colonne">
-    <h2 class="defis-titre" data-i18n="defis.titre">Bills challenged by citizens</h2>
-    <p class="defis-sous" data-i18n="defis.sous">The moment one person asks for an explanation, the bill appears here.</p>
-    <p class="defis-sous" data-i18n-html="defis.petitions"><b>** In Ontario, petitions are signed on paper only: the Assembly does not accept electronic petitions. **</b></p>
-    <div data-role="defis-liste"></div>
+    <h2 class="titre-case" data-i18n="actifs.titre">Most active bills</h2>
+    <p class="actifs-sous" data-i18n="actifs.sous">Ranked by the number of days with recorded activity this session, from the official record at ola.org.</p>
+    <div data-role="actifs-liste"></div>
   </div>
 </div>
 <div class="colonne nb-recents">
   <section class="recents-accueil" data-role="recents" hidden>
-    <h2 class="titre-case" data-i18n="recents.titre">Recently active bills</h2>
+    <h2 class="titre-case" data-i18n="recents.titre">Also active recently</h2>
     <div data-role="recents-liste"></div>
     <a class="lien-source" href="/bills" data-i18n="recents.tous">All bills →</a>
   </section>
@@ -605,7 +595,7 @@ for (const page of PAGES) {
 // Chaque projet a SA page, /bill/109 (1er oct. 2026, demande de Martin) : une adresse qu'on
 // partage, et que Google trouve avec son propre titre et sa propre description. Le texte
 // lisible sans JavaScript (titre, parrain, état, résumé en clair) est écrit dans la page ;
-// on.js y pose ensuite la vraie carte, ouverte, avec Challenger et Partager.
+// on.js y pose ensuite la vraie carte, ouverte, avec Partager.
 import { mkdirSync, readdirSync, unlinkSync, existsSync } from 'node:fs';
 const echapperHtml = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const slug = (numero) => String(numero).toLowerCase();

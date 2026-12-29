@@ -106,6 +106,9 @@ function main() {
       premiereLecture: f?.premiereLecture ?? null,
       derniereActivite: f?.derniereActivite ?? null,
       votes: f?.votes?.length ?? 0,
+      // Les plus actifs (28 déc. 2026) : jours distincts où ola.org consigne quelque chose sur le projet.
+      jours: new Set((f?.etapes ?? []).map((e) => e.date).filter(Boolean)).size,
+      evenements: f?.etapes?.length ?? 0,
       // Lois et règlements touchés (7 nov. 2026, comme la boîte bill-lois de DossierQuébec) : la
       // liste de la première lecture lue par scrapers/bill-details.js. Comme DQ, seulement à
       // partir de deux textes ; une seule loi touchée est déjà dans le titre.

@@ -91,13 +91,12 @@
       'ticker.legislature': (l, s) => `${l}th Parliament — ${s === 1 ? '1st' : s === 2 ? '2nd' : s === 3 ? '3rd' : s + 'th'} session`,
       'ticker.votes': (n) => `${n} recorded votes`, 'ticker.projets': (n) => `${n} bills tracked`,
       'ticker.lois': (n) => `${n} became law`, 'ticker.sieges': (n) => `${n} seats`,
-      'ticker.defis': 'Bills challenged by citizens', 'ticker.devise': 'Independent citizen site · real public data',
+      'ticker.devise': 'Independent citizen site · real public data',
       'une.quiSiege': 'Who sits at Queen’s Park', 'une.majorite': (n) => `${n} seats for a majority`, 'une.membres': 'members of provincial parliament',
       'une.publics': 'public bills', 'une.publicsSous': 'Government and members’ bills that change the law for everyone',
       'une.prives': 'private bills', 'une.privesSous': 'Narrow bills for one person, company or municipality',
       'une.votes': 'recorded votes', 'une.votesSous': 'Divisions where each MPP’s name is recorded',
       'une.pub': 'ads or fees', 'une.pubSous': 'Unofficial, free and bilingual',
-      'une.etapesTitre': (n) => `Where the ${n} public bills stand`,
       'une.etapeSous.1': 'Introduced, no debate', 'une.etapeSous.2': 'Debate on the principle', 'une.etapeSous.3': 'Clause-by-clause study',
       'une.etapeSous.4': 'Final vote', 'une.etapeSous.5': 'Now law',
       'une.derniersVotes': 'Latest recorded votes', 'une.pour': 'Yea', 'une.contre': 'Nay',
@@ -252,8 +251,7 @@
       'projets.prive': 'Private', 'projets.sanctionne': 'Became law', 'projets.encours': 'In progress',
       'projets.aucun': 'No bill matches.',
       'projets.recent': 'Recent activity', 'projets.sansDate': 'No known activity date',
-      'projets.defis': 'Challenged',
-      'recents.titre': 'Recently active bills',
+      'recents.titre': 'Also active recently',
       'recents.indice': '↓ Click anywhere in a card to read what the bill does ↓',
       'recents.tous': 'See more on the bills page →',
       'neuf.titre': 'What’s new', 'neuf.sous': 'The latest real activity at the Legislature',
@@ -262,8 +260,6 @@
       'neuf.relacheSansRetour': (fin) => `The House has not sat since ${fin}, and no return date has been announced. Committees can still sit in the meantime; their work is below.`,
       'neuf.normal': 'The latest days on which a bill moved or a committee sat, from the official record.',
       'neuf.tout': 'See everything in the Archives', 'neuf.autres': (n) => `and ${n} other bill${n > 1 ? 's' : ''} that day`,
-      // Encadré copié de DossierBC ; règles lues sur ola.org/en/get-involved/petitions le 16 nov. 2026 (Hugette).
-      'petitions.papier': "<b>✍️ In Ontario, a petition is still signed in ink.</b> No online, emailed or photocopied petitions: every signature must be original, written on the petition itself. And a petition only reaches the House if an MPP agrees to present it. Nothing requires them to. The government then has 24 sitting days to answer. Quebec’s <a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">National Assembly</a> has accepted online petitions since 2009, the <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html\" target=\"_blank\" rel=\"noopener\">House of Commons</a> since 2015. <a href=\"https://www.ola.org/en/get-involved/petitions\" target=\"_blank\" rel=\"noopener\">The official rules ↗</a>",
       'petitions.titre': 'Petitions to the Legislature', 'petitions.sous': 'On paper only in Ontario',
       'petitions.comment': 'Ontario has no online petitions. A petition is signed by hand, an MPP presents it in the House, and the government has 24 sitting days to answer.',
       'petitions.chiffres': (s, p, r) => `${s} subjects this session · ${p} presentations · ${r} answered by the government`,
@@ -272,27 +268,10 @@
       'petitions.attente': 'awaiting the government’s answer',
       'petitions.anglais': 'The Assembly publishes this index in English only.',
       'petitions.bouton': 'How to petition — on ola.org', 'petitions.index': 'The full index on ola.org',
-      'defis.titre': 'Bills challenged by citizens',
-      'defis.petitions': '<b>** In Ontario, petitions are signed on paper only: the Assembly does not accept electronic petitions. **</b>',
-      'defis.sous': 'The moment one person asks for an explanation, the bill appears here — back it in one click.',
-      'defis.vide': 'No one has challenged a bill yet. Open a bill in progress and ask for an explanation: it will appear here.',
-      'defis.aller': 'Go to the bills', 'defis.plus': 'See more',
-      'defis.numero': (n) => `Bill ${n}`,
-      'defi.demander': '✋ Ask for an explanation', 'defi.retirer': '✓ Challenged — remove',
-      'defi.connexion': '🔒 Sign in to challenge',
-      'defi.indice': 'Asks the sponsor to explain this bill in plain words. One request per person.',
-      'defi.indiceAnonyme': 'An account (email) is required: one request per person, no anonymous requests.',
-      'defi.compte': (n) => `🔥 ${n} request${n > 1 ? 's' : ''}`,
-      'defi.limite': 'You have made 10 requests in the last 30 days — the limit. Come back later.',
-      'defi.consultation': 'This is a read-only account: it cannot make requests.',
-      'defi.erreur': 'Your request could not be recorded. Try again in a moment.',
-      'defi.deconnexion': 'Sign out',
-      'defi.connexionTitre': 'Sign in to DossierOntario',
-      'defi.connexionTexte': 'Enter your email and you will receive a link that signs you in — no password. The same account works on DossierQuébec. We keep your email and the bills you challenged; only the totals are public, never names.',
-      'defi.courriel': 'Your email', 'defi.courrielInvalide': 'That email address does not look right.',
-      'defi.envoyer': 'Send the link', 'defi.annuler': 'Cancel',
-      'defi.lienEnvoye': 'Link sent — check your inbox (and your spam folder).',
-      'defi.erreurLien': 'The link could not be sent. Check the address and try again.',
+      'projet.numero': (n) => `Bill ${n}`,
+      'actifs.titre': 'Most active bills', 'actifs.plus': 'See more',
+      'actifs.sous': 'Ranked by the number of days with recorded activity this session, from the official record at ola.org.',
+      'actifs.jours': (n) => `${n} day${n > 1 ? 's' : ''} of activity`,
       'partage.titre': 'Share:', 'partage.copier': 'Copy the link', 'partage.sur': (r) => `Share on ${r}`,
       'partage.texte': (num, titre) => `Bill ${num} — ${titre}`, 'partage.numero': (num) => `Bill ${num}`,
       'projets.compte': (n) => `${n} bill${n > 1 ? 's' : ''}`,
@@ -419,13 +398,12 @@
       'ticker.legislature': (l, s) => `${l}e législature — ${s === 1 ? '1re' : s + 'e'} session`,
       'ticker.votes': (n) => `${n} votes nominatifs enregistrés`, 'ticker.projets': (n) => `${n} projets de loi suivis`,
       'ticker.lois': (n) => `${n} devenus lois`, 'ticker.sieges': (n) => `${n} sièges`,
-      'ticker.defis': 'Projets challengés par les citoyen·ne·s', 'ticker.devise': 'Site citoyen indépendant · vraies données publiques',
+      'ticker.devise': 'Site citoyen indépendant · vraies données publiques',
       'une.quiSiege': 'Qui siège à Queen’s Park', 'une.majorite': (n) => `${n} sièges pour la majorité`, 'une.membres': 'député·e·s provinciaux',
       'une.publics': 'projets de loi publics', 'une.publicsSous': 'Du gouvernement et des député·e·s : ils changent la loi pour tout le monde',
       'une.prives': 'projets de loi d’intérêt privé', 'une.privesSous': 'Pour une seule personne, entreprise ou municipalité',
       'une.votes': 'votes nominatifs', 'une.votesSous': 'Les votes où le nom de chaque député·e est consigné',
       'une.pub': 'publicité ou frais', 'une.pubSous': 'Non officiel, gratuit et bilingue',
-      'une.etapesTitre': (n) => `Où en sont les ${n} projets de loi publics`,
       'une.etapeSous.1': 'Déposé, sans débat', 'une.etapeSous.2': 'Débat sur le principe', 'une.etapeSous.3': 'Étude article par article',
       'une.etapeSous.4': 'Vote final', 'une.etapeSous.5': 'Devenu loi',
       'une.derniersVotes': 'Derniers votes nominatifs', 'une.pour': 'Pour', 'une.contre': 'Contre',
@@ -578,8 +556,7 @@
       'projets.prive': "D'intérêt privé", 'projets.sanctionne': 'Devenu loi', 'projets.encours': 'En cours',
       'projets.aucun': 'Aucun projet ne correspond.',
       'projets.recent': 'Activité récente', 'projets.sansDate': 'Aucune date d’activité connue',
-      'projets.defis': 'Challengés',
-      'recents.titre': 'Projets de loi récemment actifs',
+      'recents.titre': 'Aussi actifs récemment',
       'recents.indice': '↓ Cliquez n’importe où dans une carte pour voir ce que fait le projet ↓',
       'recents.tous': 'Voir plus dans la page des projets de loi →',
       'neuf.titre': 'Quoi de neuf', 'neuf.sous': 'Les dernières activités réelles à l’Assemblée',
@@ -588,7 +565,6 @@
       'neuf.relacheSansRetour': (fin) => `La Chambre n’a pas siégé depuis le ${fin}, et aucune date de reprise n’est annoncée. Les comités peuvent siéger entre-temps ; leur travail est ci-dessous.`,
       'neuf.normal': 'Les dernières journées où un projet a bougé ou un comité a siégé, d’après le compte rendu officiel.',
       'neuf.tout': 'Tout voir dans les Archives', 'neuf.autres': (n) => `et ${n} autre${n > 1 ? 's' : ''} projet${n > 1 ? 's' : ''} ce jour-là`,
-      'petitions.papier': "<b>✍️ En Ontario, une pétition se signe encore à l’encre.</b> Pas de pétition en ligne, par courriel ni photocopiée : chaque signature doit être originale, écrite sur la pétition elle-même. Et la pétition n’arrive en Chambre que si un ou une député·e accepte de la présenter. Rien ne l’y oblige. Le gouvernement a ensuite 24 jours de séance pour répondre. L’<a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">Assemblée nationale du Québec</a> accepte les pétitions en ligne depuis 2009, la <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-f.html\" target=\"_blank\" rel=\"noopener\">Chambre des communes</a> depuis 2015. <a href=\"https://www.ola.org/fr/participer/petitions\" target=\"_blank\" rel=\"noopener\">Les règles officielles ↗</a>",
       'petitions.titre': 'Pétitions à l’Assemblée', 'petitions.sous': 'Sur papier seulement en Ontario',
       'petitions.comment': 'L’Ontario n’a pas de pétition électronique. Une pétition se signe à la main, un ou une député·e la présente à la Chambre, et le gouvernement a 24 jours de séance pour y répondre.',
       'petitions.chiffres': (s, p, r) => `${s} sujets cette session · ${p} présentations · ${r} avec la réponse du gouvernement`,
@@ -597,27 +573,10 @@
       'petitions.attente': 'en attente de la réponse du gouvernement',
       'petitions.anglais': 'L’Assemblée publie cet index en anglais seulement.',
       'petitions.bouton': 'Comment présenter une pétition — sur ola.org', 'petitions.index': 'L’index complet sur ola.org',
-      'defis.titre': 'Projets challengés par les citoyen·ne·s',
-      'defis.petitions': '<b>** En Ontario, les pétitions se signent sur papier seulement : l’Assemblée n’accepte pas de pétition électronique. **</b>',
-      'defis.sous': 'Dès qu’une personne demande une explication, le projet apparaît ici — appuyez en un clic.',
-      'defis.vide': 'Personne n’a encore challengé de projet. Ouvrez un projet en cours et demandez une explication : il apparaîtra ici.',
-      'defis.aller': 'Aller aux projets de loi', 'defis.plus': 'Voir plus',
-      'defis.numero': (n) => `Projet ${n}`,
-      'defi.demander': '✋ Demander une explication', 'defi.retirer': '✓ Challengé — retirer',
-      'defi.connexion': '🔒 Se connecter pour challenger',
-      'defi.indice': 'Demande au parrain d’expliquer ce projet en langage clair. Une demande par personne.',
-      'defi.indiceAnonyme': 'Un compte (courriel) est requis : une demande par personne, aucune demande anonyme.',
-      'defi.compte': (n) => `🔥 ${n} demande${n > 1 ? 's' : ''}`,
-      'defi.limite': 'Vous avez fait 10 demandes dans les 30 derniers jours — c’est la limite. Revenez plus tard.',
-      'defi.consultation': 'Ce compte est en consultation seulement : il ne peut pas faire de demande.',
-      'defi.erreur': 'Votre demande n’a pas pu être enregistrée. Réessayez dans un instant.',
-      'defi.deconnexion': 'Se déconnecter',
-      'defi.connexionTitre': 'Se connecter à DossierOntario',
-      'defi.connexionTexte': 'Entrez votre courriel : vous recevrez un lien qui vous connecte, sans mot de passe. Le même compte sert sur DossierQuébec. Nous gardons votre courriel et les projets que vous avez challengés ; seuls les totaux sont publics, jamais les noms.',
-      'defi.courriel': 'Votre courriel', 'defi.courrielInvalide': 'Cette adresse courriel ne semble pas valide.',
-      'defi.envoyer': 'Envoyer le lien', 'defi.annuler': 'Annuler',
-      'defi.lienEnvoye': 'Lien envoyé — vérifiez votre boîte de réception (et les indésirables).',
-      'defi.erreurLien': 'Le lien n’a pas pu être envoyé. Vérifiez l’adresse et réessayez.',
+      'projet.numero': (n) => `Projet ${n}`,
+      'actifs.titre': 'Projets de loi les plus actifs', 'actifs.plus': 'Voir plus',
+      'actifs.sous': 'Classés selon le nombre de jours d’activité consignés cette session au registre officiel d’ola.org.',
+      'actifs.jours': (n) => `${n} jour${n > 1 ? 's' : ''} d’activité`,
       'partage.titre': 'Partager :', 'partage.copier': 'Copier le lien', 'partage.sur': (r) => `Partager sur ${r}`,
       'partage.texte': (num, titre) => `Projet de loi ${num} — ${titre}`, 'partage.numero': (num) => `Projet de loi ${num}`,
       'projets.compte': (n) => `${n} projet${n > 1 ? 's' : ''} de loi`,
@@ -703,7 +662,7 @@
     + (langue === 'fr' && !p.titreFr ? ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>' : '');
   // « Bill 60 — titre officiel » en petit, au-dessus de la phrase claire.
   const surTitreOfficiel = (p, balise = 'p') =>
-    `<${balise} class="sur-titre-officiel"><b>${mot('defis.numero', echapper(p.numero))}</b> — ${titreOfficiel(p)}</${balise}>`;
+    `<${balise} class="sur-titre-officiel"><b>${mot('projet.numero', echapper(p.numero))}</b> — ${titreOfficiel(p)}</${balise}>`;
 
   const date = (iso) => {
     if (!iso) return null;
@@ -893,127 +852,6 @@
     );
   }
 
-  // ---------------------------------------------------------------- « challenger » un projet
-  // Le geste central de la famille Dossier : une personne connectée demande que le parrain
-  // explique un projet de loi. Même compte que DossierQuébec (même projet Supabase), table à
-  // part — voir scripts/supabase-ontario.sql, qui porte toutes les règles (une demande par
-  // personne et par projet, 10 par 30 jours, comptes de consultation refusés).
-  //
-  // La clé ci-dessous est la clé PUBLIQUE (« publishable ») du projet : elle est faite pour
-  // être dans le navigateur, et ne donne que ce que les règles RLS permettent. Aucun secret.
-  //
-  // Tant que le SQL n'est pas installé, on_flag_counts répond une erreur : le bouton ne
-  // s'affiche simplement pas, rien ne casse.
-  const SUPABASE = {
-    url: 'https://wfgcqftgtmptfutrbujz.supabase.co',
-    cle: 'sb_publishable_CutVYEz29QYUV3tCDsAhSQ_RvZUQ3G6',
-  };
-  const DEFI = { dispo: false, comptes: new Map(), miens: new Set(), usager: null };
-
-  // La bibliothèque Supabase n'est chargée que si on en a besoin (une session à reprendre, ou
-  // quelqu'un qui clique) : les totaux se lisent par un simple fetch.
-  let _clientP = null;
-  const clientSupabase = () =>
-    (_clientP ??= new Promise((ok, ko) => {
-      const creer = () => ok(window.supabase.createClient(SUPABASE.url, SUPABASE.cle));
-      if (window.supabase) return creer();
-      const s = document.createElement('script');
-      s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
-      s.onload = creer;
-      s.onerror = () => { _clientP = null; ko(new Error('supabase-js')); };
-      document.head.append(s);
-    }));
-
-  async function chargerDefi() {
-    try {
-      const r = await fetch(`${SUPABASE.url}/rest/v1/rpc/on_flag_counts`, {
-        method: 'POST',
-        headers: { apikey: SUPABASE.cle, Authorization: `Bearer ${SUPABASE.cle}`, 'Content-Type': 'application/json' },
-        body: '{}',
-      });
-      if (!r.ok) return false;
-      DEFI.comptes = new Map((await r.json()).map((x) => [String(x.numero), Number(x.cnt)]));
-      DEFI.dispo = true;
-    } catch (e) {
-      return false;
-    }
-    // Une session à reprendre : le retour du lien de connexion (#access_token=…), ou un jeton
-    // déjà rangé par une visite précédente. Sinon, pas de bibliothèque à télécharger.
-    let session = /access_token/.test(location.hash);
-    try { session ||= Object.keys(localStorage).some((k) => k.startsWith('sb-') && k.endsWith('-auth-token')); } catch (e) {}
-    if (session) {
-      try {
-        const c = await clientSupabase();
-        const { data } = await c.auth.getSession();
-        DEFI.usager = data.session?.user ?? null;
-        if (DEFI.usager) {
-          const { data: lignes } = await c.from('on_bill_flags').select('numero').eq('legislature', 44).eq('session', 1);
-          DEFI.miens = new Set((lignes ?? []).map((x) => String(x.numero)));
-        }
-        if (/access_token/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
-      } catch (e) {}
-    }
-    return true;
-  }
-
-  function ouvrirConnexion() {
-    let d = document.getElementById('dialogue-connexion');
-    if (!d) {
-      d = document.createElement('dialog');
-      d.id = 'dialogue-connexion';
-      d.className = 'dialogue';
-      document.body.append(d);
-    }
-    d.innerHTML = `<div class="dialogue-corps">
-      <h3 class="carte-titre">${mot('defi.connexionTitre')}</h3>
-      <p class="courant">${mot('defi.connexionTexte')}</p>
-      <input class="champ" type="email" autocomplete="email" placeholder="${mot('defi.courriel')}" aria-label="${mot('defi.courriel')}">
-      <p class="legende" data-role="etat" aria-live="polite"></p>
-      <div class="dialogue-boutons">
-        <button class="filtre" data-role="annuler">${mot('defi.annuler')}</button>
-        <button class="bouton-defi" data-role="envoyer">${mot('defi.envoyer')}</button>
-      </div></div>`;
-    const champ = d.querySelector('input');
-    const etat = d.querySelector('[data-role="etat"]');
-    d.querySelector('[data-role="annuler"]').onclick = () => d.close();
-    d.querySelector('[data-role="envoyer"]').onclick = async (e) => {
-      const courriel = champ.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(courriel)) { etat.textContent = mot('defi.courrielInvalide'); return; }
-      e.currentTarget.disabled = true;
-      try {
-        const c = await clientSupabase();
-        const { error } = await c.auth.signInWithOtp({ email: courriel, options: { emailRedirectTo: `${location.origin}/bills` } });
-        etat.textContent = error ? mot('defi.erreurLien') : mot('defi.lienEnvoye');
-      } catch (err) {
-        etat.textContent = mot('defi.erreurLien');
-      }
-      e.currentTarget.disabled = false;
-    };
-    d.showModal();
-    champ.focus();
-  }
-
-  async function basculerDefi(numero) {
-    const c = await clientSupabase();
-    const deja = DEFI.miens.has(numero);
-    const { error } = deja
-      ? await c.from('on_bill_flags').delete().eq('user_id', DEFI.usager.id).eq('numero', numero).eq('legislature', 44).eq('session', 1)
-      : await c.from('on_bill_flags').insert({ user_id: DEFI.usager.id, numero });
-    if (error && error.code !== '23505') {
-      // 42501 = refusé par la règle : la limite de 10 demandes par 30 jours. Le déclencheur des
-      // comptes de consultation, lui, se reconnaît à son message.
-      alert(/consultation/i.test(error.message ?? '') ? mot('defi.consultation') : error.code === '42501' ? mot('defi.limite') : mot('defi.erreur'));
-      return;
-    }
-    if (deja) {
-      DEFI.miens.delete(numero);
-      DEFI.comptes.set(numero, Math.max(0, (DEFI.comptes.get(numero) ?? 1) - 1));
-    } else {
-      DEFI.miens.add(numero);
-      if (!error) DEFI.comptes.set(numero, (DEFI.comptes.get(numero) ?? 0) + 1);
-    }
-  }
-
   // LE BOUTON CAFÉ sous le partage de chaque projet (Martin, 28 déc. 2026), copié de DossierNBrunswick.
   const LIEN_CAFE = 'https://donate.stripe.com/fZu6oH4pt5OY3sY5Fy9fW01';
   const LIBELLES_CAFE = [
@@ -1186,8 +1024,6 @@
       [c.votes, 'une.votes', 'une.votesSous'],
       [0, 'une.pub', 'une.pubSous'],
     ];
-    const etapes = a.etapes ?? {};
-    const totalEtapes = [1, 2, 3, 4, 5].reduce((n, k) => n + (etapes[k] ?? 0), 0);
     // Les quatre chiffres vont dans le bloc de couleur de l'affiche.
     const blocChiffres = document.querySelector('[data-role="chiffres"]');
     if (blocChiffres) blocChiffres.innerHTML = chiffres
@@ -1199,18 +1035,6 @@
       drapeau.textContent = mot('etat.drapeau');
       drapeau.href = selonLangue('https://en.wikipedia.org/wiki/Flag_of_Ontario', 'https://fr.wikipedia.org/wiki/Drapeau_franco-ontarien');
     }
-    cible.innerHTML = `
-      ${totalEtapes ? `<div class="cases case-etapes"><div class="case">
-        <h2 class="titre-case">${mot('une.etapesTitre', totalEtapes)}</h2>
-        <div class="barre-etapes">${[1, 2, 3, 4, 5]
-          .filter((k) => etapes[k])
-          .map((k) => `<span class="etape-${k}" style="flex:${etapes[k]}">${etapes[k]}</span>`)
-          .join('')}</div>
-        <ol class="noms-etapes">${[1, 2, 3, 4, 5]
-          .map((k) => `<li><b>0${k}</b> ${mot(`etape.${k}`)}<small>${mot(`une.etapeSous.${k}`)}</small></li>`)
-          .join('')}</ol>
-      </div></div>` : ''}`;
-
     // --- Les derniers votes, avec la part des pour et des contre.
     const zv = document.querySelector('[data-role="votes-recents"]');
     if (zv && a.derniersVotes?.length) {
@@ -1251,7 +1075,7 @@
           .join('')}</div></div>`;
     }
 
-    bandeDefis().then(recentsAccueil, recentsAccueil);
+    bandeActifs().then(recentsAccueil, recentsAccueil);
     nouvellesAccueil(a);
   };
 
@@ -1325,7 +1149,7 @@
 
   // Sous la bande jaune, comme sur DossierQuébec : les quatre projets qui ont bougé le plus
   // récemment, avec EXACTEMENT la carte de la page des projets (carteProjet) — elle s'ouvre
-  // d'un clic, montre le résumé en clair, le bouton « challenger » et le partage.
+  // d'un clic, montre le résumé en clair et le partage.
   async function recentsAccueil() {
     const zone = document.querySelector('[data-role="recents"]');
     if (!zone) return;
@@ -1333,7 +1157,10 @@
     if (!projets) return;
     const liste = zone.querySelector('[data-role="recents-liste"]');
     const dessiner = () => {
-      liste.innerHTML = [...projets]
+      // Les trois projets déjà montrés au-dessus ne sont pas répétés.
+      const dessus = new Set(plusActifs(projets).slice(0, 3).map((p) => p.numero));
+      liste.innerHTML = projets
+        .filter((p) => !dessus.has(p.numero))
         .sort((a, b) => (b.derniereActivite ?? '').localeCompare(a.derniereActivite ?? ''))
         .slice(0, 4)
         // 28 déc. 2026 (Martin) : les rangées de DossierNBrunswick, qui se déplient sur place ;
@@ -1370,11 +1197,8 @@
     zone.hidden = false;
   }
 
-  // ---------------------------------------------------------------- la bande des projets challengés
-  // Comme sur l'accueil de DossierQuébec : les projets que des gens ont challengés, les plus
-  // demandés d'abord, trois à la fois, avec le compteur, le bouton et le partage. L'accueil ne
-  // charge pas les projets : bills.json (15 ko compressés) n'est demandé que s'il y a au
-  // moins une demande à afficher.
+  // ---------------------------------------------------------------- les projets les plus actifs
+  // Remplace la bande des projets challengés (Martin, 28 déc. 2026). Trois à la fois, neuf en tout.
   let _projetsP = null;
   const chargerProjets = () =>
     (_projetsP ??= fetch('/data/site/bills.json')
@@ -1382,95 +1206,45 @@
       .catch(() => null)
       .then((d) => { if (!d) _projetsP = null; return d?.projets ?? null; }));
 
-  async function bandeDefis() {
-    const bande = document.querySelector('[data-role="defis"]');
+  const plusActifs = (projets) => [...projets]
+    .filter((p) => p.jours > 0)
+    .sort((a, b) => b.jours - a.jours || b.evenements - a.evenements || String(a.numero).localeCompare(String(b.numero), 'en', { numeric: true }))
+    .slice(0, 9);
+
+  async function bandeActifs() {
+    const bande = document.querySelector('[data-role="actifs"]');
     if (!bande) return;
-    if (!(await chargerDefi())) return;   // table absente : la bande reste cachée
-    const liste = bande.querySelector('[data-role="defis-liste"]');
+    const projets = await chargerProjets();
+    if (!projets) return;
+    const liste = bande.querySelector('[data-role="actifs-liste"]');
+    const cartes = plusActifs(projets);
+    const pages = Math.ceil(cartes.length / 3);
     let page = 0;
-
-    const dessiner = async () => {
-      const demandes = [...DEFI.comptes].filter(([, n]) => n > 0);
-      if (!demandes.length) {
-        // Personne n'a encore rien demandé : on le dit, et on montre où le faire. Seulement
-        // parce que les totaux ONT été lus — sinon la bande serait restée cachée.
-        liste.innerHTML = `<div class="defis-vide"><p class="courant">${mot('defis.vide')}</p>
-          <a class="bouton-defi" href="/bills">${mot('defis.aller')} →</a></div>`;
-        bande.hidden = false;
-        return;
-      }
-      const projets = await chargerProjets();
-      if (!projets) return;
-      const parNumero = new Map(projets.map((p) => [String(p.numero), p]));
-      const cartes = demandes
-        .map(([numero, n]) => ({ n, p: parNumero.get(numero) }))
-        .filter((x) => x.p)
-        .sort((a, b) => b.n - a.n || String(a.p.numero).localeCompare(String(b.p.numero), 'en', { numeric: true }))
-        .slice(0, 9);
-      const pages = Math.ceil(cartes.length / 3);
-      page = Math.min(page, pages - 1);
-
-      liste.innerHTML = `
-        ${pages > 1 ? `<button class="bouton-defi defis-plus" data-role="defis-plus">${mot('defis.plus')} →</button>` : ''}
-        <div class="defis-grille">${cartes
-          .slice(page * 3, page * 3 + 3)
-          .map(({ n, p }) => {
-            const numero = String(p.numero);
-            const fait = DEFI.miens.has(numero);
-            const etape = p.etape === 5 ? mot('projets.sanctionne') : mot(`groupe.${p.etape}`);
-            return `<article class="defi-carte" data-numero="${echapper(numero)}">
-              <div class="defi-carte-tete">
-                <span class="defi-numero">${mot('defis.numero', numero)}</span>
-                <span class="pastille pastille-defi">🔥 ${n}</span>
-              </div>
-              ${(() => {
-                const c = enBrefDe(p);
-                if (!c) return `<h3 class="defi-carte-titre">${echapper(selonLangue(p.titreEn, p.titreFr))}</h3>`;
-                return `<div class="sur-titre-officiel">${titreOfficiel(p)}</div>`
-                  + `<h3 class="defi-carte-titre defi-enbref"><span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}</h3>`;
-              })()}
-              <p class="defi-etape">${echapper(etape)}</p>
-              ${
-                p.etape < 5
-                  ? `<button class="bouton-defi ${fait ? 'actif' : ''}" data-defi="${echapper(numero)}">${
-                      !DEFI.usager ? mot('defi.connexion') : fait ? mot('defi.retirer') : mot('defi.demander')
-                    }</button>`
-                  : ''
-              }
-              <div class="partage">${boutonsPartage()}</div>
-            </article>`;
-          })
-          .join('')}</div>`;
-      bande.hidden = false;
+    const dessiner = () => {
+      liste.innerHTML = `<div class="actifs-grille">${cartes.slice(page * 3, page * 3 + 3).map((p) => {
+        const c = enBrefDe(p);
+        return `<article class="actif-carte" data-numero="${echapper(p.numero)}">
+          <div class="actif-tete"><span class="actif-numero">${mot('projet.numero', echapper(p.numero))}</span>
+            <span class="pastille">${mot('actifs.jours', p.jours)}</span></div>
+          ${c ? `<div class="sur-titre-officiel">${titreOfficiel(p)}</div>` : ''}
+          <h3 class="actif-titre"><a href="${echapper(lienProjet(p))}">${c ? `<span class="enbref-tag">${echapper(mot('projet.enBref'))} · </span>${echapper(c)}` : titreOfficiel(p)}</a></h3>
+          <p class="actif-etape">${echapper(p.etape === 5 ? mot('projets.sanctionne') : mot(`groupe.${p.etape}`))}${p.derniereActivite ? ` · ${date(p.derniereActivite)}` : ''}</p>
+          <div class="partage">${boutonsPartage()}</div>
+        </article>`;
+      }).join('')}</div>${pages > 1 ? `<button type="button" class="filtre actifs-plus" data-role="actifs-plus">${mot('actifs.plus')} →</button>` : ''}`;
     };
-
-    // Un seul écouteur pour toute la bande. Un clic sur la carte (hors bouton) mène à la
-    // carte complète du projet, sur la page des projets.
-    liste.addEventListener('click', async (e) => {
+    // onclick : la vue est redessinée à chaque changement de langue, l'écouteur ne doit pas s'empiler.
+    liste.onclick = (e) => {
       const b = e.target.closest('button');
-      const carte = e.target.closest('.defi-carte');
-      if (!b) {
-        if (carte) location.href = `/bill/${encodeURIComponent(String(carte.dataset.numero).toLowerCase())}`;
-        return;
-      }
-      if (b.dataset.role === 'defis-plus') {
-        page = (page + 1) % Math.ceil([...DEFI.comptes].filter(([, n]) => n > 0).length / 3 || 1);
-        return dessiner();
-      }
-      const numero = carte?.dataset.numero;
-      if (b.dataset.defi) {
-        if (!DEFI.usager) return ouvrirConnexion();
-        b.disabled = true;
-        await basculerDefi(b.dataset.defi);
-        return dessiner();
-      }
-      if (b.dataset.partage && numero) {
-        const p = (await chargerProjets())?.find((x) => String(x.numero) === numero);
-        partager(numero, selonLangue(p?.titreEn, p?.titreFr) ?? '', b.dataset.partage, b, p);
-      }
-    });
-
-    await dessiner();
+      const numero = e.target.closest('.actif-carte')?.dataset.numero;
+      if (b?.dataset.role === 'actifs-plus') { page = (page + 1) % pages; dessiner(); return; }
+      const p = cartes.find((x) => String(x.numero) === numero);
+      if (!p) return;
+      if (b?.dataset.partage) partager(numero, selonLangue(p.titreEn, p.titreFr) ?? '', b.dataset.partage, b, p);
+      else if (!b && !e.target.closest('a')) location.href = lienProjet(p);
+    };
+    dessiner();
+    bande.hidden = false;
   }
 
   // ---------------------------------------------------------------- la carte d'un projet
@@ -1508,8 +1282,6 @@
     // côté de deux cartes vides, et les cinq étapes se cassaient sur deux lignes. Fermée :
     // numéro, titre, parrain, pastilles, étapes. Ouverte : le texte à gauche (résumé, puis
     // note officielle), l'état du projet et la sortie vers ola.org à droite.
-    // Une législature terminée (?archives=N) ne se challenge plus : ni bouton ni compteur.
-    const nDefi = ARCHIVE ? 0 : DEFI.comptes.get(String(p.numero)) ?? 0;
     return `<article class="carte carte-projet" data-numero="${echapper(p.numero)}">
       <div class="projet-tete">
         <a class="numero" href="${echapper(lienProjet(p))}" title="${mot('projet.lienPage')}">${echapper(p.numero)}</a>
@@ -1523,7 +1295,6 @@
           }</p>
         </div>
         <div class="projet-pastilles">
-          ${nDefi ? `<span class="pastille pastille-defi">${mot('defi.compte', nDefi)}</span>` : ''}
           ${pastilleParti}
           ${p.type === 'prive' ? `<span class="pastille">${mot('projets.prive')}</span>` : ''}
           ${p.omnibus ? `<span class="pastille pastille-omnibus" title="${mot('projet.omnibusAide')}">${mot('projet.omnibus', p.omnibus)}</span>` : ''}
@@ -1543,21 +1314,7 @@
             ${caseVotes(p)}
           </div>
           <aside class="projet-cote">
-            <!-- Challenger et partager en tête de la colonne : on les voit sans descendre. -->
-            ${
-              // Challenger : seulement un projet qui n'est pas devenu loi, et seulement quand
-              // la table existe (DEFI.dispo). Voir chargerDefi().
-              !ARCHIVE && DEFI.dispo && p.etape < 5
-                ? `<div class="defi">
-                    <p class="legende defi-indice">${DEFI.usager ? mot('defi.indice') : mot('defi.indiceAnonyme')}${
-                      DEFI.usager ? ` <button class="lien-mini" data-role="deconnexion">${mot('defi.deconnexion')}</button>` : ''
-                    }</p>
-                    <button class="bouton-defi ${DEFI.miens.has(String(p.numero)) ? 'actif' : ''}" data-defi="${echapper(p.numero)}">${
-                      !DEFI.usager ? mot('defi.connexion') : DEFI.miens.has(String(p.numero)) ? mot('defi.retirer') : mot('defi.demander')
-                    }</button>
-                  </div>`
-                : ''
-            }
+            <!-- Partager en tête de la colonne : on le voit sans descendre. -->
             <div class="partage">${boutonsPartage()}</div>
             ${boutonCafe(langue !== 'fr')}
             <h4 class="sous-titre">${mot('projet.derniere')}</h4>
@@ -1699,7 +1456,7 @@
 
   // Branche une zone qui contient des cartes de projet (page des projets, accueil) : le
   // résumé au premier pli, le clic n'importe où sur la carte, et ses boutons. Une seule fois
-  // par zone ; `redessiner` refait la liste après un challenge ou une déconnexion.
+  // par zone.
   // La première carte visible (hors d'un groupe fermé) est ouverte d'office (Martin, 16 nov. 2026).
   function ouvrirPremiere(cible) {
     const c = [...cible.querySelectorAll('.carte-projet .projet-detail')]
@@ -1707,7 +1464,7 @@
     if (c) c.open = true;
   }
 
-  function brancherCartes(cible, projets, redessiner) {
+  function brancherCartes(cible, projets) {
     // « toggle » ne remonte pas dans le DOM : on l'écoute en phase de capture, une seule fois
     // pour toute la section, même si la vue est redessinée (changement de langue, filtres).
     if (!cible.dataset.ecouteResumes) {
@@ -1740,11 +1497,7 @@
       });
     }
 
-    // Les boutons d'une carte : challenger, se déconnecter, partager.
-    const rouvrir = (numero) => {
-      const c = cible.querySelector(`.carte-projet[data-numero="${CSS.escape(numero)}"] .projet-detail`);
-      if (c) c.open = true;
-    };
+    // Les boutons d'une carte : partager.
     if (!cible.dataset.ecouteBoutons) {
       cible.dataset.ecouteBoutons = '1';
       cible.addEventListener('click', async (e) => {
@@ -1752,19 +1505,7 @@
         if (!b) return;
         const carte = b.closest('.carte-projet');
         const numero = carte?.dataset.numero;
-        if (b.dataset.defi) {
-          if (!DEFI.usager) return ouvrirConnexion();
-          b.disabled = true;
-          await basculerDefi(b.dataset.defi);
-          redessiner();
-          rouvrir(b.dataset.defi);
-        } else if (b.dataset.role === 'deconnexion') {
-          try { await (await clientSupabase()).auth.signOut(); } catch (err) {}
-          DEFI.usager = null;
-          DEFI.miens = new Set();
-          redessiner();
-          if (numero) rouvrir(numero);
-        } else if (b.dataset.partage && numero) {
+        if (b.dataset.partage && numero) {
           const p = projets.find((x) => String(x.numero) === numero);
           partager(numero, selonLangue(p?.titreEn, p?.titreFr) ?? '', b.dataset.partage, b, p);
         }
@@ -1825,8 +1566,6 @@
       f === 'tous' ||
       (f === 'omnibus'
         ? p.omnibus > 0
-        : f === 'defis'
-        ? (DEFI.comptes.get(String(p.numero)) ?? 0) > 0
         : f === 'sanctionne' ? p.etape === 5 : f === 'encours' ? p.etape < 5 : p.typeProjet === f);
 
     // Les résumés de la langue affichée, demandés à la première vraie recherche.
@@ -1834,9 +1573,6 @@
     const texteResume = (r) => (r == null ? '' : typeof r === 'object' ? Object.values(r).map(texteResume).join(' ') : String(r));
 
     const dessinerBase = () => {
-      // Le compte du filtre « 🔥 Challenged » suit les demandes qu'on ajoute ou retire.
-      const puceDefis = cible.querySelector('[data-filtre="defis"]');
-      if (puceDefis && !puceDefis.hidden) puceDefis.querySelector('.compte').textContent = projets.filter((p) => retenu(p, 'defis')).length;
       // Les comptes des étapes suivent le type choisi : ils disent ce qu'un clic montrera.
       for (const s of STATUTS) {
         const b = cible.querySelector(`[data-statut="${s}"] .compte`);
@@ -1917,10 +1653,7 @@
         )} <span class="compte">${n}</span></button>`;
       })
       .join('') +
-      // « 🔥 Challenged », comme sur DQ. Caché tant que les totaux ne sont pas lus : son compte
-      // n'existe qu'à ce moment-là (voir chargerDefi plus bas).
-      `<button class="filtre" data-filtre="defis" hidden>🔥 ${mot('projets.defis')} <span class="compte">0</span></button>` +
-      // Les lois omnibus (plusieurs annexes), juste après « Challengés ».
+      // Les lois omnibus (plusieurs annexes).
       `<button class="filtre" data-filtre="omnibus">${mot('projets.omnibus')} <span class="compte">${projets.filter((p) => p.omnibus > 0).length}</span></button>`;
 
     cible.innerHTML = `
@@ -1985,10 +1718,9 @@
     }
     dessiner();
 
-    brancherCartes(cible, projets, dessiner);
+    brancherCartes(cible, projets);
 
-    // Un lien partagé (/bills?bill=9) ouvre SA carte à l'arrivée. On attend les compteurs de
-    // demandes, qui redessinent la liste : sinon la carte ouverte se refermait aussitôt.
+    // Un lien partagé (/bills?bill=9) ouvre SA carte à l'arrivée.
     const ouvrirDepuisAdresse = () => {
       const voulu = new URLSearchParams(location.search).get('bill');
       if (!voulu) return;
@@ -2002,17 +1734,7 @@
       carte.scrollIntoView({ block: 'start' });
       window.scrollBy(0, -120);
     };
-    chargerDefi().then((ok) => {
-      if (ok) {
-        const puce = cible.querySelector('[data-filtre="defis"]');
-        if (puce) {
-          puce.querySelector('.compte').textContent = projets.filter((p) => retenu(p, 'defis')).length;
-          puce.hidden = false;
-        }
-        dessiner();
-      }
-      ouvrirDepuisAdresse();
-    });
+    ouvrirDepuisAdresse();
   };
 
   // La page d'un seul projet de loi (/bill/109) : la vraie carte, ouverte d'office, à la
@@ -2024,16 +1746,15 @@
     const p = projets.find((x) => String(x.numero) === cible.dataset.numero);
     if (!p) return;
     const titre = document.querySelector('[data-i18n-numero]');
-    if (titre) titre.textContent = mot('defis.numero', p.numero);
+    if (titre) titre.textContent = mot('projet.numero', p.numero);
     const dessiner = () => {
       cible.innerHTML = `<div class="liste-projets">${carteProjet(p, true, true)}</div>`;
       const d = cible.querySelector('.projet-detail');
       if (d) d.open = true;
     };
     dessiner();
-    brancherCartes(cible, projets, dessiner);
-    chargerDefi().then((ok) => ok && dessiner());
-    document.title = `${mot('defis.numero', p.numero)} — ${selonLangue(p.titreEn, p.titreFr)} — DossierOntario`;
+    brancherCartes(cible, projets);
+    document.title = `${mot('projet.numero', p.numero)} — ${selonLangue(p.titreEn, p.titreFr)} — DossierOntario`;
   };
 
   VUES.votes = () => {
@@ -3346,7 +3067,6 @@
         [mot('ticker.lois', c.sanctionnes), 'var(--t-lime)'],
         [mot('ticker.sieges', c.sieges), 'var(--t-rose)'],
       ] : []),
-      [mot('ticker.defis'), 'var(--t-lime)'],
       [mot('ticker.devise'), 'var(--yellow)'],
     ];
     const ligne = `<span>&nbsp;${items
