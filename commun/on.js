@@ -1435,6 +1435,13 @@
   // Branche une zone qui contient des cartes de projet (page des projets, accueil) : le
   // résumé au premier pli, le clic n'importe où sur la carte, et ses boutons. Une seule fois
   // par zone.
+  // La première carte visible (hors d'un groupe fermé) est ouverte d'office (Martin, 16 nov. 2026).
+  function ouvrirPremiere(cible) {
+    const c = [...cible.querySelectorAll('.carte-projet .projet-detail')]
+      .find((d) => !d.closest('.carte-projet').parentElement.closest('details:not([open])'));
+    if (c) c.open = true;
+  }
+
   function brancherCartes(cible, projets) {
     // « toggle » ne remonte pas dans le DOM : on l'écoute en phase de capture, une seule fois
     // pour toute la section, même si la vue est redessinée (changement de langue, filtres).
@@ -1605,12 +1612,13 @@
             .join('')
         : `<p class="courant">${mot('projets.aucun')}</p>`;
     };
-    // Martin, 29 déc. 2026 : les cartes arrivent toutes fermées ; seul le premier groupe est ouvert.
+    // Martin, 16 nov. 2026 : la première carte visible est toujours ouverte.
     const dessiner = () => {
       dessinerBase();
       // Le premier groupe (le mois ou l'étape la plus récente) est ouvert si aucun ne l'est.
       const premier = cible.querySelector('.pli-projets');
       if (premier && !recherche && !cible.querySelector('.pli-projets[open]')) { premier.open = true; ouverts.add(premier.dataset.cle); }
+      ouvrirPremiere(cible);
     };
 
     // Chaque filtre annonce combien de projets il montrera : on ne clique pas à l'aveugle.
